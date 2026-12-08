@@ -1,0 +1,31 @@
+# Daily refresh of the homepage's numbers (owner, 2026-12-08): reads the public Hugging Face API (anonymous, read-only),
+# updates the downloads plot and each dataset's downloads and likes in index.html, commits when anything changed, and
+# asks GitHub Pages to rebuild. Built and copied here by tools/site.py in the lab's repo (tools/site/pages/); edit it there.
+name: refresh
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh numbers, commit if changed, rebuild Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 .github/refresh.py
+          git add index.html
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git -c user.name="Reactive Labs" -c user.email="hello@reactivelabs.invalid" commit -qm "Refresh numbers"
+          git push -q origin HEAD:main
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null || echo "pages build request refused; the push will still publish"
