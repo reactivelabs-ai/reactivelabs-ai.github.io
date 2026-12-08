@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reactive Labs AI: open-source RL environments for professional work</title>
+<meta name="description" content="Reactive Labs (reactivelabs-ai) builds open-source RL environments for professional work: robotics, finance, science and operations, in the Harbor format on Hugging Face.">
+<link rel="canonical" href="https://reactivelabs-ai.github.io/">
+<link rel="icon" href="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reactive Labs">
+<meta property="og:title" content="Reactive Labs">
+<meta property="og:description" content="Reactive Labs (reactivelabs-ai) builds open-source RL environments for professional work: robotics, finance, science and operations, in the Harbor format on Hugging Face.">
+<meta property="og:url" content="https://reactivelabs-ai.github.io/">
+<meta property="og:image" content="https://reactivelabs-ai.github.io/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@reactivelabs_ai">
+<link rel="me" href="https://huggingface.co/reactive-labs"><link rel="me" href="https://github.com/reactivelabs-ai"><link rel="me" href="https://x.com/reactivelabs_ai">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://reactivelabs-ai.github.io/#org",
+   "name": "Reactive Labs",
+   "alternateName": [
+    "Reactive Labs AI",
+    "reactivelabs-ai",
+    "reactive-labs",
+    "reactivelabs_ai"
+   ],
+   "url": "https://reactivelabs-ai.github.io/",
+   "logo": "https://reactivelabs-ai.github.io/logo.png",
+   "description": "Reactive Labs (reactivelabs-ai) builds open-source RL environments for professional work: robotics, finance, science and operations, in the Harbor format on Hugging Face.",
+   "sameAs": [
+    "https://huggingface.co/reactive-labs",
+    "https://github.com/reactivelabs-ai",
+    "https://x.com/reactivelabs_ai"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://reactivelabs-ai.github.io/#site",
+   "url": "https://reactivelabs-ai.github.io/",
+   "name": "Reactive Labs",
+   "alternateName": "Reactive Labs AI",
+   "publisher": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "name": "Business Automation",
+   "url": "https://huggingface.co/datasets/reactive-labs/business-automation",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/business-automation"
+   ],
+   "description": "19 operations tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Database Operations",
+   "url": "https://huggingface.co/datasets/reactive-labs/database-operations",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/database-operations"
+   ],
+   "description": "12 operations tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Factory Robotics",
+   "url": "https://huggingface.co/datasets/reactive-labs/factory-robotics",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/factory-robotics"
+   ],
+   "description": "12 robotics tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Investment Banking",
+   "url": "https://huggingface.co/datasets/reactive-labs/investment-banking",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/investment-banking"
+   ],
+   "description": "18 finance tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Odoo Back Office",
+   "url": "https://huggingface.co/datasets/reactive-labs/odoo-back-office",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/odoo-back-office"
+   ],
+   "description": "22 finance tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Operating Policies",
+   "url": "https://huggingface.co/datasets/reactive-labs/operating-policies",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/operating-policies"
+   ],
+   "description": "12 operations tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Operations Planning",
+   "url": "https://huggingface.co/datasets/reactive-labs/operations-planning",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/operations-planning"
+   ],
+   "description": "12 operations tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Robot Commissioning",
+   "url": "https://huggingface.co/datasets/reactive-labs/robot-commissioning",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/robot-commissioning"
+   ],
+   "description": "16 robotics tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Scientific Data Analysis",
+   "url": "https://huggingface.co/datasets/reactive-labs/scientific-data-analysis",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/scientific-data-analysis"
+   ],
+   "description": "12 science tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Security Incident Investigation",
+   "url": "https://huggingface.co/datasets/reactive-labs/security-incident-investigation",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/security-incident-investigation"
+   ],
+   "description": "12 operations tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Sim-to-Real Robotics",
+   "url": "https://huggingface.co/datasets/reactive-labs/sim-to-real-robotics",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/sim-to-real-robotics"
+   ],
+   "description": "13 robotics tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Threat Hunting",
+   "url": "https://huggingface.co/datasets/reactive-labs/threat-hunting",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/threat-hunting"
+   ],
+   "description": "18 operations tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Timed Science Pipelines",
+   "url": "https://huggingface.co/datasets/reactive-labs/timed-science-pipelines",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/timed-science-pipelines"
+   ],
+   "description": "15 science tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "Dataset",
+   "name": "Workcell Manipulation",
+   "url": "https://huggingface.co/datasets/reactive-labs/workcell-manipulation",
+   "sameAs": [
+    "https://hub.harborframework.com/datasets/reactive-labs/workcell-manipulation"
+   ],
+   "description": "15 robotics tasks for agents, Harbor format.",
+   "license": "https://www.apache.org/licenses/LICENSE-2.0",
+   "creator": {
+    "@id": "https://reactivelabs-ai.github.io/#org"
+   },
+   "isAccessibleForFree": true
+  }
+ ]
+}
+</script>
+<style>
+body{margin:0;background:#0D0C0B;color:#EDEAE4;font:17px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 24px 64px}
+img{width:100%;height:auto;display:block}
+h1{font-size:34px;font-weight:600;margin:36px 0 8px}
+h2{font-size:22px;font-weight:600;margin:44px 0 4px}
+h3{font-size:17px;font-weight:600;margin:26px 0 6px;color:#EDEAE4}
+ul{padding-left:20px;margin:8px 0} li{margin:4px 0}
+a{color:#EDEAE4;text-decoration-color:#8A857D;text-underline-offset:3px} a:hover{color:#FF5A1F}
+.n{color:#8A857D;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:14px;margin-left:6px}
+.hub{color:#8A857D;font-size:14px;margin-left:6px}
+pre{background:#1A1917;border:1px solid #2E2B28;padding:12px 14px;overflow-x:auto;font:14px "JetBrains Mono",ui-monospace,monospace}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid #2E2B28;color:#8A857D} footer a{margin-right:16px}
+</style>
+</head>
+<body>
+<main>
+  <img src="banner.png" width="2400" height="800" alt="Reactive Labs: RL environments for robotics, finance, science and operations">
+  <h1>Reactive Labs</h1>
+  <p>Reactive Labs is an organization dedicated to building open-source environments for professional work, covering:</p>
+  <ul>
+      <li><b>Robotics:</b> controllers for simulated factory arms</li>
+      <li><b>Finance:</b> deal models, decks and ERP bookkeeping</li>
+      <li><b>Science:</b> instrument data and compute pipelines</li>
+      <li><b>Operations:</b> planning, databases and incident response</li>
+  </ul>
+  <h2>Datasets</h2>
+  <p>Every set is Apache 2.0 and runs with <a href="https://harborframework.com">Harbor</a>:</p>
+  <pre>harbor run -d reactive-labs/&lt;dataset&gt; -a &lt;agent&gt; -m &lt;model&gt;</pre>
+    <h3>Robotics</h3>
+    <ul>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/factory-robotics">Factory Robotics</a> <span class="n">12 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/factory-robotics">Harbor Hub</a></li>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/robot-commissioning">Robot Commissioning</a> <span class="n">16 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/robot-commissioning">Harbor Hub</a></li>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/sim-to-real-robotics">Sim-to-Real Robotics</a> <span class="n">13 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/sim-to-real-robotics">Harbor Hub</a></li>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/workcell-manipulation">Workcell Manipulation</a> <span class="n">15 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/workcell-manipulation">Harbor Hub</a></li>
+    </ul>
+    <h3>Finance</h3>
+    <ul>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/investment-banking">Investment Banking</a> <span class="n">18 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/investment-banking">Harbor Hub</a></li>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/odoo-back-office">Odoo Back Office</a> <span class="n">22 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/odoo-back-office">Harbor Hub</a></li>
+    </ul>
+    <h3>Science</h3>
+    <ul>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/scientific-data-analysis">Scientific Data Analysis</a> <span class="n">12 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/scientific-data-analysis">Harbor Hub</a></li>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/timed-science-pipelines">Timed Science Pipelines</a> <span class="n">15 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/timed-science-pipelines">Harbor Hub</a></li>
+    </ul>
+    <h3>Operations</h3>
+    <ul>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/business-automation">Business Automation</a> <span class="n">19 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/business-automation">Harbor Hub</a></li>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/database-operations">Database Operations</a> <span class="n">12 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/database-operations">Harbor Hub</a></li>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/operating-policies">Operating Policies</a> <span class="n">12 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/operating-policies">Harbor Hub</a></li>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/operations-planning">Operations Planning</a> <span class="n">12 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/operations-planning">Harbor Hub</a></li>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/security-incident-investigation">Security Incident Investigation</a> <span class="n">12 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/security-incident-investigation">Harbor Hub</a></li>
+      <li><a href="https://huggingface.co/datasets/reactive-labs/threat-hunting">Threat Hunting</a> <span class="n">18 tasks</span> <a class="hub" href="https://hub.harborframework.com/datasets/reactive-labs/threat-hunting">Harbor Hub</a></li>
+    </ul>
+  <footer>
+    <a href="https://huggingface.co/reactive-labs">Hugging Face</a><a href="https://github.com/reactivelabs-ai">GitHub</a><a href="https://x.com/reactivelabs_ai">X</a>
+  </footer>
+</main>
+</body>
+</html>
