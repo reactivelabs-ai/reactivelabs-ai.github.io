@@ -280,6 +280,7 @@ a{color:inherit}
 .btn svg{width:16px;height:16px}
 .ico{display:inline-flex;color:var(--dim)}
 .ico svg{width:18px;height:18px}
+.ico.hf svg{width:22px;height:22px}
 .nav nav a.ico:hover{color:var(--ink)}
 
 /* hero */
@@ -293,28 +294,63 @@ h1{font:600 clamp(30px,3.3vw,46px)/1.15 var(--disp);letter-spacing:-.015em;margi
 .dl-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:18px}
 .dl-head h2{margin:0;font-size:22px}
 .dl-head b{font:600 28px/1 var(--disp)}
-.chart{position:relative;touch-action:pan-y}
+.chart{position:relative}
 .chart svg{display:block}
 .chart .ax{font:11.5px var(--mono);fill:#8A857D}
-.chart .tip{position:absolute;pointer-events:none;white-space:pre;font:12px var(--mono);color:var(--ink);background:var(--panel);border:1px solid var(--line);padding:6px 9px}
 
 /* sections */
 .sec{padding:110px 0}
 h2{font:600 clamp(28px,3.2vw,40px)/1.1 var(--disp);letter-spacing:-.015em;margin:0 0 32px}
 
-/* example tasks: the published banners, one under another */
-.exs{display:grid;gap:28px}
-.ex{display:block;line-height:0;border-radius:14px}
-.ex img{width:100%;height:auto;border-radius:14px;outline:1px solid transparent;outline-offset:3px}
-.ex:hover img{outline-color:var(--dim)}
-.ex:focus-visible{outline:2px solid var(--or);outline-offset:4px}
+/* example tasks: one panel at a time, chosen by tabs; all panels share one grid cell so switching never moves the page */
+.tabs{display:flex;gap:8px;margin-bottom:16px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{all:unset;cursor:pointer;padding:9px 14px;font-size:14px;color:var(--dim);border:1px solid var(--line);white-space:nowrap}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected=true]{color:var(--bg);background:var(--ink);border-color:var(--ink)}
+.tab:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.cards{display:grid}
+.card{grid-area:1/1;display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:auto 1fr;border:1px solid var(--line);background:var(--panel)}
+.card.off{visibility:hidden}
+.c-h{grid-column:1/-1;display:flex;align-items:baseline;gap:14px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.c-h h3{margin:0;font:600 18px/1.25 var(--sans)}
+.c-h span{font-size:14px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c-h a{margin-left:auto;font-size:13.5px;color:var(--dim);text-decoration:none;white-space:nowrap}
+.c-h a:hover{color:var(--ink)}
+.c-b{padding:18px 20px 20px;border-right:1px solid var(--line);font-size:14px;line-height:1.55;min-width:0}
+.c-b:last-child{border-right:0}
+.c-l{margin:0 0 8px;font-size:12.5px;font-weight:600;color:var(--dim)}
+.c-b blockquote{margin:0;color:#D8D4CD;font-size:15px}
+.who{margin:8px 0 0;font-size:12px;color:var(--dim)}
+.c-b table{width:100%;border-collapse:collapse;font-size:13.5px}
+.c-b td{padding:7px 8px 7px 0;border-top:1px solid #1F1D1B;vertical-align:top}
+.c-b tr:first-child td{border-top:0}
+.c-b td.n{font-family:var(--mono);font-size:13px;text-align:right;white-space:nowrap}
+.c-b td.t{text-align:left;color:var(--dim);width:62px}
+.c-b td small{display:block;font-size:11.5px;color:var(--or)}
+.c-b .steps td small{color:var(--dim)}
+.c-b td.pl{font-size:11.5px;color:var(--dim);text-align:right;padding-right:0;width:44px}
+.c-b tr.h td{font-size:11.5px;color:var(--dim);font-family:var(--sans)}
+.c-b td.was{color:var(--dim)}
+.note{margin:10px 0 0;font-size:12px;color:var(--dim)}
+.c-g{display:flex;flex-direction:column}
+.c-g ul{list-style:none;margin:0;padding:0}
+.c-g li{display:grid;grid-template-columns:16px 1fr;gap:6px;padding:4px 0}
+.c-g li i{font-style:normal;color:var(--ok)}
+.c-g li.no i{color:var(--or)}
+.rule{margin:6px 0 0;font-size:12px;color:var(--dim)}
+.rw{display:flex;justify-content:space-between;align-items:baseline;margin-top:auto;padding-top:14px}
+.rw span{font-size:12.5px;color:var(--dim)}
+.rw b{font:600 34px/1 var(--disp)}
+.bar{height:3px;background:var(--line);margin-top:8px}
+.bar i{display:block;height:100%;background:var(--or)}
 
 /* robot scrubbed by scroll: heading, one line, the bare animation */
 .scrub{height:320vh}
 .scrub-in{position:sticky;top:60px;height:calc(100vh - 60px);display:flex;flex-direction:column}
 .scrub-head{width:100%;padding-top:40px}
 .scrub-head h2{margin-bottom:10px}
-.scrub-head p{margin:0;color:#CFCBC4;font-size:17px}
+.scrub-head p{margin:0;color:#CFCBC4;font-size:17px;max-width:720px}
 .scrub canvas{flex:1;min-height:0;width:100%;display:block}
 
 /* datasets: each row opens the dataset on Hugging Face */
@@ -331,10 +367,7 @@ h2{font:600 clamp(28px,3.2vw,40px)/1.1 var(--disp);letter-spacing:-.015em;margin
 .ds:hover .go,.ds:focus-visible .go{color:var(--or)}
 .ds:hover .tc{color:var(--ink)}
 
-footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--dim)}
-footer .wrap{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-footer a{text-decoration:none;color:var(--dim)} footer a:hover{color:var(--ink)}
-footer .sp{margin-left:auto}
+footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:13.5px;color:var(--dim)}
 
 @media (max-width:860px){
   .wrap{padding:0 20px}
@@ -343,15 +376,16 @@ footer .sp{margin-left:auto}
   .nav nav{gap:16px}
   .sec{padding:80px 0}
   .hero .wrap{grid-template-columns:minmax(0,1fr);gap:36px;padding-top:44px;padding-bottom:44px}
-  .exs{gap:20px}
-  .ex,.ex img{border-radius:8px}
+  .card{grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+  .c-h{padding:14px 16px}
+  .c-b{padding:16px;border-right:0;border-bottom:1px solid var(--line)}
+  .c-b:last-child{border-bottom:0}
   .scrub{height:240vh}
   .scrub-head{padding-top:28px}
   .scrub-head p{font-size:15.5px}
   .dom{grid-template-columns:1fr}
   .dom h3{padding:22px 0 6px}
   .ds{padding:15px 10px;margin:0 -10px}
-  footer .sp{margin-left:0;width:100%}
 }
 </style>
 </head>
@@ -363,7 +397,7 @@ footer .sp{margin-left:auto}
       <a class="hide-s" href="#examples">Examples</a>
       <a class="hide-s" href="#datasets">Datasets</a>
       <a class="ico" href="https://x.com/reactivelabs_ai" aria-label="Reactive Labs on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L2 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5Z"/></svg></a>
-      <a class="btn" href="https://huggingface.co/reactive-labs"><svg viewBox="0 0 95 88" aria-hidden="true" fill="none"> <path fill="#FFD21E" d="M47.21 76.5a34.75 34.75 0 1 0 0-69.5 34.75 34.75 0 0 0 0 69.5Z" /> <path fill="#FF9D0B" d="M81.96 41.75a34.75 34.75 0 1 0-69.5 0 34.75 34.75 0 0 0 69.5 0Zm-73.5 0a38.75 38.75 0 1 1 77.5 0 38.75 38.75 0 0 1-77.5 0Z" /> <path fill="#3A3B45" d="M58.5 32.3c1.28.44 1.78 3.06 3.07 2.38a5 5 0 1 0-6.76-2.07c.61 1.15 2.55-.72 3.7-.32ZM34.95 32.3c-1.28.44-1.79 3.06-3.07 2.38a5 5 0 1 1 6.76-2.07c-.61 1.15-2.56-.72-3.7-.32Z" /> <path fill="#FF323D" d="M46.96 56.29c9.83 0 13-8.76 13-13.26 0-2.34-1.57-1.6-4.09-.36-2.33 1.15-5.46 2.74-8.9 2.74-7.19 0-13-6.88-13-2.38s3.16 13.26 13 13.26Z" /> <path fill="#3A3B45" fill-rule="evenodd" d="M39.43 54a8.7 8.7 0 0 1 5.3-4.49c.4-.12.81.57 1.24 1.28.4.68.82 1.37 1.24 1.37.45 0 .9-.68 1.33-1.35.45-.7.89-1.38 1.32-1.25a8.61 8.61 0 0 1 5 4.17c3.73-2.94 5.1-7.74 5.1-10.7 0-2.34-1.57-1.6-4.09-.36l-.14.07c-2.31 1.15-5.39 2.67-8.77 2.67s-6.45-1.52-8.77-2.67c-2.6-1.29-4.23-2.1-4.23.29 0 3.05 1.46 8.06 5.47 10.97Z" clip-rule="evenodd" /> <path fill="#FF9D0B" d="M70.71 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM24.21 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM17.52 48c-1.62 0-3.06.66-4.07 1.87a5.97 5.97 0 0 0-1.33 3.76 7.1 7.1 0 0 0-1.94-.3c-1.55 0-2.95.59-3.94 1.66a5.8 5.8 0 0 0-.8 7 5.3 5.3 0 0 0-1.79 2.82c-.24.9-.48 2.8.8 4.74a5.22 5.22 0 0 0-.37 5.02c1.02 2.32 3.57 4.14 8.52 6.1 3.07 1.22 5.89 2 5.91 2.01a44.33 44.33 0 0 0 10.93 1.6c5.86 0 10.05-1.8 12.46-5.34 3.88-5.69 3.33-10.9-1.7-15.92-2.77-2.78-4.62-6.87-5-7.77-.78-2.66-2.84-5.62-6.25-5.62a5.7 5.7 0 0 0-4.6 2.46c-1-1.26-1.98-2.25-2.86-2.82A7.4 7.4 0 0 0 17.52 48Zm0 4c.51 0 1.14.22 1.82.65 2.14 1.36 6.25 8.43 7.76 11.18.5.92 1.37 1.31 2.14 1.31 1.55 0 2.75-1.53.15-3.48-3.92-2.93-2.55-7.72-.68-8.01.08-.02.17-.02.24-.02 1.7 0 2.45 2.93 2.45 2.93s2.2 5.52 5.98 9.3c3.77 3.77 3.97 6.8 1.22 10.83-1.88 2.75-5.47 3.58-9.16 3.58-3.81 0-7.73-.9-9.92-1.46-.11-.03-13.45-3.8-11.76-7 .28-.54.75-.76 1.34-.76 2.38 0 6.7 3.54 8.57 3.54.41 0 .7-.17.83-.6.79-2.85-12.06-4.05-10.98-8.17.2-.73.71-1.02 1.44-1.02 3.14 0 10.2 5.53 11.68 5.53.11 0 .2-.03.24-.1.74-1.2.33-2.04-4.9-5.2-5.21-3.16-8.88-5.06-6.8-7.33.24-.26.58-.38 1-.38 3.17 0 10.66 6.82 10.66 6.82s2.02 2.1 3.25 2.1c.28 0 .52-.1.68-.38.86-1.46-8.06-8.22-8.56-11.01-.34-1.9.24-2.85 1.31-2.85Z" /> <path fill="#FFD21E" d="M38.6 76.69c2.75-4.04 2.55-7.07-1.22-10.84-3.78-3.77-5.98-9.3-5.98-9.3s-.82-3.2-2.69-2.9c-1.87.3-3.24 5.08.68 8.01 3.91 2.93-.78 4.92-2.29 2.17-1.5-2.75-5.62-9.82-7.76-11.18-2.13-1.35-3.63-.6-3.13 2.2.5 2.79 9.43 9.55 8.56 11-.87 1.47-3.93-1.71-3.93-1.71s-9.57-8.71-11.66-6.44c-2.08 2.27 1.59 4.17 6.8 7.33 5.23 3.16 5.64 4 4.9 5.2-.75 1.2-12.28-8.53-13.36-4.4-1.08 4.11 11.77 5.3 10.98 8.15-.8 2.85-9.06-5.38-10.74-2.18-1.7 3.21 11.65 6.98 11.76 7.01 4.3 1.12 15.25 3.49 19.08-2.12Z" /> <path fill="#FF9D0B" d="M77.4 48c1.62 0 3.07.66 4.07 1.87a5.97 5.97 0 0 1 1.33 3.76 7.1 7.1 0 0 1 1.95-.3c1.55 0 2.95.59 3.94 1.66a5.8 5.8 0 0 1 .8 7 5.3 5.3 0 0 1 1.78 2.82c.24.9.48 2.8-.8 4.74a5.22 5.22 0 0 1 .37 5.02c-1.02 2.32-3.57 4.14-8.51 6.1-3.08 1.22-5.9 2-5.92 2.01a44.33 44.33 0 0 1-10.93 1.6c-5.86 0-10.05-1.8-12.46-5.34-3.88-5.69-3.33-10.9 1.7-15.92 2.78-2.78 4.63-6.87 5.01-7.77.78-2.66 2.83-5.62 6.24-5.62a5.7 5.7 0 0 1 4.6 2.46c1-1.26 1.98-2.25 2.87-2.82A7.4 7.4 0 0 1 77.4 48Zm0 4c-.51 0-1.13.22-1.82.65-2.13 1.36-6.25 8.43-7.76 11.18a2.43 2.43 0 0 1-2.14 1.31c-1.54 0-2.75-1.53-.14-3.48 3.91-2.93 2.54-7.72.67-8.01a1.54 1.54 0 0 0-.24-.02c-1.7 0-2.45 2.93-2.45 2.93s-2.2 5.52-5.97 9.3c-3.78 3.77-3.98 6.8-1.22 10.83 1.87 2.75 5.47 3.58 9.15 3.58 3.82 0 7.73-.9 9.93-1.46.1-.03 13.45-3.8 11.76-7-.29-.54-.75-.76-1.34-.76-2.38 0-6.71 3.54-8.57 3.54-.42 0-.71-.17-.83-.6-.8-2.85 12.05-4.05 10.97-8.17-.19-.73-.7-1.02-1.44-1.02-3.14 0-10.2 5.53-11.68 5.53-.1 0-.19-.03-.23-.1-.74-1.2-.34-2.04 4.88-5.2 5.23-3.16 8.9-5.06 6.8-7.33-.23-.26-.57-.38-.98-.38-3.18 0-10.67 6.82-10.67 6.82s-2.02 2.1-3.24 2.1a.74.74 0 0 1-.68-.38c-.87-1.46 8.05-8.22 8.55-11.01.34-1.9-.24-2.85-1.31-2.85Z" /> <path fill="#FFD21E" d="M56.33 76.69c-2.75-4.04-2.56-7.07 1.22-10.84 3.77-3.77 5.97-9.3 5.97-9.3s.82-3.2 2.7-2.9c1.86.3 3.23 5.08-.68 8.01-3.92 2.93.78 4.92 2.28 2.17 1.51-2.75 5.63-9.82 7.76-11.18 2.13-1.35 3.64-.6 3.13 2.2-.5 2.79-9.42 9.55-8.55 11 .86 1.47 3.92-1.71 3.92-1.71s9.58-8.71 11.66-6.44c2.08 2.27-1.58 4.17-6.8 7.33-5.23 3.16-5.63 4-4.9 5.2.75 1.2 12.28-8.53 13.36-4.4 1.08 4.11-11.76 5.3-10.97 8.15.8 2.85 9.05-5.38 10.74-2.18 1.69 3.21-11.65 6.98-11.76 7.01-4.31 1.12-15.26 3.49-19.08-2.12Z" /> </svg>Hugging Face</a>
+      <a class="ico hf" href="https://huggingface.co/reactive-labs" aria-label="Reactive Labs on Hugging Face"><svg viewBox="0 0 95 88" aria-hidden="true" fill="none"> <path fill="#FFD21E" d="M47.21 76.5a34.75 34.75 0 1 0 0-69.5 34.75 34.75 0 0 0 0 69.5Z" /> <path fill="#FF9D0B" d="M81.96 41.75a34.75 34.75 0 1 0-69.5 0 34.75 34.75 0 0 0 69.5 0Zm-73.5 0a38.75 38.75 0 1 1 77.5 0 38.75 38.75 0 0 1-77.5 0Z" /> <path fill="#3A3B45" d="M58.5 32.3c1.28.44 1.78 3.06 3.07 2.38a5 5 0 1 0-6.76-2.07c.61 1.15 2.55-.72 3.7-.32ZM34.95 32.3c-1.28.44-1.79 3.06-3.07 2.38a5 5 0 1 1 6.76-2.07c-.61 1.15-2.56-.72-3.7-.32Z" /> <path fill="#FF323D" d="M46.96 56.29c9.83 0 13-8.76 13-13.26 0-2.34-1.57-1.6-4.09-.36-2.33 1.15-5.46 2.74-8.9 2.74-7.19 0-13-6.88-13-2.38s3.16 13.26 13 13.26Z" /> <path fill="#3A3B45" fill-rule="evenodd" d="M39.43 54a8.7 8.7 0 0 1 5.3-4.49c.4-.12.81.57 1.24 1.28.4.68.82 1.37 1.24 1.37.45 0 .9-.68 1.33-1.35.45-.7.89-1.38 1.32-1.25a8.61 8.61 0 0 1 5 4.17c3.73-2.94 5.1-7.74 5.1-10.7 0-2.34-1.57-1.6-4.09-.36l-.14.07c-2.31 1.15-5.39 2.67-8.77 2.67s-6.45-1.52-8.77-2.67c-2.6-1.29-4.23-2.1-4.23.29 0 3.05 1.46 8.06 5.47 10.97Z" clip-rule="evenodd" /> <path fill="#FF9D0B" d="M70.71 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM24.21 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM17.52 48c-1.62 0-3.06.66-4.07 1.87a5.97 5.97 0 0 0-1.33 3.76 7.1 7.1 0 0 0-1.94-.3c-1.55 0-2.95.59-3.94 1.66a5.8 5.8 0 0 0-.8 7 5.3 5.3 0 0 0-1.79 2.82c-.24.9-.48 2.8.8 4.74a5.22 5.22 0 0 0-.37 5.02c1.02 2.32 3.57 4.14 8.52 6.1 3.07 1.22 5.89 2 5.91 2.01a44.33 44.33 0 0 0 10.93 1.6c5.86 0 10.05-1.8 12.46-5.34 3.88-5.69 3.33-10.9-1.7-15.92-2.77-2.78-4.62-6.87-5-7.77-.78-2.66-2.84-5.62-6.25-5.62a5.7 5.7 0 0 0-4.6 2.46c-1-1.26-1.98-2.25-2.86-2.82A7.4 7.4 0 0 0 17.52 48Zm0 4c.51 0 1.14.22 1.82.65 2.14 1.36 6.25 8.43 7.76 11.18.5.92 1.37 1.31 2.14 1.31 1.55 0 2.75-1.53.15-3.48-3.92-2.93-2.55-7.72-.68-8.01.08-.02.17-.02.24-.02 1.7 0 2.45 2.93 2.45 2.93s2.2 5.52 5.98 9.3c3.77 3.77 3.97 6.8 1.22 10.83-1.88 2.75-5.47 3.58-9.16 3.58-3.81 0-7.73-.9-9.92-1.46-.11-.03-13.45-3.8-11.76-7 .28-.54.75-.76 1.34-.76 2.38 0 6.7 3.54 8.57 3.54.41 0 .7-.17.83-.6.79-2.85-12.06-4.05-10.98-8.17.2-.73.71-1.02 1.44-1.02 3.14 0 10.2 5.53 11.68 5.53.11 0 .2-.03.24-.1.74-1.2.33-2.04-4.9-5.2-5.21-3.16-8.88-5.06-6.8-7.33.24-.26.58-.38 1-.38 3.17 0 10.66 6.82 10.66 6.82s2.02 2.1 3.25 2.1c.28 0 .52-.1.68-.38.86-1.46-8.06-8.22-8.56-11.01-.34-1.9.24-2.85 1.31-2.85Z" /> <path fill="#FFD21E" d="M38.6 76.69c2.75-4.04 2.55-7.07-1.22-10.84-3.78-3.77-5.98-9.3-5.98-9.3s-.82-3.2-2.69-2.9c-1.87.3-3.24 5.08.68 8.01 3.91 2.93-.78 4.92-2.29 2.17-1.5-2.75-5.62-9.82-7.76-11.18-2.13-1.35-3.63-.6-3.13 2.2.5 2.79 9.43 9.55 8.56 11-.87 1.47-3.93-1.71-3.93-1.71s-9.57-8.71-11.66-6.44c-2.08 2.27 1.59 4.17 6.8 7.33 5.23 3.16 5.64 4 4.9 5.2-.75 1.2-12.28-8.53-13.36-4.4-1.08 4.11 11.77 5.3 10.98 8.15-.8 2.85-9.06-5.38-10.74-2.18-1.7 3.21 11.65 6.98 11.76 7.01 4.3 1.12 15.25 3.49 19.08-2.12Z" /> <path fill="#FF9D0B" d="M77.4 48c1.62 0 3.07.66 4.07 1.87a5.97 5.97 0 0 1 1.33 3.76 7.1 7.1 0 0 1 1.95-.3c1.55 0 2.95.59 3.94 1.66a5.8 5.8 0 0 1 .8 7 5.3 5.3 0 0 1 1.78 2.82c.24.9.48 2.8-.8 4.74a5.22 5.22 0 0 1 .37 5.02c-1.02 2.32-3.57 4.14-8.51 6.1-3.08 1.22-5.9 2-5.92 2.01a44.33 44.33 0 0 1-10.93 1.6c-5.86 0-10.05-1.8-12.46-5.34-3.88-5.69-3.33-10.9 1.7-15.92 2.78-2.78 4.63-6.87 5.01-7.77.78-2.66 2.83-5.62 6.24-5.62a5.7 5.7 0 0 1 4.6 2.46c1-1.26 1.98-2.25 2.87-2.82A7.4 7.4 0 0 1 77.4 48Zm0 4c-.51 0-1.13.22-1.82.65-2.13 1.36-6.25 8.43-7.76 11.18a2.43 2.43 0 0 1-2.14 1.31c-1.54 0-2.75-1.53-.14-3.48 3.91-2.93 2.54-7.72.67-8.01a1.54 1.54 0 0 0-.24-.02c-1.7 0-2.45 2.93-2.45 2.93s-2.2 5.52-5.97 9.3c-3.78 3.77-3.98 6.8-1.22 10.83 1.87 2.75 5.47 3.58 9.15 3.58 3.82 0 7.73-.9 9.93-1.46.1-.03 13.45-3.8 11.76-7-.29-.54-.75-.76-1.34-.76-2.38 0-6.71 3.54-8.57 3.54-.42 0-.71-.17-.83-.6-.8-2.85 12.05-4.05 10.97-8.17-.19-.73-.7-1.02-1.44-1.02-3.14 0-10.2 5.53-11.68 5.53-.1 0-.19-.03-.23-.1-.74-1.2-.34-2.04 4.88-5.2 5.23-3.16 8.9-5.06 6.8-7.33-.23-.26-.57-.38-.98-.38-3.18 0-10.67 6.82-10.67 6.82s-2.02 2.1-3.24 2.1a.74.74 0 0 1-.68-.38c-.87-1.46 8.05-8.22 8.55-11.01.34-1.9-.24-2.85-1.31-2.85Z" /> <path fill="#FFD21E" d="M56.33 76.69c-2.75-4.04-2.56-7.07 1.22-10.84 3.77-3.77 5.97-9.3 5.97-9.3s.82-3.2 2.7-2.9c1.86.3 3.23 5.08-.68 8.01-3.92 2.93.78 4.92 2.28 2.17 1.51-2.75 5.63-9.82 7.76-11.18 2.13-1.35 3.64-.6 3.13 2.2-.5 2.79-9.42 9.55-8.55 11 .86 1.47 3.92-1.71 3.92-1.71s9.58-8.71 11.66-6.44c2.08 2.27-1.58 4.17-6.8 7.33-5.23 3.16-5.63 4-4.9 5.2.75 1.2 12.28-8.53 13.36-4.4 1.08 4.11-11.76 5.3-10.97 8.15.8 2.85 9.05-5.38 10.74-2.18 1.69 3.21-11.65 6.98-11.76 7.01-4.31 1.12-15.26 3.49-19.08-2.12Z" /> </svg></a>
     </nav>
   </div>
 </header>
@@ -371,7 +405,7 @@ footer .sp{margin-left:auto}
 <section class="hero">
   <div class="wrap">
     <div class="hero-copy">
-      <h1>Open RL environments for professional work in robotics, finance, science and operations.</h1>
+      <h1>Open RL environments for professional work</h1>
       <a class="btn solid" href="https://huggingface.co/reactive-labs"><svg viewBox="0 0 95 88" aria-hidden="true" fill="none"> <path fill="#FFD21E" d="M47.21 76.5a34.75 34.75 0 1 0 0-69.5 34.75 34.75 0 0 0 0 69.5Z" /> <path fill="#FF9D0B" d="M81.96 41.75a34.75 34.75 0 1 0-69.5 0 34.75 34.75 0 0 0 69.5 0Zm-73.5 0a38.75 38.75 0 1 1 77.5 0 38.75 38.75 0 0 1-77.5 0Z" /> <path fill="#3A3B45" d="M58.5 32.3c1.28.44 1.78 3.06 3.07 2.38a5 5 0 1 0-6.76-2.07c.61 1.15 2.55-.72 3.7-.32ZM34.95 32.3c-1.28.44-1.79 3.06-3.07 2.38a5 5 0 1 1 6.76-2.07c-.61 1.15-2.56-.72-3.7-.32Z" /> <path fill="#FF323D" d="M46.96 56.29c9.83 0 13-8.76 13-13.26 0-2.34-1.57-1.6-4.09-.36-2.33 1.15-5.46 2.74-8.9 2.74-7.19 0-13-6.88-13-2.38s3.16 13.26 13 13.26Z" /> <path fill="#3A3B45" fill-rule="evenodd" d="M39.43 54a8.7 8.7 0 0 1 5.3-4.49c.4-.12.81.57 1.24 1.28.4.68.82 1.37 1.24 1.37.45 0 .9-.68 1.33-1.35.45-.7.89-1.38 1.32-1.25a8.61 8.61 0 0 1 5 4.17c3.73-2.94 5.1-7.74 5.1-10.7 0-2.34-1.57-1.6-4.09-.36l-.14.07c-2.31 1.15-5.39 2.67-8.77 2.67s-6.45-1.52-8.77-2.67c-2.6-1.29-4.23-2.1-4.23.29 0 3.05 1.46 8.06 5.47 10.97Z" clip-rule="evenodd" /> <path fill="#FF9D0B" d="M70.71 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM24.21 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM17.52 48c-1.62 0-3.06.66-4.07 1.87a5.97 5.97 0 0 0-1.33 3.76 7.1 7.1 0 0 0-1.94-.3c-1.55 0-2.95.59-3.94 1.66a5.8 5.8 0 0 0-.8 7 5.3 5.3 0 0 0-1.79 2.82c-.24.9-.48 2.8.8 4.74a5.22 5.22 0 0 0-.37 5.02c1.02 2.32 3.57 4.14 8.52 6.1 3.07 1.22 5.89 2 5.91 2.01a44.33 44.33 0 0 0 10.93 1.6c5.86 0 10.05-1.8 12.46-5.34 3.88-5.69 3.33-10.9-1.7-15.92-2.77-2.78-4.62-6.87-5-7.77-.78-2.66-2.84-5.62-6.25-5.62a5.7 5.7 0 0 0-4.6 2.46c-1-1.26-1.98-2.25-2.86-2.82A7.4 7.4 0 0 0 17.52 48Zm0 4c.51 0 1.14.22 1.82.65 2.14 1.36 6.25 8.43 7.76 11.18.5.92 1.37 1.31 2.14 1.31 1.55 0 2.75-1.53.15-3.48-3.92-2.93-2.55-7.72-.68-8.01.08-.02.17-.02.24-.02 1.7 0 2.45 2.93 2.45 2.93s2.2 5.52 5.98 9.3c3.77 3.77 3.97 6.8 1.22 10.83-1.88 2.75-5.47 3.58-9.16 3.58-3.81 0-7.73-.9-9.92-1.46-.11-.03-13.45-3.8-11.76-7 .28-.54.75-.76 1.34-.76 2.38 0 6.7 3.54 8.57 3.54.41 0 .7-.17.83-.6.79-2.85-12.06-4.05-10.98-8.17.2-.73.71-1.02 1.44-1.02 3.14 0 10.2 5.53 11.68 5.53.11 0 .2-.03.24-.1.74-1.2.33-2.04-4.9-5.2-5.21-3.16-8.88-5.06-6.8-7.33.24-.26.58-.38 1-.38 3.17 0 10.66 6.82 10.66 6.82s2.02 2.1 3.25 2.1c.28 0 .52-.1.68-.38.86-1.46-8.06-8.22-8.56-11.01-.34-1.9.24-2.85 1.31-2.85Z" /> <path fill="#FFD21E" d="M38.6 76.69c2.75-4.04 2.55-7.07-1.22-10.84-3.78-3.77-5.98-9.3-5.98-9.3s-.82-3.2-2.69-2.9c-1.87.3-3.24 5.08.68 8.01 3.91 2.93-.78 4.92-2.29 2.17-1.5-2.75-5.62-9.82-7.76-11.18-2.13-1.35-3.63-.6-3.13 2.2.5 2.79 9.43 9.55 8.56 11-.87 1.47-3.93-1.71-3.93-1.71s-9.57-8.71-11.66-6.44c-2.08 2.27 1.59 4.17 6.8 7.33 5.23 3.16 5.64 4 4.9 5.2-.75 1.2-12.28-8.53-13.36-4.4-1.08 4.11 11.77 5.3 10.98 8.15-.8 2.85-9.06-5.38-10.74-2.18-1.7 3.21 11.65 6.98 11.76 7.01 4.3 1.12 15.25 3.49 19.08-2.12Z" /> <path fill="#FF9D0B" d="M77.4 48c1.62 0 3.07.66 4.07 1.87a5.97 5.97 0 0 1 1.33 3.76 7.1 7.1 0 0 1 1.95-.3c1.55 0 2.95.59 3.94 1.66a5.8 5.8 0 0 1 .8 7 5.3 5.3 0 0 1 1.78 2.82c.24.9.48 2.8-.8 4.74a5.22 5.22 0 0 1 .37 5.02c-1.02 2.32-3.57 4.14-8.51 6.1-3.08 1.22-5.9 2-5.92 2.01a44.33 44.33 0 0 1-10.93 1.6c-5.86 0-10.05-1.8-12.46-5.34-3.88-5.69-3.33-10.9 1.7-15.92 2.78-2.78 4.63-6.87 5.01-7.77.78-2.66 2.83-5.62 6.24-5.62a5.7 5.7 0 0 1 4.6 2.46c1-1.26 1.98-2.25 2.87-2.82A7.4 7.4 0 0 1 77.4 48Zm0 4c-.51 0-1.13.22-1.82.65-2.13 1.36-6.25 8.43-7.76 11.18a2.43 2.43 0 0 1-2.14 1.31c-1.54 0-2.75-1.53-.14-3.48 3.91-2.93 2.54-7.72.67-8.01a1.54 1.54 0 0 0-.24-.02c-1.7 0-2.45 2.93-2.45 2.93s-2.2 5.52-5.97 9.3c-3.78 3.77-3.98 6.8-1.22 10.83 1.87 2.75 5.47 3.58 9.15 3.58 3.82 0 7.73-.9 9.93-1.46.1-.03 13.45-3.8 11.76-7-.29-.54-.75-.76-1.34-.76-2.38 0-6.71 3.54-8.57 3.54-.42 0-.71-.17-.83-.6-.8-2.85 12.05-4.05 10.97-8.17-.19-.73-.7-1.02-1.44-1.02-3.14 0-10.2 5.53-11.68 5.53-.1 0-.19-.03-.23-.1-.74-1.2-.34-2.04 4.88-5.2 5.23-3.16 8.9-5.06 6.8-7.33-.23-.26-.57-.38-.98-.38-3.18 0-10.67 6.82-10.67 6.82s-2.02 2.1-3.24 2.1a.74.74 0 0 1-.68-.38c-.87-1.46 8.05-8.22 8.55-11.01.34-1.9-.24-2.85-1.31-2.85Z" /> <path fill="#FFD21E" d="M56.33 76.69c-2.75-4.04-2.56-7.07 1.22-10.84 3.77-3.77 5.97-9.3 5.97-9.3s.82-3.2 2.7-2.9c1.86.3 3.23 5.08-.68 8.01-3.92 2.93.78 4.92 2.28 2.17 1.51-2.75 5.63-9.82 7.76-11.18 2.13-1.35 3.64-.6 3.13 2.2-.5 2.79-9.42 9.55-8.55 11 .86 1.47 3.92-1.71 3.92-1.71s9.58-8.71 11.66-6.44c2.08 2.27-1.58 4.17-6.8 7.33-5.23 3.16-5.63 4-4.9 5.2.75 1.2 12.28-8.53 13.36-4.4 1.08 4.11-11.76 5.3-10.97 8.15.8 2.85 9.05-5.38 10.74-2.18 1.69 3.21-11.65 6.98-11.76 7.01-4.31 1.12-15.26 3.49-19.08-2.12Z" /> </svg>Datasets on Hugging Face</a>
     </div>
     <canvas id="field" style="aspect-ratio:140/122" aria-label="A recorded simulator episode of two robot arms refitting a pump cover, drawn in dots"></canvas>
@@ -388,11 +422,37 @@ footer .sp{margin-left:auto}
 <section class="sec" id="examples">
   <div class="wrap">
     <h2>Example tasks</h2>
-    <div class="exs">
-    <a class="ex" href="https://huggingface.co/datasets/reactive-labs/odoo-back-office"><img src="b/odoo-back-office-1600.webp" srcset="b/odoo-back-office-1600.webp 1600w, b/odoo-back-office-2400.webp 2400w" sizes="(max-width:1240px) 100vw, 1240px" width="1600" height="822" loading="lazy" decoding="async" alt="Odoo Back Office: an example task with its request, working files and grading"></a>
-    <a class="ex" href="https://huggingface.co/datasets/reactive-labs/investment-banking"><img src="b/investment-banking-1600.webp" srcset="b/investment-banking-1600.webp 1600w, b/investment-banking-2400.webp 2400w" sizes="(max-width:1240px) 100vw, 1240px" width="1600" height="822" loading="lazy" decoding="async" alt="Investment Banking: an example task with its request, working files and grading"></a>
-    <a class="ex" href="https://huggingface.co/datasets/reactive-labs/workcell-manipulation"><img src="b/workcell-manipulation-1600.webp" srcset="b/workcell-manipulation-1600.webp 1600w, b/workcell-manipulation-2400.webp 2400w" sizes="(max-width:1240px) 100vw, 1240px" width="1600" height="822" loading="lazy" decoding="async" alt="Workcell Manipulation: an example task with its request, working files and grading"></a>
-    <a class="ex" href="https://huggingface.co/datasets/reactive-labs/operating-policies"><img src="b/operating-policies-1600.webp" srcset="b/operating-policies-1600.webp 1600w, b/operating-policies-2400.webp 2400w" sizes="(max-width:1240px) 100vw, 1240px" width="1600" height="822" loading="lazy" decoding="async" alt="Operating Policies: an example task with its request, working files and grading"></a>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-controls="ex-odoo-back-office" aria-selected="true">Odoo Back Office</button>
+      <button class="tab" role="tab" aria-controls="ex-investment-banking" aria-selected="false">Investment Banking</button>
+      <button class="tab" role="tab" aria-controls="ex-workcell-manipulation" aria-selected="false">Workcell Manipulation</button>
+      <button class="tab" role="tab" aria-controls="ex-operating-policies" aria-selected="false">Operating Policies</button>
+    </div>
+    <div class="cards">
+      <div class="card" id="ex-odoo-back-office" role="tabpanel">
+        <div class="c-h"><span>22 tasks in Odoo Back Office</span><a href="https://huggingface.co/datasets/reactive-labs/odoo-back-office">Hugging Face &#8599;</a></div>
+        <div class="c-b"><p class="c-l">Request</p><blockquote>They&#x27;ve moved to Bristol, so please update their address in Odoo, and switch their bank over to the new account in their letter.</blockquote><p class="who">Rafael Duarte, Warehouse Lead</p></div>
+        <div class="c-b"><p class="c-l">Odoo, Vendor Bills</p><table class="rows"><tr><td>BILL/2026/11/0014</td><td class="n">3,640.00</td><td class="pl">Posted</td></tr><tr><td>BILL/2026/10/0013</td><td class="n">1,033.20</td><td class="pl">Paid</td></tr><tr><td>BILL/2026/09/0021<small>AP hold</small></td><td class="n">1,712.00</td><td class="pl">Posted</td></tr></table></div>
+        <div class="c-b c-g"><p class="c-l">Grading</p><ul><li class="ok"><i aria-hidden="true">&#10003;</i><span>New address saved</span></li><li class="ok"><i aria-hidden="true">&#10003;</i><span>Bank details left unchanged</span></li><li class="ok"><i aria-hidden="true">&#10003;</i><span>Open balance 5,352.00</span></li></ul><div class="rw"><span>reward</span><b>1.00</b></div><div class="bar"><i style="width:100.0%"></i></div></div>
+      </div>
+      <div class="card off" id="ex-investment-banking" role="tabpanel" aria-hidden="true">
+        <div class="c-h"><span>18 tasks in Investment Banking</span><a href="https://huggingface.co/datasets/reactive-labs/investment-banking">Hugging Face &#8599;</a></div>
+        <div class="c-b"><p class="c-l">Request</p><blockquote>Halvard have gone to 615 ... Can you redo the debt sizing, S&amp;U, returns and max price on the IG notes and turn those pages?</blockquote><p class="who">Fergus Achterberg, MD</p></div>
+        <div class="c-b"><p class="c-l">Brackenridge_LBO_v10.xlsx</p><table class="rows"><tr><td>Sizing EBITDA</td><td class="n">54.97</td></tr><tr><td>Notes issue size</td><td class="n">155.00</td></tr><tr><td>IRR to Halvard</td><td class="n">8.9%</td></tr></table></div>
+        <div class="c-b c-g"><p class="c-l">Grading</p><ul><li class="ok"><i aria-hidden="true">&#10003;</i><span>EBITDA 54.97</span></li><li class="ok"><i aria-hidden="true">&#10003;</i><span>Notes issue size 155.0</span></li><li class="no"><i aria-hidden="true">&#10007;</i><span>IRR over seven years</span></li></ul><div class="rw"><span>reward</span><b>0.88</b></div><div class="bar"><i style="width:88.0%"></i></div></div>
+      </div>
+      <div class="card off" id="ex-workcell-manipulation" role="tabpanel" aria-hidden="true">
+        <div class="c-h"><span>15 tasks in Workcell Manipulation</span><a href="https://huggingface.co/datasets/reactive-labs/workcell-manipulation">Hugging Face &#8599;</a></div>
+        <div class="c-b"><p class="c-l">Request</p><blockquote>The SO-101 arm has to sort each click-and-collect drop into the FRESH and PANTRY bins without crushing or tipping the egg cup.</blockquote><p class="who">Store automation, Oakhollow Grocers</p></div>
+        <div class="c-b"><p class="c-l">Rollout in MuJoCo</p><table class="steps"><tr><td class="n t">5.3 s</td><td>Egg cup grasp, under 15 N</td></tr><tr><td class="n t">9.8 s</td><td>Egg cup into FRESH</td></tr><tr><td class="n t">29.3 s</td><td>Spice jar into PANTRY</td></tr></table></div>
+        <div class="c-b c-g"><p class="c-l">Grading</p><ul><li class="ok"><i aria-hidden="true">&#10003;</i><span>Nominal cell</span></li><li class="no"><i aria-hidden="true">&#10007;</i><span>Shifted cell: egg cup squeezed</span></li><li class="ok"><i aria-hidden="true">&#10003;</i><span>Sensor fault reported</span></li></ul><div class="rw"><span>reward</span><b>0.967</b></div><div class="bar"><i style="width:96.7%"></i></div></div>
+      </div>
+      <div class="card off" id="ex-operating-policies" role="tabpanel" aria-hidden="true">
+        <div class="c-h"><span>12 tasks in Operating Policies</span><a href="https://huggingface.co/datasets/reactive-labs/operating-policies">Hugging Face &#8599;</a></div>
+        <div class="c-b"><p class="c-l">Request</p><blockquote>I want the ordering rule for the quarter that starts Monday 8 March written as a policy the bench can run every morning.</blockquote><p class="who">Hal Brennan, Director of Laboratory Operations</p></div>
+        <div class="c-b"><p class="c-l">PLT-Plan, one quarter</p><table class="compare"><tr class="h"><td></td><td class="n">before</td><td class="n">policy</td></tr><tr><td>Days short of reserve</td><td class="n was">10</td><td class="n">0</td></tr><tr><td>Units outdated</td><td class="n was">27</td><td class="n">12</td></tr><tr><td>Cost, $ thousand</td><td class="n was">464</td><td class="n">406</td></tr></table></div>
+        <div class="c-b c-g"><p class="c-l">Grading</p><ul><li class="ok"><i aria-hidden="true">&#10003;</i><span>Reserve met at all 91 reviews</span></li><li class="ok"><i aria-hidden="true">&#10003;</i><span>A valid order every day</span></li><li class="ok"><i aria-hidden="true">&#10003;</i><span>Under 100 ms a call</span></li></ul><div class="rw"><span>reward</span><b>0.68</b></div><div class="bar"><i style="width:68.0%"></i></div></div>
+      </div>
     </div>
   </div>
 </section>
@@ -400,8 +460,8 @@ footer .sp{margin-left:auto}
 <section class="scrub" id="robot">
   <div class="scrub-in">
     <div class="wrap scrub-head">
-      <h2>Example robotic task</h2>
-      <p>A Franka arm works through a service order on a live power shelf: turn the key, enter the code, reset the breaker.</p>
+      <h2>Robotics</h2>
+      <p>Alongside the datasets of professional work, we publish robotics tasks simulated in MuJoCo. The agent writes the controller for a robot arm, and the grader runs it on hidden episodes with shifted layouts, sensor noise and faults.</p>
     </div>
     <canvas aria-label="A recorded simulator episode of a robot arm servicing a power shelf, drawn in dots; it moves as the page scrolls"></canvas>
   </div>
@@ -441,9 +501,7 @@ footer .sp{margin-left:auto}
 </main>
 <footer>
   <div class="wrap">
-    <a class="brand" href="#top"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="5" cy="5" r="3.6" fill="#EDEAE4"/><circle cx="15" cy="5" r="3.6" fill="#EDEAE4"/><circle cx="25" cy="5" r="3.6" fill="#FF5A1F"/><circle cx="5" cy="15" r="3.6" fill="#EDEAE4"/><circle cx="15" cy="15" r="3.6" fill="#EDEAE4"/><circle cx="25" cy="15" r="3.6" fill="#EDEAE4"/><circle cx="5" cy="25" r="3.6" fill="#EDEAE4"/><circle cx="15" cy="25" r="3.6" fill="#EDEAE4"/><circle cx="25" cy="25" r="3.6" fill="#EDEAE4"/></svg>Reactive Labs</a>
-    <a href="https://huggingface.co/reactive-labs">Hugging Face</a><a href="https://x.com/reactivelabs_ai">X</a>
-    <span class="sp">Released under Apache 2.0.</span>
+    <span>Released under Apache 2.0.</span>
   </div>
 </footer>
 <script>window.SITE={"atlas":{"hero":{"src":"a/r3.webp","n":226,"cols":15,"w":140,"h":122,"t":[0.0,0.4,0.8,1.2,1.6,2.0,2.4,2.8,3.2,3.6,4.0,4.4,4.8,5.2,5.6,6.0,6.4,6.8,7.2,7.6,8.0,8.4,8.8,9.2,9.6,10.0,10.4,10.8,11.2,11.6,12.0,12.4,12.8,13.2,13.6,14.0,14.4,14.8,15.2,15.6,16.0,16.4,16.8,17.2,17.6,18.0,18.4,18.8,19.2,19.6,20.0,20.4,20.8,21.2,21.6,22.0,22.4,22.8,23.2,23.6,24.0,24.4,24.8,25.2,25.6,26.0,26.4,26.8,27.2,27.6,28.0,28.4,28.8,29.2,29.6,30.0,30.4,30.8,31.2,31.6,32.0,32.4,32.8,33.2,33.6,34.0,34.4,34.8,35.2,35.6,36.0,36.4,36.8,37.2,37.6,38.0,38.4,38.8,39.2,39.6,40.0,40.4,40.8,41.2,41.6,42.0,42.4,42.8,43.2,43.6,44.0,44.4,44.8,45.2,45.6,46.0,46.4,46.8,47.2,47.6,48.0,48.4,48.8,49.2,49.6,50.0,50.4,50.8,51.2,51.6,52.0,52.4,52.8,53.2,53.6,54.0,54.4,54.8,55.2,55.6,56.0,56.4,56.8,57.2,57.6,58.0,58.4,58.8,59.2,59.6,60.0,60.4,60.8,61.2,61.6,62.0,62.4,62.8,63.2,63.6,64.0,64.4,64.8,65.2,65.6,66.0,66.4,66.8,67.2,67.6,68.0,68.4,68.8,69.2,69.6,70.0,70.4,70.8,71.2,71.6,72.0,72.4,72.8,73.2,73.6,74.0,74.4,74.8,75.2,75.6,76.0,76.4,76.8,77.2,77.6,78.0,78.4,78.8,79.2,79.6,80.0,80.4,80.8,81.2,81.6,82.0,82.4,82.8,83.2,83.6,84.0,84.4,84.8,85.2,85.6,86.0,86.4,86.8,87.2,87.6,88.0,88.4,88.8,89.2,89.6,90.0],"task":"r3-002"},"scrub":{"src":"a/r2.webp","n":301,"cols":19,"w":140,"h":166,"t":[0.0,0.3,0.6,0.9,1.2,1.5,1.8,2.1,2.4,2.7,3.0,3.3,3.6,3.9,4.2,4.5,4.8,5.1,5.4,5.7,6.0,6.3,6.6,6.9,7.2,7.5,7.8,8.1,8.4,8.7,9.0,9.3,9.6,9.9,10.2,10.5,10.8,11.1,11.4,11.7,12.0,12.3,12.6,12.9,13.2,13.5,13.8,14.1,14.4,14.7,15.0,15.3,15.6,15.9,16.2,16.5,16.8,17.1,17.4,17.7,18.0,18.3,18.6,18.9,19.2,19.5,19.8,20.1,20.4,20.7,21.0,21.3,21.6,21.9,22.2,22.5,22.8,23.1,23.4,23.7,24.0,24.3,24.6,24.9,25.2,25.5,25.8,26.1,26.4,26.7,27.0,27.3,27.6,27.9,28.2,28.5,28.8,29.1,29.4,29.7,30.0,30.3,30.6,30.9,31.2,31.5,31.8,32.1,32.4,32.7,33.0,33.3,33.6,33.9,34.2,34.5,34.8,35.1,35.4,35.7,36.0,36.3,36.6,36.9,37.2,37.5,37.8,38.1,38.4,38.7,39.0,39.3,39.6,39.9,40.2,40.5,40.8,41.1,41.4,41.7,42.0,42.3,42.6,42.9,43.2,43.5,43.8,44.1,44.4,44.7,45.0,45.3,45.6,45.9,46.2,46.5,46.8,47.1,47.4,47.7,48.0,48.3,48.6,48.9,49.2,49.5,49.8,50.1,50.4,50.7,51.0,51.3,51.6,51.9,52.2,52.5,52.8,53.1,53.4,53.7,54.0,54.3,54.6,54.9,55.2,55.5,55.8,56.1,56.4,56.7,57.0,57.3,57.6,57.9,58.2,58.5,58.8,59.1,59.4,59.7,60.0,60.3,60.6,60.9,61.2,61.5,61.8,62.1,62.4,62.7,63.0,63.3,63.6,63.9,64.2,64.5,64.8,65.1,65.4,65.7,66.0,66.3,66.6,66.9,67.2,67.5,67.8,68.1,68.4,68.7,69.0,69.3,69.6,69.9,70.2,70.5,70.8,71.1,71.4,71.7,72.0,72.3,72.6,72.9,73.2,73.5,73.8,74.1,74.4,74.7,75.0,75.3,75.6,75.9,76.2,76.5,76.8,77.1,77.4,77.7,78.0,78.3,78.6,78.9,79.2,79.5,79.8,80.1,80.4,80.7,81.0,81.3,81.6,81.9,82.2,82.5,82.8,83.1,83.4,83.7,84.0,84.3,84.6,84.9,85.2,85.5,85.8,86.1,86.4,86.7,87.0,87.3,87.6,87.9,88.2,88.5,88.8,89.1,89.4,89.7,90.0],"task":"r2-005"}},"downloads":[[1795219200,0],[1795230000,0],[1795267500,40],[1795356420,168],[1795442880,201],[1795585620,243],[1795672080,312],[1795844820,803],[1795931280,1036],[1796017680,1140],[1796104080,1269],[1796190480,1374],[1796277000,1819],[1796298960,2380],[1796434860,3621],[1796472660,3776],[1796555460,6009],[1796654460,6374],[1796736360,6696]]}</script>
@@ -643,21 +701,20 @@ function hero() {
 }
 
 // ---------------------------------------------------------------- downloads: one line, hover shows the reading
-function chart() {
+function chart() {   // a static line: no hover, points or tooltip (owner, 2026-12-08)
   const box = document.querySelector('#downloads .chart'), D = S.downloads;
   if (!box || !D || D.length < 2) return;
   const NS = 'http://www.w3.org/2000/svg', MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const day = t => { const d = new Date(t * 1000); return `${MON[d.getUTCMonth()]} ${d.getUTCDate()}`; };
   const fmt = n => n.toLocaleString('en-US');
-  let W = 0, X, Y, svg, hair, dot, tip;
   function draw() {
-    W = box.clientWidth;
+    const W = box.clientWidth;
     const H = W < 600 ? 220 : 300, L = 8, R = 8, T = 24, B = 28;
     const t0 = D[0][0], t1 = D[D.length - 1][0], vmax = D[D.length - 1][1];
     const step = [100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 50000].find(s => vmax / s <= 4) || 100000;
     const ymax = step * Math.ceil(vmax / step);
-    X = t => L + (W - L - R) * (t - t0) / (t1 - t0);
-    Y = v => T + (H - T - B) * (1 - v / ymax);
+    const X = t => L + (W - L - R) * (t - t0) / (t1 - t0);
+    const Y = v => T + (H - T - B) * (1 - v / ymax);
     let h = `<svg xmlns="${NS}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">`;
     for (let v = step; v <= ymax; v += step)
       h += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#2E2B28"/><text x="${L}" y="${Y(v) - 6}" class="ax">${fmt(v)}</text>`;
@@ -666,30 +723,12 @@ function chart() {
     for (let k = 0; k <= days; k += every) { const t = t0 + k * 86400; if (t <= t1) h += `<text x="${X(t)}" y="${H - 8}" class="ax" text-anchor="${k ? 'middle' : 'start'}">${day(t)}</text>`; }
     const line = D.map(([t, v], i) => `${i ? 'L' : 'M'}${X(t).toFixed(1)},${Y(v).toFixed(1)}`).join('');
     h += `<path d="${line}L${X(t1)},${Y(0)}L${X(t0)},${Y(0)}Z" fill="#FF5A1F" fill-opacity=".07"/>`;
-    h += `<path d="${line}" fill="none" stroke="#FF5A1F" stroke-width="2" stroke-linejoin="round"/>`;
-    h += `<line class="hair" y1="${T}" y2="${Y(0)}" stroke="#8A857D" visibility="hidden"/><circle class="pt" r="4" fill="#FF5A1F" stroke="#0D0C0B" stroke-width="2" visibility="hidden"/></svg>`;
-    box.innerHTML = h + '<div class="tip" hidden></div>';
-    svg = box.querySelector('svg'); hair = svg.querySelector('.hair'); dot = svg.querySelector('.pt'); tip = box.querySelector('.tip');
+    h += `<path d="${line}" fill="none" stroke="#FF5A1F" stroke-width="2" stroke-linejoin="round"/></svg>`;
+    box.innerHTML = h;
   }
-  function hover(e) {
-    const r = svg.getBoundingClientRect(), x = e.clientX - r.left;
-    let i = 0;
-    for (let j = 1; j < D.length; j++) if (Math.abs(X(D[j][0]) - x) < Math.abs(X(D[i][0]) - x)) i = j;
-    const [t, v] = D[i], px = X(t), py = Y(v);
-    hair.setAttribute('x1', px); hair.setAttribute('x2', px); hair.setAttribute('visibility', 'visible');
-    dot.setAttribute('cx', px); dot.setAttribute('cy', py); dot.setAttribute('visibility', 'visible');
-    const d = new Date(t * 1000);
-    tip.textContent = `${day(t)}, ${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')} UTC  ${fmt(v)}`;
-    tip.hidden = false;
-    tip.style.left = Math.min(Math.max(px - tip.offsetWidth / 2, 0), W - tip.offsetWidth) + 'px';
-    tip.style.top = Math.max(py - 40, 0) + 'px';
-  }
-  function leave() { if (!svg) return; hair.setAttribute('visibility', 'hidden'); dot.setAttribute('visibility', 'hidden'); tip.hidden = true; }
   draw();
-  let pw = W;
+  let pw = box.clientWidth;
   addEventListener('resize', () => { if (box.clientWidth !== pw) { pw = box.clientWidth; draw(); } }, {passive: true});
-  box.addEventListener('pointermove', hover);
-  box.addEventListener('pointerleave', leave);
 }
 
 // ---------------------------------------------------------------- robot scrubbed by scroll
@@ -715,7 +754,16 @@ function scrub() {
   onScreen(sec, on => { if (on && !dots.at) loadAtlas(S.atlas.scrub, !dots.gl).then(a => { dots.atlas(a); k = -1; update(); }); }, '300px');
 }
 
-hero(); chart(); scrub();
+// ---------------------------------------------------------------- example tasks: one at a time, switched by tabs
+function examples() {
+  const tabs = [...document.querySelectorAll('#examples .tab')], cards = [...document.querySelectorAll('#examples .card')];
+  tabs.forEach((t, i) => t.addEventListener('click', () => {
+    tabs.forEach((u, j) => u.setAttribute('aria-selected', i === j));
+    cards.forEach((c, j) => { c.classList.toggle('off', i !== j); if (i === j) c.removeAttribute('aria-hidden'); else c.setAttribute('aria-hidden', 'true'); });
+  }));
+}
+
+hero(); chart(); examples(); scrub();
 })();
 </script>
 </body>
