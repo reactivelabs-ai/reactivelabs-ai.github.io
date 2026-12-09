@@ -511,7 +511,7 @@ h2{font:600 clamp(28px,3.2vw,40px)/1.1 var(--disp);letter-spacing:-.015em;margin
 
 /* datasets: the Hugging Face collections, two columns, every dataset listed */
 .colls{column-count:2;column-gap:20px}
-.coll{border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));border-top:2px solid var(--c);border-radius:12px;overflow:hidden;break-inside:avoid;margin-bottom:20px}
+.coll{container-type:inline-size;border:1px solid color-mix(in srgb,var(--c) 30%,var(--line));border-top:2px solid var(--c);border-radius:12px;overflow:hidden;break-inside:avoid;margin-bottom:20px}
 .coll .ch{display:flex;align-items:center;gap:16px;padding:18px 20px;text-decoration:none;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--c) 7%,transparent)}
 .coll .ch svg [fill="#FF5A1F"]{fill:var(--c)}
 .coll .ch svg{width:64px;height:50px;flex:none}
@@ -530,6 +530,8 @@ h2{font:600 clamp(28px,3.2vw,40px)/1.1 var(--disp);letter-spacing:-.015em;margin
 .ds:hover,.ds:focus-visible{background:var(--panel);outline:0}
 .ds:hover .dn{color:#fff}
 .ds:hover .st{color:#CFCBC4}
+/* a narrow card stacks every row (name, then stats) so rows never mix one- and two-line layouts */
+@container (max-width:520px){.ds{flex-direction:column;align-items:flex-start;gap:6px}}
 
 footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:13.5px;color:var(--dim)}
 
