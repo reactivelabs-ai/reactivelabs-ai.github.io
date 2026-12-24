@@ -971,9 +971,10 @@ h1{font:600 clamp(30px,3.3vw,46px)/1.15 var(--disp);letter-spacing:-.015em;margi
 .chart .ln{font:12.5px var(--sans);fill:#D8D4CD}
 .chart .lv{font:12px var(--mono);fill:#8A857D}
 .key{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px;font-size:13.5px;color:#D8D4CD}
-.key li{display:flex;align-items:center;gap:10px}
+.key li{display:flex;align-items:center;gap:10px;min-width:0}
+.key li span{min-width:0;overflow-wrap:anywhere}
 .key i{width:16px;height:2px;flex:none}
-.key b{margin-left:auto;font:400 12.5px var(--mono);color:var(--dim)}
+.key b{margin-left:auto;flex:none;white-space:nowrap;font:400 12.5px var(--mono);color:var(--dim);font-variant-numeric:tabular-nums}
 .dl .cap{margin:0 0 6px;font-size:13.5px;color:var(--dim)}
 .dl .wrap>*{max-width:880px;margin-left:auto;margin-right:auto}
 
@@ -1373,7 +1374,7 @@ def decide(self, obs):
         <li><a class="ds" href="https://huggingface.co/datasets/reactive-labs/dafny-verification" target="_blank" rel="noopener noreferrer"><span class="dn">Dafny Verification</span><span class="st"><span title="Rows"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M2.5 3.5h11v9h-11zM2.5 6.5h11M2.5 9.5h11"/></svg><b>41</b></span><span title="Downloads"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 2.5v7.5M4.8 7l3.2 3.2L11.2 7M3 13.2h10"/></svg><b data-k="dl:dafny-verification">27</b></span><span title="Likes"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M8 13.3S2.4 10 2.4 6.1A2.9 2.9 0 0 1 8 4.9a2.9 2.9 0 0 1 5.6 1.2C13.6 10 8 13.3 8 13.3Z"/></svg><b data-k="lk:dafny-verification">1</b></span></span></a></li>
         <li><a class="ds" href="https://huggingface.co/datasets/reactive-labs/c-verification" target="_blank" rel="noopener noreferrer"><span class="dn">C Verification</span><span class="st"><span title="Rows"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M2.5 3.5h11v9h-11zM2.5 6.5h11M2.5 9.5h11"/></svg><b>12</b></span><span title="Downloads"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 2.5v7.5M4.8 7l3.2 3.2L11.2 7M3 13.2h10"/></svg><b data-k="dl:c-verification">0</b></span><span title="Likes"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M8 13.3S2.4 10 2.4 6.1A2.9 2.9 0 0 1 8 4.9a2.9 2.9 0 0 1 5.6 1.2C13.6 10 8 13.3 8 13.3Z"/></svg><b data-k="lk:c-verification">1</b></span></span></a></li>
         <li><a class="ds" href="https://huggingface.co/datasets/reactive-labs/hardware-verilog-verification" target="_blank" rel="noopener noreferrer"><span class="dn">Hardware Verilog Verification</span><span class="st"><span title="Rows"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M2.5 3.5h11v9h-11zM2.5 6.5h11M2.5 9.5h11"/></svg><b>100</b></span><span title="Downloads"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 2.5v7.5M4.8 7l3.2 3.2L11.2 7M3 13.2h10"/></svg><b data-k="dl:hardware-verilog-verification">0</b></span><span title="Likes"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M8 13.3S2.4 10 2.4 6.1A2.9 2.9 0 0 1 8 4.9a2.9 2.9 0 0 1 5.6 1.2C13.6 10 8 13.3 8 13.3Z"/></svg><b data-k="lk:hardware-verilog-verification">1</b></span></span></a></li>
-        <li><a class="ds" href="https://huggingface.co/datasets/reactive-labs/lean-formal-verification" target="_blank" rel="noopener noreferrer"><span class="dn">Lean Formal Verification</span><span class="st"><span title="Rows"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M2.5 3.5h11v9h-11zM2.5 6.5h11M2.5 9.5h11"/></svg><b>100</b></span><span title="Downloads"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 2.5v7.5M4.8 7l3.2 3.2L11.2 7M3 13.2h10"/></svg><b data-k="dl:lean-formal-verification">0</b></span><span title="Likes"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M8 13.3S2.4 10 2.4 6.1A2.9 2.9 0 0 1 8 4.9a2.9 2.9 0 0 1 5.6 1.2C13.6 10 8 13.3 8 13.3Z"/></svg><b data-k="lk:lean-formal-verification">0</b></span></span></a></li>
+        <li><a class="ds" href="https://huggingface.co/datasets/reactive-labs/lean-formal-verification" target="_blank" rel="noopener noreferrer"><span class="dn">Lean Formal Verification</span><span class="st"><span title="Rows"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M2.5 3.5h11v9h-11zM2.5 6.5h11M2.5 9.5h11"/></svg><b>100</b></span><span title="Downloads"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M8 2.5v7.5M4.8 7l3.2 3.2L11.2 7M3 13.2h10"/></svg><b data-k="dl:lean-formal-verification">0</b></span><span title="Likes"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" d="M8 13.3S2.4 10 2.4 6.1A2.9 2.9 0 0 1 8 4.9a2.9 2.9 0 0 1 5.6 1.2C13.6 10 8 13.3 8 13.3Z"/></svg><b data-k="lk:lean-formal-verification">1</b></span></span></a></li>
       </ul>
     </div>
     <div class="coll" id="c-healthcare" style="--c:#2EC4C6;order:6">
@@ -1532,9 +1533,22 @@ function chart() {
   const day = t => { const d = new Date(t * 1000); return `${MON[d.getUTCMonth()]} ${d.getUTCDate()}`; };
   const fmt = n => n.toLocaleString('en-US'), esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const INKS = ['#EDEAE4', '#B4AFA6', '#8A857D', '#67635D'];
+  const _mc = document.createElement('canvas').getContext('2d');
+  const tw = (s, f) => { _mc.font = f; return _mc.measureText(s).width; };
+  const clip = (s, maxW, f) => {
+    if (tw(s, f) <= maxW) return s;
+    let lo = 0, hi = s.length;
+    while (lo < hi) { const m = (lo + hi + 1) >> 1; if (tw(s.slice(0, m) + '…', f) <= maxW) lo = m; else hi = m - 1; }
+    return s.slice(0, Math.max(1, lo)).trimEnd() + '…';
+  };
   function draw() {
     const W = box.clientWidth, side = W >= 720;
-    const H = W < 600 ? 260 : 380, L = 8, R = side ? 236 : 8, T = 24, B = 28;
+    const fName = '12.5px Inter,system-ui,sans-serif', fVal = '12px "JetBrains Mono",monospace';
+    const topVals = D.top.map(s => s.pts.length ? s.pts[s.pts.length - 1][1] : 0);
+    const maxName = D.top.length ? Math.max(...D.top.map(s => tw(s.name, fName))) : 0;
+    const maxVal = topVals.length ? Math.max(...topVals.map(v => tw(fmt(v), fVal))) : 0;
+    const R = side ? Math.min(Math.round(W * 0.48), Math.max(248, Math.ceil(40 + maxName + 16 + maxVal + 4))) : 8;
+    const H = W < 600 ? 260 : 380, L = 8, T = 24, B = 28;
     const tot = D.total, t0 = tot[0][0], t1 = tot[tot.length - 1][0], vmax = tot[tot.length - 1][1];
     const step = [100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 50000].find(s => vmax / s <= 4) || 100000;
     const ymax = step * Math.ceil(vmax * 1.04 / step);
@@ -1553,21 +1567,23 @@ function chart() {
     h += `<path d="${line}" fill="none" stroke="#FF5A1F" stroke-width="2.25" stroke-linejoin="round"/>`;
     const xe = W - R;
     if (side) {
-      const lx = xe + 18, yt = Y(vmax);
+      const lx = xe + 16, nx = lx + 20, vx = W - 2, yt = Y(vmax);
+      const availName = Math.max(60, vx - maxVal - 12 - nx);
       h += `<text x="${lx}" y="${yt + 7}" class="lt">${fmt(vmax)}</text><text x="${lx}" y="${yt + 26}" class="ll">all datasets</text>`;
-      const labs = D.top.map((s, i) => ({s, i, v: s.pts.length ? s.pts[s.pts.length - 1][1] : 0}))
+      const labs = D.top.map((s, i) => ({s, i, v: topVals[i]}))
         .map(o => Object.assign(o, {y0: Y(o.v), y: Y(o.v)})).sort((a, b) => a.y - b.y);
       let floor = yt + 52;
       for (const o of labs) { o.y = Math.max(o.y, floor); floor = o.y + 22; }
       const over = labs.length ? labs[labs.length - 1].y - (H - B) : 0;
       if (over > 0) labs.forEach(o => { o.y -= over; });
       for (const o of labs) {
-        h += `<path d="M${xe + 3},${o.y0.toFixed(1)}L${xe + 10},${o.y0.toFixed(1)}L${lx - 4},${(o.y - 4).toFixed(1)}L${lx + 14},${(o.y - 4).toFixed(1)}" fill="none" stroke="${INKS[o.i]}" stroke-width="1.5"/>`;
-        h += `<text x="${lx + 22}" y="${o.y}" class="ln">${esc(o.s.name)} <tspan class="lv">${fmt(o.v)}</tspan></text>`;
+        h += `<path d="M${xe + 3},${o.y0.toFixed(1)}L${xe + 9},${o.y0.toFixed(1)}L${lx - 3},${(o.y - 4).toFixed(1)}L${lx + 12},${(o.y - 4).toFixed(1)}" fill="none" stroke="${INKS[o.i]}" stroke-width="1.5"/>`;
+        h += `<text x="${nx}" y="${o.y}" class="ln">${esc(clip(o.s.name, availName, fName))}</text>`;
+        h += `<text x="${vx}" y="${o.y}" class="lv" text-anchor="end">${fmt(o.v)}</text>`;
       }
     }
-    box.innerHTML = h + '</svg>' + (side ? '' : '<ul class="key"><li><i style="background:#FF5A1F"></i>All datasets<b>' + fmt(vmax) + '</b></li>' +
-      D.top.map((s, i) => `<li><i style="background:${INKS[i]}"></i>${esc(s.name)}<b>${fmt(s.pts.length ? s.pts[s.pts.length - 1][1] : 0)}</b></li>`).join('') + '</ul>');
+    box.innerHTML = h + '</svg>' + (side ? '' : '<ul class="key"><li><i style="background:#FF5A1F"></i><span>All datasets</span><b>' + fmt(vmax) + '</b></li>' +
+      D.top.map((s, i) => `<li><i style="background:${INKS[i]}"></i><span>${esc(s.name)}</span><b>${fmt(topVals[i])}</b></li>`).join('') + '</ul>');
   }
   draw();
   let pw = box.clientWidth;
