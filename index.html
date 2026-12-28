@@ -1368,61 +1368,37 @@ h2{font:600 clamp(28px,3.2vw,40px)/1.1 var(--disp);letter-spacing:-.015em;margin
 .codebox .dl-add{color:#6ED4A5;background:rgba(63,191,138,.09)}
 .sec-poc{display:flex;flex-direction:column;flex:1;min-height:0;gap:6px}
 
-/* formal verification: QuorumCore Raft trace & strengthening clauses */
+/* formal verification: QuorumCore Raft invariant & strengthening clauses */
 .fv-wrap{display:flex;flex-direction:column;gap:10px;padding:16px 18px;height:100%}
-.fv-svg{display:block;width:100%;height:auto;max-height:118px;flex:none}
-.fv-svg .fn{opacity:.22;transition:opacity .22s ease-out}
-.fv-svg .fn.on{opacity:1}
-.fv-svg .fn rect{fill:#1A1917;stroke:var(--line);stroke-width:1.2}
-.fv-svg .fn.on rect{stroke:#5E5A54}
-.fv-svg .ftk{font:600 10.5px var(--mono);fill:var(--ink)}
-.fv-svg .fsub{font:10px var(--sans);fill:var(--dim)}
-.fv-svg .fe{stroke:#5E5A54;stroke-width:1.4;opacity:.2;transition:opacity .22s ease-out}
-.fv-svg .fe.on{opacity:1}
-.fv-svg .fcti-e{fill:none;stroke:var(--or);stroke-width:1.3;stroke-dasharray:3 3;opacity:0;transition:opacity .25s ease-out}
-.fv-svg .fcti-e.on{opacity:1}
-.fv-svg .fcti{opacity:0;transition:opacity .25s ease-out}
-.fv-svg .fcti.on{opacity:1}
-.fv-svg .fcti rect{fill:#261610;stroke:var(--or);stroke-width:1.2}
-.fv-svg .fcti text{font:600 10.5px var(--mono);fill:#FFB08E}
 
-/* media & 3d: Blender glulam portal arch elevation & geometry audit */
-.b3d-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;padding:16px 18px;height:100%}
+/* media & 3d: Blender 4.0 Cycles studio before/after 3D render & geometry audit */
+.b3d-grid{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:18px;padding:16px 18px;height:100%}
 .b3d-vis,.b3d-side{display:flex;flex-direction:column;min-width:0}
-.b3d-svg{display:block;width:100%;height:auto;margin:auto 0}
-.b3d-svg .axl{stroke:#2E2B28;stroke-width:1}
-.b3d-svg .bay{fill:rgba(255,90,31,.05);stroke:#3B2922;stroke-dasharray:3 3}
-.b3d-svg .clr{stroke:var(--or);stroke-width:1.2;stroke-dasharray:4 3}
-.b3d-svg .clr2{stroke:#5E5A54;stroke-width:1;stroke-dasharray:3 3}
-.b3d-svg .clrt{font:10px var(--mono);fill:#FF8C61}
-.b3d-svg .clrt2,.b3d-svg .axt{font:10px var(--mono);fill:var(--dim)}
-.b3d-svg .rib-ref{fill:none;stroke:#4A4642;stroke-width:3;stroke-linecap:round}
-.b3d-svg .rib-bad{fill:none;stroke:#E5534B;stroke-width:2.6;stroke-linecap:round;transition:opacity .3s ease-out}
-.b3d-svg .rib-bad.off,.b3d-svg .badt.off{opacity:0}
-.b3d-svg .badt{font:10.5px var(--mono);fill:#E57368;transition:opacity .3s ease-out}
-.b3d-svg .rib-fix{fill:none;stroke:#3FBF8A;stroke-width:3;stroke-linecap:round;opacity:0;transition:opacity .3s ease-out}
-.b3d-svg .rib-fix.on,.b3d-svg .fixt.on{opacity:1}
-.b3d-svg .fixt{font:10.5px var(--mono);fill:#6ED4A5;opacity:0;transition:opacity .3s ease-out}
+.b3d-stage{position:relative;flex:1;min-height:220px;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#0E0E0D}
+.b3d-img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 52%}
+.b3d-after{position:absolute;inset:0;clip-path:inset(0 100% 0 0);transition:clip-path 1.15s cubic-bezier(.22,1,.36,1)}
+.b3d-stage.on .b3d-after{clip-path:inset(0 0% 0 0)}
+.b3d-wipe{position:absolute;top:0;bottom:0;left:0;width:2px;background:var(--or);box-shadow:0 0 12px rgba(255,90,31,.7);opacity:0;pointer-events:none;transition:left 1.15s cubic-bezier(.22,1,.36,1),opacity .2s ease-out}
+.b3d-stage.on .b3d-wipe{left:100%;opacity:0;animation:b3dwipe 1.15s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes b3dwipe{0%{left:0;opacity:1}85%{opacity:1}100%{left:100%;opacity:0}}
+.b3d-tag{position:absolute;left:10px;bottom:10px;padding:4px 8px;border-radius:4px;background:rgba(14,14,13,.86);border:1px solid rgba(255,90,31,.4);font:11px var(--mono);color:#FFB08E;transition:color .25s ease-out,border-color .25s ease-out}
+.b3d-tag.on{color:#6ED4A5;border-color:rgba(63,191,138,.45)}
+.b3d-cap{display:flex;justify-content:space-between;gap:8px;margin-top:8px;font:11px var(--mono);color:var(--dim);white-space:nowrap}
 .b3d-side .dtbl b{font-weight:400;color:#E57368;transition:color .25s}
 .b3d-side .dtbl b.on{color:#6ED4A5}
 .b3d-side .dtbl tr.r-edit{opacity:1}
 
-/* science: Solis Structure QC Ramachandran plot & audit */
-.bio-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:18px;padding:16px 18px;height:100%}
+/* science: Solis Structure QC 3D shaded PDB ribbon & defect audit */
+.bio-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:18px;padding:16px 18px;height:100%}
 .bio-vis,.bio-side{display:flex;flex-direction:column;min-width:0}
-.rama-svg{display:block;width:100%;max-width:316px;height:auto;margin:auto}
-.rama-svg .axb{fill:#100F0E;stroke:#2E2B28;stroke-width:1}
-.rama-svg .axl{stroke:#24221F;stroke-width:1;stroke-dasharray:2 3}
-.rama-svg .rreg{fill:rgba(94,156,242,.12);stroke:rgba(94,156,242,.38);stroke-width:1}
-.rama-svg .rlab{font:9.5px var(--mono);fill:#8AB5F0}
-.rama-svg .axt{font:10px var(--mono);fill:var(--dim)}
-.rama-svg .rdot{opacity:0;transition:opacity .22s ease-out}
-.rama-svg .rdot.on{opacity:1}
-.rama-svg .rdot.ok{fill:#B4AFA6}
-.rama-svg .rdot.gly{fill:#5E9CF2}
-.rama-svg .rdot.bad{fill:var(--or)}
-.rama-svg .rout{font:600 9.5px var(--mono);fill:#FF8C61;opacity:0;transition:opacity .25s ease-out}
-.rama-svg .rout.on{opacity:1}
+.mol-wrap{display:flex;flex-direction:column;flex:1;min-height:0}
+.mol3d{display:block;width:100%;flex:1;min-height:240px;border:1px solid var(--line);border-radius:8px;background:#0E0E0D}
+.mol-lg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font:11px var(--mono);color:var(--dim)}
+.mol-lg span{display:inline-flex;align-items:center;gap:6px}
+.mol-lg i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.mol-lg .mk-out{background:var(--or)}
+.mol-lg .mk-cis{background:#5E9CF2}
+.mol-lg .mk-brk{background:#E57368;border-radius:1px;width:12px;height:2px}
 .bio-side .bio-v{color:var(--ink);white-space:nowrap}
 
 /* datasets: the Hugging Face collections in two columns of even height (tools/site.py, columns()) */
@@ -1551,9 +1527,9 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:13.5px;col
         <div class="xreq"><p>&ldquo;After staging incident INC-4102, build an inductive invariant checker for QuorumCore that accepts all reachable Raft states and rejects every 1-step CTI.&rdquo;</p><span>Reliability Engineering, QuorumCore</span><a href="https://huggingface.co/datasets/reactive-labs/systems-formal-verification" target="_blank" rel="noopener noreferrer">Hugging Face &#8599;</a></div>
         <div class="stage"><div class="src"><div class="sh">/app/<span>24 files</span></div><ul><li data-t="hot@200-3600 seen@3600"><i class="b b-md">MD</i><span>tickets/INC-4102-split-brain-term7.md</span></li><li data-t="hot@5520-8920 seen@8920"><i class="b b-md">MD</i><span>specs/raft_tla_notes.md</span></li><li><i class="b b-py">PY</i><span>quorumcore/spec_predicates.py</span></li><li><i class="b b-py">PY</i><span>quorumcore/transition.py</span></li><li><i class="b b-json">JSON</i><span>traces/nominal_election.json</span></li><li><i class="b b-json">JSON</i><span>configs/cluster_prod.json</span></li></ul><div class="sh so">output/</div><ul><li class="new" data-t="on@10690"><i class="b b-py">PY</i><span>inductive_verifier.py</span></li></ul></div><div class="win w-fv"><div class="wt"><b>QuorumCore</b><span>output/inductive_verifier.py</span></div><div class="wb"><div class="fv-wrap"><div class="subh">Strengthened invariant — output/inductive_verifier.py</div><div class="codebox"><div class="dl-ctx" data-t="on@3720">  def is_inductive(state: RaftState) -&gt; bool:</div><div class="dl-del" data-t="on@3960">-     return election_safety(state) and log_matching(state)</div><div class="dl-add" data-t="on@4200">+     if not (election_safety(state) and log_matching(state)): return False</div><div class="dl-add" data-t="on@4440">+     if not quorum_leader_support(state): return False  # rejects unsupported_leader CTI</div><div class="dl-add" data-t="on@4680">+     if not inflight_rpc_consistency(state): return False</div><div class="dl-add" data-t="on@4920">+     return commit_quorum_bound(state)</div></div><div class="subh">1-step consecution &amp; CTI checks</div><table class="dtbl"><tr><th>Clause</th><th>Condition</th><th>Status</th></tr><tr data-t="on@9040"><td class="sc-u">election_safety</td><td class="sc-d">At most one leader per term</td><td class="sc-r ok">PASS</td></tr><tr data-t="on@9320"><td class="sc-u">log_matching</td><td class="sc-d">Identical prefix on matching (index, term)</td><td class="sc-r ok">PASS</td></tr><tr data-t="on@9600"><td class="sc-u">quorum_leader_support</td><td class="sc-d">Leader holds majority RequestVoteResp</td><td class="sc-r ok">PASS</td></tr><tr data-t="on@9880"><td class="sc-u">inflight_rpc_consistency</td><td class="sc-d">AppendEntries prev_log matches sender</td><td class="sc-r ok">PASS</td></tr><tr data-t="on@10160"><td class="sc-u">commit_quorum_bound</td><td class="sc-d">Current-term commit replicated on quorum</td><td class="sc-r ok">PASS</td></tr></table><div class="vbar" data-t="on@10690"><span>Initiation &amp; consecution: Inv(pre) /\ T =&gt; Inv(post)</span><b>1.00</b></div></div><div class="peek doc" data-t="on@200-3600"><div class="ph"><i class="b b-md">MD</i>tickets/INC-4102-split-brain-term7.md</div><div class="pb"><p><b>INC-4102 (SEV-1):</b> During a network partition with out-of-order RPCs, a leader with an outdated log committed a prior-term entry by counting replicas.</p><p>Bare <code>ElectionSafety /\ LogMatching</code> is not inductive: 1-step consecution hits unreachable CTIs with unsupported leaders and malformed in-flight RPCs.</p></div></div><div class="peek doc" data-t="on@5520-8920"><div class="ph"><i class="b b-md">MD</i>specs/raft_tla_notes.md</div><div class="pb"><p><b>Strengthening clauses:</b></p><p>1. Leader quorum vote support &amp; candidate self-vote consistency.<br>2. In-flight <code>RequestVoteResp</code> and <code>AppendEntries</code> term/prefix validity.<br>3. Contiguous monotonic log terms and quorum replication for current-term commits.</p></div></div></div></div></div>
       </div>
-      <div class="xcard off" id="ex-blender-studio-production" role="tabpanel" data-loop="12420" aria-hidden="true">
+      <div class="xcard off" id="ex-blender-studio-production" role="tabpanel" data-loop="12520" aria-hidden="true">
         <div class="xreq"><p>&ldquo;Structural QC rejected pavilion_master.blend. Repair the non-manifold glulam ribs, restore missing UVs and lift the mid-span sag above the 3.70 m gallery clearance.&rdquo;</p><span>M. Lindqvist, ArchViz Art Director</span><a href="https://huggingface.co/datasets/reactive-labs/blender-studio-production" target="_blank" rel="noopener noreferrer">Hugging Face &#8599;</a></div>
-        <div class="stage"><div class="src"><div class="sh">/app/<span>16 files</span></div><ul><li data-t="hot@200-3600 seen@3600"><i class="b b-md">MD</i><span>docs/art_director_review_r3.md</span></li><li><i class="b b-blend">BLEND</i><span>scenes/pavilion_master.blend</span></li><li><i class="b b-json">JSON</i><span>config/asset_manifest.json</span></li><li><i class="b b-py">PY</i><span>scripts/local_smoke_check.py</span></li></ul><div class="sh so">output/</div><ul><li class="new" data-t="on@5220"><i class="b b-blend">BLEND</i><span>pavilion_repaired.blend</span></li><li class="new" data-t="on@9220"><i class="b b-json">JSON</i><span>geometry_audit.json</span></li></ul></div><div class="win w-b3d"><div class="wt"><b>Blender 4.2</b><span>pavilion_master.blend — 02_Roof_Structure</span></div><div class="wb"><div class="b3d-grid"><div class="b3d-vis"><div class="subh">Pavilion roof elevation (02_Roof_Structure)</div><svg class="b3d-svg" viewBox="0 0 380 246"><line class="axl" x1="32" y1="226" x2="348" y2="226"/><line class="axl" x1="32" y1="20" x2="32" y2="226"/><rect class="bay" x="105" y="103" width="170" height="123"/><line class="clr" x1="32" y1="103" x2="348" y2="103"/><text class="clrt" x="344" y="98" text-anchor="end">3.70 m central bay clearance</text><line class="clr2" x1="32" y1="130" x2="348" y2="130"/><text class="clrt2" x="344" y="142" text-anchor="end">2.90 m span min</text><path class="rib-ref" d="M 42,126 Q 190,14 338,126"/><path class="rib-bad" data-t="off@4070" d="M 42,126 C 110,96 145,168 190,168 C 235,168 270,96 338,126"/><text class="badt" data-t="off@4070" x="190" y="184" text-anchor="middle">Rib 03, 05 sag (Z = 1.95 m)</text><path class="rib-fix" data-t="on@4070" d="M 42,126 Q 190,14 338,126"/><text class="fixt" data-t="on@4070" x="190" y="64" text-anchor="middle">All 7 ribs watertight, Z_bay = 4.18 m</text><text class="axt" x="190" y="241" text-anchor="middle">Gallery span Y (-6.5 m to +6.5 m)</text></svg></div><div class="b3d-side"><div class="subh">Rib geometry audit</div><table class="dtbl"><tr><th>Rib</th><th>Non-man.</th><th>Bay min Z</th><th>UV</th></tr><tr><td>Roof_Rib_01</td><td>0</td><td>4.18 m</td><td>UVMap</td></tr><tr><td>Roof_Rib_02</td><td>0</td><td>4.18 m</td><td>UVMap</td></tr><tr class="r-edit" data-t="on@4070"><td>Roof_Rib_03</td><td><b data-t="on@4070" data-v="0">8</b></td><td><b data-t="on@4070" data-v="4.18 m">1.95</b></td><td><b data-t="on@4070" data-v="UVMap">UVMap</b></td></tr><tr class="r-edit" data-t="on@4470"><td>Roof_Rib_04</td><td><b data-t="on@4470" data-v="0">0</b></td><td><b data-t="on@4470" data-v="4.18 m">4.18 m</b></td><td><b data-t="on@4470" data-v="UVMap">none</b></td></tr><tr class="r-edit" data-t="on@4870"><td>Roof_Rib_05</td><td><b data-t="on@4870" data-v="0">8</b></td><td><b data-t="on@4870" data-v="4.18 m">1.95</b></td><td><b data-t="on@4870" data-v="UVMap">UVMap</b></td></tr><tr><td>Roof_Rib_06</td><td>0</td><td>4.18 m</td><td>UVMap</td></tr><tr><td>Roof_Rib_07</td><td>0</td><td>4.18 m</td><td>UVMap</td></tr></table><div class="vbar" data-t="on@9220"><span>7 / 7 ribs manifold &amp; clear</span><b>1.00</b></div></div></div><div class="peek doc" data-t="on@200-3600"><div class="ph"><i class="b b-md">MD</i>docs/art_director_review_r3.md</div><div class="pb"><p><b>1. Glulam Roof Rib Topology &amp; Clearance</b></p><p>Two interior ribs came back with inverted normals, missing end caps, loose vertices and a mid-span sag into the exhibition clearance zone.</p><p><b>Rule:</b> all seven ribs watertight manifold with <code>UVMap</code>, full span <code>Z &gt;= 2.90 m</code>, central gallery bay (<code>|Y| &lt;= 3.5 m</code>) <code>Z &gt;= 3.70 m</code>.</p></div></div><div class="peek code" data-t="on@5720-9020"><div class="ph"><i class="b b-json">JSON</i>output/geometry_audit.json</div><div class="pb"><pre>{
+        <div class="stage"><div class="src"><div class="sh">/app/<span>16 files</span></div><ul><li data-t="hot@200-3600 seen@3600"><i class="b b-md">MD</i><span>docs/art_director_review_r3.md</span></li><li><i class="b b-blend">BLEND</i><span>scenes/pavilion_master.blend</span></li><li><i class="b b-json">JSON</i><span>config/asset_manifest.json</span></li><li><i class="b b-py">PY</i><span>scripts/local_smoke_check.py</span></li></ul><div class="sh so">output/</div><ul><li class="new" data-t="on@5220"><i class="b b-blend">BLEND</i><span>pavilion_repaired.blend</span></li><li class="new" data-t="on@9320"><i class="b b-json">JSON</i><span>geometry_audit.json</span></li></ul></div><div class="win w-b3d"><div class="wt"><b>Blender 4.0</b><span>pavilion_master.blend — 02_Roof_Structure</span></div><div class="wb"><div class="b3d-grid"><div class="b3d-vis"><div class="subh">Pavilion roof structure — Cycles 3D viewport</div><div class="b3d-stage" data-t="on@4070"><img class="b3d-img" src="m/pavilion_before.webp" alt="Lakeside Pavilion in Blender before repair: glulam ribs 03 and 05 sagging below the 3.70 m clearance plane"><div class="b3d-after"><img class="b3d-img" src="m/pavilion_after.webp" alt="Lakeside Pavilion in Blender after repair: all seven glulam ribs watertight at 4.18 m clearance"></div><div class="b3d-wipe" aria-hidden="true"></div><div class="b3d-tag" data-t="on@4070" data-v="Repaired: 7/7 watertight (4.18 m)">Before: Rib 03, 05 sag (1.95 m)</div></div><div class="b3d-cap"><span>Cycles 3D studio render</span><span>3.70 m clearance</span></div></div><div class="b3d-side"><div class="subh">Rib geometry audit</div><table class="dtbl"><tr><th>Rib</th><th>Non-man.</th><th>Bay min Z</th><th>UV</th></tr><tr><td>Roof_Rib_01</td><td>0</td><td>4.18 m</td><td>UVMap</td></tr><tr><td>Roof_Rib_02</td><td>0</td><td>4.18 m</td><td>UVMap</td></tr><tr class="r-edit" data-t="on@4070"><td>Roof_Rib_03</td><td><b data-t="on@4070" data-v="0">8</b></td><td><b data-t="on@4070" data-v="4.18 m">1.95</b></td><td><b data-t="on@4070" data-v="UVMap">UVMap</b></td></tr><tr class="r-edit" data-t="on@4470"><td>Roof_Rib_04</td><td><b data-t="on@4470" data-v="0">0</b></td><td><b data-t="on@4470" data-v="4.18 m">4.18 m</b></td><td><b data-t="on@4470" data-v="UVMap">none</b></td></tr><tr class="r-edit" data-t="on@4870"><td>Roof_Rib_05</td><td><b data-t="on@4870" data-v="0">8</b></td><td><b data-t="on@4870" data-v="4.18 m">1.95</b></td><td><b data-t="on@4870" data-v="UVMap">UVMap</b></td></tr><tr><td>Roof_Rib_06</td><td>0</td><td>4.18 m</td><td>UVMap</td></tr><tr><td>Roof_Rib_07</td><td>0</td><td>4.18 m</td><td>UVMap</td></tr></table><div class="vbar" data-t="on@9320"><span>7 / 7 ribs manifold &amp; clear</span><b>1.00</b></div></div></div><div class="peek doc" data-t="on@200-3600"><div class="ph"><i class="b b-md">MD</i>docs/art_director_review_r3.md</div><div class="pb"><p><b>1. Glulam Roof Rib Topology &amp; Clearance</b></p><p>Two interior ribs came back with inverted normals, missing end caps, loose vertices and a mid-span sag into the exhibition clearance zone.</p><p><b>Rule:</b> all seven ribs watertight manifold with <code>UVMap</code>, full span <code>Z &gt;= 2.90 m</code>, central gallery bay (<code>|Y| &lt;= 3.5 m</code>) <code>Z &gt;= 3.70 m</code>.</p></div></div><div class="peek code" data-t="on@5820-9120"><div class="ph"><i class="b b-json">JSON</i>output/geometry_audit.json</div><div class="pb"><pre>{
   "repaired_ribs": ["Roof_Rib_03", "Roof_Rib_04", "Roof_Rib_05"],
   "ribs": {
     "Roof_Rib_03": {"non_manifold_edges": 0, "loose_verts": 0,
@@ -1564,7 +1540,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:13.5px;col
       </div>
       <div class="xcard off" id="ex-protein-structure-engineering" role="tabpanel" data-loop="13690" aria-hidden="true">
         <div class="xreq"><p>&ldquo;Audit structure.pdb across all chains for missing-loop chain breaks, non-proline cis-peptide bonds and Ramachandran (phi, psi) backbone outliers per SOP-SQ-01.&rdquo;</p><span>Structure QC Core, Solis</span><a href="https://huggingface.co/datasets/reactive-labs/protein-structure-engineering" target="_blank" rel="noopener noreferrer">Hugging Face &#8599;</a></div>
-        <div class="stage"><div class="src"><div class="sh">/app/<span>3 files</span></div><ul><li data-t="hot@200-3600 seen@3600"><i class="b b-md">MD</i><span>drive/sops/SOP-SQ-01_rama_cis_audit.md</span></li><li data-t="hot@5620-8820 seen@8820"><i class="b b-pdb">PDB</i><span>case/sample_pdb/structure.pdb</span></li></ul><div class="sh so">output/</div><ul><li class="new" data-t="on@10490"><i class="b b-py">PY</i><span>rama_audit.py</span></li></ul></div><div class="win w-bio"><div class="wt"><b>Solis QC</b><span>structure.pdb — Chains Q, T, U</span></div><div class="wb"><div class="bio-grid"><div class="bio-vis"><div class="subh">Ramachandran (phi, psi) — structure.pdb</div><svg class="rama-svg" viewBox="0 0 316 298"><line class="axl" x1="164.0" y1="14" x2="164.0" y2="274"/><line class="axl" x1="34" y1="144.0" x2="294" y2="144.0"/><rect class="axb" x="34" y="14" width="260" height="260"/><rect class="rreg" x="48.4" y="122.3" width="97.5" height="79.4" rx="3"/><text class="rlab" x="97.2" y="162.1" text-anchor="middle" dominant-baseline="central">alpha</text><rect class="rreg" x="34.0" y="14.0" width="97.5" height="68.6" rx="3"/><text class="rlab" x="82.8" y="48.3" text-anchor="middle" dominant-baseline="central">beta</text><rect class="rreg" x="189.3" y="86.2" width="43.3" height="50.6" rx="3"/><text class="rlab" x="210.9" y="111.5" text-anchor="middle" dominant-baseline="central">alpha-L</text><circle class="rdot ok" data-t="on@3720" cx="120.7" cy="176.5" r="3.2"/><circle class="rdot ok" data-t="on@3810" cx="117.8" cy="174.3" r="3.2"/><circle class="rdot ok" data-t="on@3900" cx="122.8" cy="178.7" r="3.2"/><circle class="rdot ok" data-t="on@3990" cx="119.2" cy="177.2" r="3.2"/><circle class="rdot ok" data-t="on@4080" cx="122.1" cy="175.1" r="3.2"/><circle class="rdot ok" data-t="on@4170" cx="116.3" cy="175.8" r="3.2"/><circle class="rdot ok" data-t="on@4260" cx="124.3" cy="177.2" r="3.2"/><circle class="rdot ok" data-t="on@4350" cx="119.9" cy="172.9" r="3.2"/><circle class="rdot gly" data-t="on@4620" cx="246.3" cy="239.3" r="3.8"/><circle class="rdot bad" data-t="on@4870" cx="250.7" cy="245.1" r="4.2"/><circle class="rdot bad" data-t="on@5050" cx="255.0" cy="248.0" r="4.2"/><circle class="rdot bad" data-t="on@5230" cx="249.2" cy="250.2" r="4.2"/><text class="rout" data-t="on@5370" x="283.9" y="263.9" text-anchor="end">Q:80, T:103, U:21</text><text class="axt" x="164" y="293" text-anchor="middle">phi (deg) [-180 to +180]</text><text class="axt" x="12" y="144" text-anchor="middle" transform="rotate(-90 12 144)">psi (deg)</text></svg></div><div class="bio-side"><div class="subh">Audit output — chains Q, T, U (66 residues)</div><table class="dtbl"><tr><th>Category</th><th>Residues</th><th>Metric</th></tr><tr data-t="on@8940"><td class="sc-u">chain_breaks</td><td class="bio-v">Q:68, T:97, U:15</td><td class="sc-d">6.20 A &gt; 2.0 A</td></tr><tr data-t="on@9200"><td class="sc-u">non_pro_cis_peptides</td><td class="bio-v">Q:77, T:91, U:30</td><td class="sc-d">|omega| = 0.0 deg</td></tr><tr data-t="on@9460"><td class="sc-u">ramachandran_outliers</td><td class="bio-v">Q:80, T:103, U:21</td><td class="sc-d">phi +120, psi -140</td></tr><tr data-t="on@9720"><td class="sc-u">cis-PRO excluded</td><td class="bio-v">Q:65, T:100, U:27</td><td class="sc-d">allowed per SOP</td></tr><tr data-t="on@9980"><td class="sc-u">GLY excluded</td><td class="bio-v">T:94</td><td class="sc-d">allowed per SOP</td></tr></table><div class="vbar" data-t="on@10490"><span>12 / 12 hidden PDB complexes matched</span><b>1.00</b></div></div></div><div class="peek doc" data-t="on@200-3600"><div class="ph"><i class="b b-md">MD</i>SOP-SQ-01_rama_cis_audit.md</div><div class="pb"><p><b>1. Chain breaks:</b> <code>dist(C[i-1], N[i]) &gt; 2.0 A</code>.<br><b>2. Non-Pro cis-peptides:</b> <code>|omega| &lt; 30 deg</code> and <code>resname != PRO</code>.<br><b>3. Ramachandran outliers:</b> unbroken flanking bonds, <code>resname != GLY</code>, outside alpha-helix, beta-sheet and left-handed alpha regions.</p></div></div><div class="peek code" data-t="on@5620-8820"><div class="ph"><i class="b b-pdb">PDB</i>case/sample_pdb/structure.pdb</div><div class="pb"><pre>ATOM    432  N   LEU Q  77      14.218  -6.041   8.912  1.00 20.00  N
+        <div class="stage"><div class="src"><div class="sh">/app/<span>3 files</span></div><ul><li data-t="hot@200-3600 seen@3600"><i class="b b-md">MD</i><span>drive/sops/SOP-SQ-01_rama_cis_audit.md</span></li><li data-t="hot@5620-8820 seen@8820"><i class="b b-pdb">PDB</i><span>case/sample_pdb/structure.pdb</span></li></ul><div class="sh so">output/</div><ul><li class="new" data-t="on@10490"><i class="b b-py">PY</i><span>rama_audit.py</span></li></ul></div><div class="win w-bio"><div class="wt"><b>Solis QC</b><span>structure.pdb — Chains Q, T, U</span></div><div class="wb"><div class="bio-grid"><div class="bio-vis"><div class="subh">3D backbone &amp; defect map — structure.pdb</div><div class="mol-wrap"><canvas class="mol3d" data-run="pdb@0" data-pdb='{"chains":[{"id":"Q","res":[[62,-8.81,-12.09,-4.2],[63,-8.42,-8.43,-5.14],[64,-10.01,-7.29,-1.88],[65,-9.28,-9.95,-1.69],[66,-12.67,-10.04,0.04],[67,-13.36,-6.41,-0.85],[68,-6.06,-4.94,-1.86],[69,-5.68,-1.28,-2.8],[70,-7.26,-0.14,0.46],[71,-4.95,-2.35,2.51],[72,-1.87,-1.01,0.73],[73,-2.92,2.59,1.34],[74,-3.47,1.94,5.05],[75,-6.15,3.39,7.32],[76,-7.38,5.74,4.6],[77,-5.78,3.77,3.49],[78,-4.56,6.81,1.56],[79,-6.67,9.17,3.67],[80,-5.33,7.67,6.9],[81,-7.19,7.08,10.17],[82,-10.27,8.9,8.9],[83,-10.33,6.85,5.69]]},{"id":"U","res":[[12,-6.04,-12.96,-8.43],[13,-5.66,-9.3,-9.37],[14,-7.25,-8.15,-6.11],[15,1.24,-7.06,-4.56],[16,1.62,-3.39,-5.51],[17,0.04,-2.25,-2.25],[18,2.35,-4.46,-0.19],[19,5.43,-3.12,-1.97],[20,4.38,0.48,-1.36],[21,3.83,-0.17,2.35],[22,1.15,1.28,4.62],[23,-0.08,3.63,1.89],[24,-0.33,0.8,-0.62],[25,0.42,0.88,-4.35],[26,0.92,4.65,-4.3],[27,0.99,3.66,-1.71],[28,-1.05,6.82,-1.18],[29,-1.2,7.51,-4.91],[30,-0.4,4.9,-4.48],[31,1.95,5.86,-7.31],[32,0.78,9.48,-7.22],[33,1.32,9.7,-3.46]]},{"id":"T","res":[[88,4.59,-12.39,0.01],[89,4.97,-8.73,-0.94],[90,3.38,-7.59,2.33],[91,4.11,-10.25,2.52],[92,0.73,-10.34,4.25],[93,0.03,-6.71,3.36],[94,0.88,-7.3,-0.3],[95,2.65,-4.96,-2.72],[96,2.62,-2.12,-0.19],[97,11.03,-1.1,1.39],[98,11.41,2.56,0.45],[99,9.83,3.7,3.71],[100,10.55,1.04,3.9],[101,7.17,0.95,5.63],[102,6.48,4.58,4.74],[103,7.33,3.99,1.08],[104,9.09,6.33,-1.34],[105,9.06,9.17,1.19],[106,10.54,6.96,3.9],[107,13.34,5.8,1.61],[108,14.23,9.38,0.68],[109,14.38,10.43,4.33]]}],"breaks":[["Q",67,68],["T",96,97],["U",14,15]],"cis":[["Q",77],["T",91],["U",30]],"outliers":[["Q",80],["T",103],["U",21]],"t":{"breaks":3720,"cis":4270,"outliers":4820}}' aria-label="Rotating 3D shaded protein backbone of structure.pdb chains Q, U and T with chain breaks, cis-peptides and Ramachandran outliers highlighted"></canvas><div class="mol-lg"><span><i class="mk-out"></i>Outlier (Q:80, T:103, U:21)</span><span><i class="mk-cis"></i>Non-Pro cis</span><span><i class="mk-brk"></i>Chain break</span></div></div></div><div class="bio-side"><div class="subh">Audit output — chains Q, T, U (66 residues)</div><table class="dtbl"><tr><th>Category</th><th>Residues</th><th>Metric</th></tr><tr data-t="on@8940"><td class="sc-u">chain_breaks</td><td class="bio-v">Q:68, T:97, U:15</td><td class="sc-d">6.20 A &gt; 2.0 A</td></tr><tr data-t="on@9200"><td class="sc-u">non_pro_cis_peptides</td><td class="bio-v">Q:77, T:91, U:30</td><td class="sc-d">|omega| = 0.0 deg</td></tr><tr data-t="on@9460"><td class="sc-u">ramachandran_outliers</td><td class="bio-v">Q:80, T:103, U:21</td><td class="sc-d">phi +120, psi -140</td></tr><tr data-t="on@9720"><td class="sc-u">cis-PRO excluded</td><td class="bio-v">Q:65, T:100, U:27</td><td class="sc-d">allowed per SOP</td></tr><tr data-t="on@9980"><td class="sc-u">GLY excluded</td><td class="bio-v">T:94</td><td class="sc-d">allowed per SOP</td></tr></table><div class="vbar" data-t="on@10490"><span>12 / 12 hidden PDB complexes matched</span><b>1.00</b></div></div></div><div class="peek doc" data-t="on@200-3600"><div class="ph"><i class="b b-md">MD</i>SOP-SQ-01_rama_cis_audit.md</div><div class="pb"><p><b>1. Chain breaks:</b> <code>dist(C[i-1], N[i]) &gt; 2.0 A</code>.<br><b>2. Non-Pro cis-peptides:</b> <code>|omega| &lt; 30 deg</code> and <code>resname != PRO</code>.<br><b>3. Ramachandran outliers:</b> unbroken flanking bonds, <code>resname != GLY</code>, outside alpha-helix, beta-sheet and left-handed alpha regions.</p></div></div><div class="peek code" data-t="on@5620-8820"><div class="ph"><i class="b b-pdb">PDB</i>case/sample_pdb/structure.pdb</div><div class="pb"><pre>ATOM    432  N   LEU Q  77      14.218  -6.041   8.912  1.00 20.00  N
 ATOM    433  CA  LEU Q  77      15.104  -4.892   9.104  1.00 20.00  C
 ATOM    441  N   THR Q  80      18.612  -2.115  11.402  1.00 20.00  N
 ATOM    442  CA  THR Q  80      19.740  -1.402  10.891  1.00 20.00  C</pre></div></div></div></div></div>
@@ -1951,6 +1927,211 @@ const HOOKS = {
     k('s0').textContent = D.short[i];
     const c = p >= 1 ? D.total : D.cost[i];
     k('c0').textContent = money(c[0]); k('c1').textContent = money(c[1]);
+  },
+  pdb(el, ms) {           // 60fps 3D shaded protein ribbon & defect map from real structure.pdb coordinates
+    const r = el.getBoundingClientRect();
+    const cw = Math.round(r.width), ch = Math.round(r.height);
+    if (!cw || !ch) return;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const W = Math.round(cw * dpr), H = Math.round(ch * dpr);
+    if (el.width !== W || el.height !== H) { el.width = W; el.height = H; }
+    const ctx = el._ctx || (el._ctx = el.getContext('2d'));
+    if (!el._m) {
+      const raw = JSON.parse(el.dataset.pdb);
+      const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+      const add = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+      const mul = (a, s) => [a[0] * s, a[1] * s, a[2] * s];
+      const crs = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+      const nrm = a => { const l = Math.hypot(a[0], a[1], a[2]) || 1e-6; return [a[0] / l, a[1] / l, a[2] / l]; };
+      const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+      const cr = (p0, p1, p2, p3, t) => {
+        const t2 = t * t, t3 = t2 * t;
+        return [0, 1, 2].map(k => 0.5 * ((2 * p1[k]) + (-p0[k] + p2[k]) * t + (2 * p0[k] - 5 * p1[k] + 4 * p2[k] - p3[k]) * t2 + (-p0[k] + 3 * p1[k] - 3 * p2[k] + p3[k]) * t3));
+      };
+      const brkSet = new Set(raw.breaks.map(b => `${b[0]}:${b[1]}-${b[2]}`));
+      const posMap = {}, ribbons = [];
+      for (const chObj of raw.chains) {
+        const segs = [[]];
+        for (let i = 0; i < chObj.res.length; i++) {
+          const [rn, x, y, z] = chObj.res[i];
+          const p = [x, y, z];
+          posMap[`${chObj.id}:${rn}`] = p;
+          if (i > 0 && brkSet.has(`${chObj.id}:${chObj.res[i - 1][0]}-${rn}`)) segs.push([]);
+          segs[segs.length - 1].push(p);
+        }
+        for (const seg of segs) {
+          if (seg.length < 2) continue;
+          const pts = [];
+          const SUB = 6;
+          for (let i = 0; i < seg.length - 1; i++) {
+            const p0 = seg[Math.max(0, i - 1)], p1 = seg[i], p2 = seg[i + 1], p3 = seg[Math.min(seg.length - 1, i + 2)];
+            for (let s = 0; s < SUB; s++) pts.push(cr(p0, p1, p2, p3, s / SUB));
+          }
+          pts.push(seg[seg.length - 1]);
+          // Parallel-transport ribbon width vectors along local curvature for crisp 3D helix faces
+          const wv = [];
+          let prevW = [0, 0, 1];
+          for (let i = 0; i < pts.length; i++) {
+            const tng = nrm(sub(pts[Math.min(pts.length - 1, i + 1)], pts[Math.max(0, i - 1)]));
+            const acc = i > 0 && i < pts.length - 1 ? sub(add(pts[i - 1], pts[i + 1]), mul(pts[i], 2)) : prevW;
+            let w = crs(tng, Math.hypot(acc[0], acc[1], acc[2]) > 1e-4 ? acc : prevW);
+            if (Math.hypot(w[0], w[1], w[2]) < 1e-4) w = crs(tng, [0, 1, 0]);
+            w = nrm(w);
+            if (i > 0 && dot(w, prevW) < 0) w = mul(w, -1);
+            prevW = w;
+            wv.push(w);
+          }
+          ribbons.push({id: chObj.id, pts, wv});
+        }
+      }
+      el._m = {raw, posMap, ribbons};
+    }
+    const {raw, posMap, ribbons} = el._m;
+    const tMs = Math.max(0, ms);
+    const yaw = -0.42 + (RM ? 0 : tMs * 0.00034);
+    const pitch = 0.28 + (RM ? 0 : Math.sin(tMs * 0.00022) * 0.06);
+    const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+    const toCam = p => {
+      const x1 = p[0] * cy + p[2] * sy, z1 = -p[0] * sy + p[2] * cy;
+      return [x1, p[1] * cp - z1 * sp, p[1] * sp + z1 * cp];
+    };
+    const scaleBase = Math.min(W, H) * 0.0285;
+    const fov = 32, dist = 36;
+    const proj = c => {
+      const sc = (fov / (dist - c[2])) * scaleBase;
+      return {x: W * 0.49 + c[0] * sc, y: H * 0.51 - c[1] * sc, z: c[2], sc};
+    };
+    const L1 = [-0.49, 0.65, 0.58], L2 = [0.68, -0.45, 0.58];
+    const shade = (rgb, n, z, specPow = 24, specStr = 0.42) => {
+      const nl = Math.hypot(n[0], n[1], n[2]) || 1;
+      let nx = n[0] / nl, ny = n[1] / nl, nz = n[2] / nl;
+      if (nz < 0) { nx = -nx; ny = -ny; nz = -nz; }
+      const d1 = Math.max(0, nx * L1[0] + ny * L1[1] + nz * L1[2]);
+      const d2 = Math.max(0, nx * L2[0] + ny * L2[1] + nz * L2[2]) * 0.28;
+      const hx = L1[0], hy = L1[1], hz = L1[2] + 1, hl = Math.hypot(hx, hy, hz);
+      const spc = Math.pow(Math.max(0, (nx * hx + ny * hy + nz * hz) / hl), specPow) * specStr;
+      const fog = clamp(0.84 + z * 0.022, 0.44, 1.12);
+      const k = (0.24 + d1 * 0.78 + d2) * fog;
+      return `rgb(${Math.min(255, Math.round(rgb[0] * k + 255 * spc * fog))},${Math.min(255, Math.round(rgb[1] * k + 250 * spc * fog))},${Math.min(255, Math.round(rgb[2] * k + 244 * spc * fog))})`;
+    };
+
+    // Dark studio backdrop with subtle radial depth glow
+    const bg = ctx.createRadialGradient(W * 0.5, H * 0.46, 10, W * 0.5, H * 0.5, W * 0.65);
+    bg.addColorStop(0, '#1B1917');
+    bg.addColorStop(0.6, '#121110');
+    bg.addColorStop(1, '#0C0B0A');
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(255,255,255,0.024)';
+    ctx.lineWidth = 1;
+    const step = Math.round(36 * dpr);
+    for (let x = step; x < W; x += step) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+    for (let y = step; y < H; y += step) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+
+    const dl = [];
+    const halfW = 0.88;
+    const pal = {Q: [[196, 192, 184], [108, 104, 98]], U: [[164, 178, 196], [86, 98, 114]], T: [[188, 180, 170], [102, 96, 88]]};
+    for (const rb of ribbons) {
+      const [cf, cb] = pal[rb.id];
+      for (let i = 0; i < rb.pts.length - 1; i++) {
+        const p0 = rb.pts[i], p1 = rb.pts[i + 1], w0 = rb.wv[i], w1 = rb.wv[i + 1];
+        const a = [p0[0] + w0[0] * halfW, p0[1] + w0[1] * halfW, p0[2] + w0[2] * halfW];
+        const b = [p0[0] - w0[0] * halfW, p0[1] - w0[1] * halfW, p0[2] - w0[2] * halfW];
+        const c = [p1[0] - w1[0] * halfW, p1[1] - w1[1] * halfW, p1[2] - w1[2] * halfW];
+        const d = [p1[0] + w1[0] * halfW, p1[1] + w1[1] * halfW, p1[2] + w1[2] * halfW];
+        const ca = toCam(a), cb2 = toCam(b), cc = toCam(c), cd = toCam(d);
+        const zAvg = (ca[2] + cb2[2] + cc[2] + cd[2]) * 0.25;
+        const ux = cd[0] - ca[0], uy = cd[1] - ca[1], uz = cd[2] - ca[2];
+        const vx = cb2[0] - ca[0], vy = cb2[1] - ca[1], vz = cb2[2] - ca[2];
+        const nCam = [uy * vz - uz * vy, uz * vx - ux * vz, ux * vy - uy * vx];
+        const front = nCam[2] >= 0;
+        const fill = shade(front ? cf : cb, nCam, zAvg, 20, front ? 0.38 : 0.14);
+        const pa = proj(ca), pb = proj(cb2), pc = proj(cc), pd = proj(cd);
+        dl.push({z: zAvg, draw() {
+          ctx.beginPath();
+          ctx.moveTo(pa.x, pa.y); ctx.lineTo(pb.x, pb.y); ctx.lineTo(pc.x, pc.y); ctx.lineTo(pd.x, pd.y);
+          ctx.closePath();
+          ctx.fillStyle = fill; ctx.fill();
+          ctx.strokeStyle = fill; ctx.lineWidth = 0.7 * dpr; ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(pa.x, pa.y); ctx.lineTo(pd.x, pd.y);
+          ctx.moveTo(pb.x, pb.y); ctx.lineTo(pc.x, pc.y);
+          ctx.strokeStyle = 'rgba(237,234,228,0.16)'; ctx.lineWidth = 0.9 * dpr; ctx.stroke();
+        }});
+      }
+    }
+
+    const showBrk = tMs >= raw.t.breaks, showCis = tMs >= raw.t.cis, showOut = tMs >= raw.t.outliers;
+    const addSphere = (p, rad, rgb, glowCol, label) => {
+      const c = toCam(p), q = proj(c), R = rad * q.sc;
+      dl.push({z: c[2] + 0.6, draw() {
+        if (glowCol) {
+          const g = ctx.createRadialGradient(q.x, q.y, R * 0.3, q.x, q.y, R * 2.8);
+          g.addColorStop(0, glowCol); g.addColorStop(1, 'rgba(0,0,0,0)');
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(q.x, q.y, R * 2.8, 0, 6.2832); ctx.fill();
+        }
+        const sg = ctx.createRadialGradient(q.x - R * 0.34, q.y - R * 0.34, R * 0.12, q.x, q.y, R);
+        sg.addColorStop(0, '#FFF7F2');
+        sg.addColorStop(0.35, `rgb(${rgb[0]},${rgb[1]},${rgb[2]})`);
+        sg.addColorStop(1, `rgb(${rgb[0] * 0.32 | 0},${rgb[1] * 0.32 | 0},${rgb[2] * 0.32 | 0})`);
+        ctx.fillStyle = sg; ctx.beginPath(); ctx.arc(q.x, q.y, R, 0, 6.2832); ctx.fill();
+        if (label) {
+          ctx.font = `600 ${Math.round(9.5 * dpr)}px "JetBrains Mono",monospace`;
+          const tw = ctx.measureText(label).width;
+          const bx = q.x + R + 5 * dpr, by = q.y - 7 * dpr, bw = tw + 8 * dpr, bh = 14 * dpr;
+          ctx.fillStyle = 'rgba(14,14,13,0.86)';
+          ctx.strokeStyle = 'rgba(255,90,31,0.55)';
+          ctx.lineWidth = 1 * dpr;
+          ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, 3 * dpr); ctx.fill(); ctx.stroke();
+          ctx.fillStyle = '#FFB08E';
+          ctx.fillText(label, bx + 4 * dpr, by + 10.5 * dpr);
+        }
+      }});
+    };
+
+    if (showBrk) {
+      for (const [chId, r0, r1] of raw.breaks) {
+        const a = posMap[`${chId}:${r0}`], b = posMap[`${chId}:${r1}`];
+        if (!a || !b) continue;
+        const ca = toCam(a), cb2 = toCam(b), pa = proj(ca), pb = proj(cb2);
+        dl.push({z: (ca[2] + cb2[2]) * 0.5 + 0.4, draw() {
+          ctx.save();
+          ctx.setLineDash([4 * dpr, 3 * dpr]);
+          ctx.strokeStyle = '#E57368'; ctx.lineWidth = 2 * dpr;
+          ctx.beginPath(); ctx.moveTo(pa.x, pa.y); ctx.lineTo(pb.x, pb.y); ctx.stroke();
+          ctx.restore();
+        }});
+        addSphere(a, 0.48, [229, 115, 104], null, null);
+        addSphere(b, 0.48, [229, 115, 104], 'rgba(229,115,104,0.35)', null);
+      }
+    }
+    if (showCis) {
+      for (const [chId, rn] of raw.cis) {
+        const p = posMap[`${chId}:${rn}`];
+        if (p) addSphere(p, 0.66, [94, 156, 242], 'rgba(94,156,242,0.42)', null);
+      }
+    }
+    if (showOut) {
+      for (const [chId, rn] of raw.outliers) {
+        const p = posMap[`${chId}:${rn}`];
+        if (p) addSphere(p, 0.82, [255, 90, 31], 'rgba(255,90,31,0.52)', `${chId}:${rn}`);
+      }
+    }
+
+    dl.sort((a, b) => a.z - b.z);
+    for (const item of dl) item.draw();
+
+    // Subtle chain labels & XYZ triad in corner
+    ctx.font = `400 ${Math.round(9.5 * dpr)}px "JetBrains Mono",monospace`;
+    ctx.fillStyle = 'rgba(138,133,125,0.85)';
+    ctx.fillText('Chains Q, U, T (66 res)', 10 * dpr, 18 * dpr);
+    const ox = 22 * dpr, oy = H - 20 * dpr, al = 14 * dpr;
+    for (const [v, col, lb] of [[[1, 0, 0], '#8A857D', 'x'], [[0, 1, 0], '#8A857D', 'y'], [[0, 0, 1], '#FF5A1F', 'z']]) {
+      const c = toCam(v);
+      ctx.strokeStyle = col; ctx.lineWidth = 1.1 * dpr;
+      ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(ox + c[0] * al, oy - c[1] * al); ctx.stroke();
+      ctx.fillStyle = col; ctx.fillText(lb, ox + c[0] * (al + 5 * dpr) - 2 * dpr, oy - c[1] * (al + 5 * dpr) + 3 * dpr);
+    }
   },
 };
 
