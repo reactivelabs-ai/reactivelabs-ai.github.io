@@ -2,7 +2,7 @@
 
 > Open RL environments for professional work, grounded in real open-source software and released under Apache 2.0.
 
-Reactive Labs publishes 95 open datasets (6,445 tasks) in Harbor and OpenEnv formats across 11 professional domains (updated 2026-12-30). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
+Reactive Labs publishes 96 open datasets (6,545 tasks) in Harbor and OpenEnv formats across 11 professional domains (updated 2026-12-30). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
 
 ## Links
 
@@ -28,7 +28,7 @@ Environments are grounded in real professional software rather than synthetic mo
 
 ## Datasets by Domain
 
-### Robotics (20 datasets, 1,208 tasks)
+### Robotics (21 datasets, 1,308 tasks)
 Robot control and manipulation in MuJoCo.
 - Hugging Face Collection: https://huggingface.co/collections/reactive-labs/robotics-6b0719ad400775c281445fa2
 
@@ -52,6 +52,7 @@ Robot control and manipulation in MuJoCo.
 - [MuJoCo Workcell Sim2Real](https://huggingface.co/datasets/reactive-labs/mujoco-workcell-sim2real) (`reactive-labs/mujoco-workcell-sim2real`, 100 tasks): 100 offline MuJoCo 4.0.1 robotics workcell and sim-to-real engineering tasks across 20 shared multi-file repositories covering conveyor sorting, dual-arm box packing, compliant peg-in-hole insertion, articulated fixtures, cluttered bin picking, dynamic ball release, mobile aisle manipulation, bimanual handoff, deformable cable routing, tactile-slip grasping, micro-assembly, granular pouring, planar pushing, surgical RCM tracking, throw-and-catch, quadruped wind balance, tendon-driven hands, collaborative heavy lift, surface force-polishing, and tabletop TAMP. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-workcell-sim2real)
 - [MuJoCo Bimanual Mobile Manipulation](https://huggingface.co/datasets/reactive-labs/mujoco-bimanual-mobile-manipulation) (`reactive-labs/mujoco-bimanual-mobile-manipulation`, 100 tasks): 100 offline MuJoCo 4.0.1 bimanual mobile manipulation tasks across 20 shared multi-file robotics repositories covering whole-body ramp tray carrying, asymmetric crate pallet stacking, long-spar doorway transit, 4-caster cart steering, upright glass panel transport, hinged cabinet retrieval, prismatic tool-drawer kitting, self-closing corridor door traversal, cold-storage rack transfer, overhead hatch servicing, mid-air bimanual handover, sample-jar unscrewing and pouring, server-aisle cable payout and mating, dual-arm bracket assembly, pharmacy tote sealing, sterile hospital tote transport, occluded warehouse bin picking, kitchen stockpot transfer, cleanroom FOUP docking, and industrial manifold valve-hose servicing. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-bimanual-mobile-manipulation)
 - [MuJoCo RGB-D Visual Servoing](https://huggingface.co/datasets/reactive-labs/mujoco-rgbd-visual-servoing) (`reactive-labs/mujoco-rgbd-visual-servoing`, 100 tasks): 100 offline MuJoCo 4.0.1 camera-only RGB-D visual servoing tasks across 20 shared multi-file robotics repositories covering cluttered bin picking, conveyor optical interception, eye-in-hand peg insertion, multi-tier shelf extraction, specular tray picking, recessed drawer pulling, rotary valve alignment, hinged lid opening, breaker panel actuation, sliding gate unlatching, planar pushing, 3-block tower stacking, beaker level pouring, cable clip routing, surface stain wiping, wrist-only active occlusion clearing, PCB connector mating, vial rack insertion, keyed-slot orientation, and multi-bin optical kitting. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-rgbd-visual-servoing)
+- [MuJoCo Tactile Dexterous Hands](https://huggingface.co/datasets/reactive-labs/mujoco-tactile-dexterous-hands) (`reactive-labs/mujoco-tactile-dexterous-hands`, 100 tasks): 100 offline MuJoCo 4.0.1 tactile dexterous manipulation tasks across 20 shared multi-file robotics repositories covering in-hand die reorientation, cylinder rolling, prism flipping, stylus twirling, hex-nut spinning, blind chamfer peg insertion, keyed DIN mating, helical cap threading, ceramic card slot insertion, bayonet BNC locking, micrometer thimble dialing, manifold needle valve turning, guarded toggle actuation, spring forceps manipulation, cam latch opening, bimanual vial handoff, silicon wafer transfer, syringe plunger dispensing, fragile capsule stabilization, and bimanual jar lid unscrewing. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-tactile-dexterous-hands)
 
 ### Security (16 datasets, 1,071 tasks)
 Threat hunting, incidents and secure code.

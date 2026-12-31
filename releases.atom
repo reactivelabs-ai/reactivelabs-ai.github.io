@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2026-12-30T23:22:00Z</updated>
+  <updated>2026-12-31T11:42:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/mujoco-tactile-dexterous-hands</id>
+    <title>MuJoCo Tactile Dexterous Hands 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/mujoco-tactile-dexterous-hands" type="text/html" />
+    <published>2026-12-31T11:42:00Z</published>
+    <updated>2026-12-31T11:42:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 offline MuJoCo 4.0.1 tactile dexterous manipulation tasks across 20 shared multi-file robotics repositories covering in-hand die reorientation, cylinder rolling, prism flipping, stylus twirling, hex-nut spinning, blind chamfer peg insertion, keyed DIN mating, helical cap threading, ceramic card slot insertion, bayonet BNC locking, micrometer thimble dialing, manifold needle valve turning, guarded toggle actuation, spring forceps manipulation, cam latch opening, bimanual vial handoff, silicon wafer transfer, syringe plunger dispensing, fragile capsule stabilization, and bimanual jar lid unscrewing.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/semgrep-trivy-devsecops-appsec</id>
     <title>Semgrep and Trivy DevSecOps AppSec 1.0.0</title>
