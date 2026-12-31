@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2026-12-31T16:37:00Z</updated>
+  <updated>2026-12-31T17:12:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/rtl-silicon-verification</id>
+    <title>RTL Silicon Verification 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/rtl-silicon-verification" type="text/html" />
+    <published>2026-12-31T17:12:00Z</published>
+    <updated>2026-12-31T17:12:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline SystemVerilog RTL design, simulation, synthesis, and formal verification tasks across 20 shared silicon IP workspaces running Verilator, Yosys, Icarus Verilog, and cocotb 2.0.1, covering AXI4-Lite/APB bridges, async CDC Gray FIFOs, Quad-SPI controllers, RV32I pipelines, I2C multi-master arbiters, 16550 UART DMA engines, 4x4 systolic MAC arrays, I2S/TDM audio codecs, RGMII Ethernet MACs, NoC routers, scatter-gather DMA, CAN-FD framers, polyphase FIR decimators, SECDED ECC SRAM controllers, dead-time motor PWM, 2-way caches, PCIe TLP RX packers, BFloat16 FMA units, DDR command schedulers, and JTAG TAP debug DTMs.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/parametric-cad-modeling</id>
     <title>Parametric CAD Modeling 1.0.0</title>
