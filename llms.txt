@@ -2,7 +2,7 @@
 
 > Open RL environments for professional work, grounded in real open-source software and released under Apache 2.0.
 
-Reactive Labs publishes 98 open datasets (6,745 tasks) in Harbor and OpenEnv formats across 11 professional domains (updated 2026-12-30). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
+Reactive Labs publishes 99 open datasets (6,845 tasks) in Harbor and OpenEnv formats across 11 professional domains (updated 2026-12-30). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
 
 ## Links
 
@@ -139,12 +139,13 @@ Formal proofs of mathematics and software.
 - [C Verification](https://huggingface.co/datasets/reactive-labs/c-verification) (`reactive-labs/c-verification`, 12 tasks): 12 Frama-C WP tasks on six embedded C code bases written for this set: an A/B bootloader, a flash log, a CAN and ISO-TP gateway, an infusion pump controller, a Q15 fixed-point math library and an HDLC link dispatcher. The grader rejects assumptions and verifies each module with hidden callers and runtime tests. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/c-verification)
 - [Lean 4 Formal Mathematics](https://huggingface.co/datasets/reactive-labs/lean4-formal-mathematics) (`reactive-labs/lean4-formal-mathematics`, 100 tasks): 100 Lean 4.36.0 formal mathematics tasks across 20 repositories covering number theory, combinatorics, graph theory, algebra, logic, probability, geometry, matroids, flows, analysis, category theory, social choice, and type theory. Offline verifiers rebuild submissions from scratch and check kernel environments, axioms, and hidden witnesses. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/lean4-formal-mathematics)
 
-### Healthcare (2 datasets, 32 tasks)
+### Healthcare (3 datasets, 132 tasks)
 Clinic front-office and billing work.
 - Hugging Face Collection: https://huggingface.co/collections/reactive-labs/healthcare-6b18869d518797c4922ee223
 
 - [Clinical Trial Analysis](https://huggingface.co/datasets/reactive-labs/clinical-trial-analysis) (`reactive-labs/clinical-trial-analysis`, 18 tasks): 18 biostatistics tasks on six trials at three sponsors (respiratory, cardiorenal, oncology). The agent writes an analysis or derivation program from a sponsor drive of exports, protocols, analysis plans and mail; it is rerun on 12 to 300 replication trials and scored against each trial's true effect or the validated derivation. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/clinical-trial-analysis)
 - [Clinic Administration](https://huggingface.co/datasets/reactive-labs/clinic-administration) (`reactive-labs/clinic-administration`, 14 tasks): 14 administrative tasks in a live OpenEMR 7.0.3 at two seeded practices: front-office work at a family practice and billing at a community health centre. SQL checks grade the rows that changed. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/clinic-administration)
+- [HAPI FHIR Clinical Interoperability](https://huggingface.co/datasets/reactive-labs/hapi-fhir-clinical-interop) (`reactive-labs/hapi-fhir-clinical-interop`, 100 tasks): 100 offline FHIR R4, HL7v2, C-CDA, and DuckDB clinical interoperability tasks across 20 hospital, laboratory, pharmacy, payer, and registry workspaces covering ED ADT intake, lab ORU LOINC pipelines, oncology prior authorization PAS, pharmacy RxNorm ePrescribing, C-CDA transitions of care, enterprise MPI deduplication, claims EOB Blue Button, immunization registry VXU, perinatal NICU interop, 42 CFR Part 2 behavioral health consent, radiology ORM reporting, eCQM HEDIS diabetes, cardiology RPM telemetry, clinical trial cohort screening, payer Bulk FHIR NDJSON, blood bank transfusion safety, antimicrobial stewardship, VBC HCC risk adjustment, home health careplans, and HIPAA Safe Harbor de-identification. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/hapi-fhir-clinical-interop)
 
 ### Engineering (9 datasets, 734 tasks)
 Construction, plant and PCB design work.
