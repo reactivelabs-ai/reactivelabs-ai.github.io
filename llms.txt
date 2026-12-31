@@ -2,7 +2,7 @@
 
 > Open RL environments for professional work, grounded in real open-source software and released under Apache 2.0.
 
-Reactive Labs publishes 96 open datasets (6,545 tasks) in Harbor and OpenEnv formats across 11 professional domains (updated 2026-12-30). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
+Reactive Labs publishes 97 open datasets (6,645 tasks) in Harbor and OpenEnv formats across 11 professional domains (updated 2026-12-30). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
 
 ## Links
 
@@ -145,7 +145,7 @@ Clinic front-office and billing work.
 - [Clinical Trial Analysis](https://huggingface.co/datasets/reactive-labs/clinical-trial-analysis) (`reactive-labs/clinical-trial-analysis`, 18 tasks): 18 biostatistics tasks on six trials at three sponsors (respiratory, cardiorenal, oncology). The agent writes an analysis or derivation program from a sponsor drive of exports, protocols, analysis plans and mail; it is rerun on 12 to 300 replication trials and scored against each trial's true effect or the validated derivation. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/clinical-trial-analysis)
 - [Clinic Administration](https://huggingface.co/datasets/reactive-labs/clinic-administration) (`reactive-labs/clinic-administration`, 14 tasks): 14 administrative tasks in a live OpenEMR 7.0.3 at two seeded practices: front-office work at a family practice and billing at a community health centre. SQL checks grade the rows that changed. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/clinic-administration)
 
-### Engineering (8 datasets, 634 tasks)
+### Engineering (9 datasets, 734 tasks)
 Construction, plant and PCB design work.
 - Hugging Face Collection: https://huggingface.co/collections/reactive-labs/engineering-6b18f66dbe79856f16e2cece
 
@@ -157,6 +157,7 @@ Construction, plant and PCB design work.
 - [Chip RTL Verification](https://huggingface.co/datasets/reactive-labs/chip-rtl-verification) (`reactive-labs/chip-rtl-verification`, 100 tasks): 100 offline silicon RTL verification tasks across 20 hardware worlds covering AXI4-Lite, AXI4-Stream, async CDC FIFOs, Quad-SPI, I2C, UART, CRC-32/SECDED ECC, RV32IM pipelines, L1 caches, MESI coherence, scatter-gather DMA, wormhole NoCs, PCIe Gen3, PWM timers, DDR4 schedulers, 10GbE MACs, JTAG, UPF power sequencers, DSP filters, and PLL clock muxes. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/chip-rtl-verification)
 - [ML Systems Training Debug](https://huggingface.co/datasets/reactive-labs/ml-systems-training-debug) (`reactive-labs/ml-systems-training-debug`, 100 tasks): 100 deterministic Harbor tasks across 20 ML systems training and inference debugging repositories: AMP, DDP/FSDP, 1F1B pipeline parallelism, PagedAttention KV cache, MoE routing, GRPO, QLoRA NF4, RoPE/YaRN, BPE/chat masking, sequence packing, Megatron TP/SP, speculative decoding, chunked prefill, AdamW/WSD, FlashAttention-2, NCCL profiling, FP8 scaling, async checkpointing, DPO/SimPO, and CUDA-graph allocators. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/ml-systems-training-debug)
 - [SolidCraft Parametric CAD MCP](https://huggingface.co/datasets/reactive-labs/solidcraft-parametric-cad-mcp) (`reactive-labs/solidcraft-parametric-cad-mcp`, 100 tasks): 100 offline parametric 3D B-Rep CAD tasks running SolidCraft v0.77.0 CLI and headless MCP across 20 shared mechanical engineering workspaces covering avionics enclosures, sheet-metal flat patterns, planetary gearboxes, cryogenic manifolds, optical gimbals, URDF robot links, injection-molded shells, battery cold plates, CNC fixtures, steel weldments, optomechanics, impellers, heatsinks, hydraulic actuators, deployable hinges, server chassis, sanitary piping, additive titanium brackets, cam indexers, and modular valve families. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/solidcraft-parametric-cad-mcp)
+- [KiCad and ngspice PCB EDA](https://huggingface.co/datasets/reactive-labs/kicad-ngspice-pcb-eda) (`reactive-labs/kicad-ngspice-pcb-eda`, 100 tasks): 100 offline KiCad 9.0.2 and ngspice 44.2 PCB and circuit design tasks across 20 shared hardware engineering workspaces covering industrial buck regulators, USB-C PD sinks, isolated CAN-FD gateways, precision ECG AFEs, BLDC FOC motor drives, 4S LiFePO4 BMS packs, PoE+ Ethernet nodes, LoRa/BLE weather nodes, audio DAC headphone amps, RS-485 PLC I/O modules, FPGA DDR mezzanines, LiDAR ToF laser drivers, solar MPPT charge controllers, strain gauge DAQs, HV IGBT gate drivers, GNSS RTK timing HATs, medical infusion controllers, SDR RF front-ends, PCIe NVMe carrier cards, and CubeSat EPS telemetry boards. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/kicad-ngspice-pcb-eda)
 
 ### Evaluation (1 datasets, 16 tasks)
 Auditing, repairing and writing graders.

@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2026-12-31T11:42:00Z</updated>
+  <updated>2026-12-31T11:59:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/kicad-ngspice-pcb-eda</id>
+    <title>KiCad and ngspice PCB EDA 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/kicad-ngspice-pcb-eda" type="text/html" />
+    <published>2026-12-31T11:59:00Z</published>
+    <updated>2026-12-31T11:59:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline KiCad 9.0.2 and ngspice 44.2 PCB and circuit design tasks across 20 shared hardware engineering workspaces covering industrial buck regulators, USB-C PD sinks, isolated CAN-FD gateways, precision ECG AFEs, BLDC FOC motor drives, 4S LiFePO4 BMS packs, PoE+ Ethernet nodes, LoRa/BLE weather nodes, audio DAC headphone amps, RS-485 PLC I/O modules, FPGA DDR mezzanines, LiDAR ToF laser drivers, solar MPPT charge controllers, strain gauge DAQs, HV IGBT gate drivers, GNSS RTK timing HATs, medical infusion controllers, SDR RF front-ends, PCIe NVMe carrier cards, and CubeSat EPS telemetry boards.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/mujoco-tactile-dexterous-hands</id>
     <title>MuJoCo Tactile Dexterous Hands 1.0.0</title>
