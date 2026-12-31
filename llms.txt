@@ -7,6 +7,7 @@ Reactive Labs publishes 95 open datasets (6,445 tasks) in Harbor and OpenEnv for
 ## Links
 
 - Homepage: https://reactivelabs-ai.github.io/
+- Dataset releases (Atom): https://reactivelabs-ai.github.io/releases.atom
 - Hugging Face Organization: https://huggingface.co/reactive-labs
 - Harbor Hub Organization: https://hub.harborframework.com/orgs/reactive-labs
 - GitHub Organization: https://github.com/reactivelabs-ai

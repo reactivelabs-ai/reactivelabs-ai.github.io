@@ -9,6 +9,7 @@
 <meta name="description" content="Open RL environments for professional work in robotics, finance, science, operations, security, healthcare and formal verification.">
 <meta name="theme-color" content="#0D0C0B">
 <link rel="canonical" href="https://reactivelabs-ai.github.io/">
+<link rel="alternate" type="application/atom+xml" href="https://reactivelabs-ai.github.io/releases.atom" title="Reactive Labs dataset releases">
 <link rel="alternate" type="text/plain" href="llms.txt" title="Reactive Labs dataset catalog">
 <link rel="icon" href="logo.png">
 <link rel="preload" href="f/InterDisplay-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,7 +20,7 @@
 <meta property="og:url" content="https://reactivelabs-ai.github.io/">
 <meta property="og:image" content="https://reactivelabs-ai.github.io/banner.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="me" href="https://huggingface.co/reactive-labs"><link rel="me" href="https://github.com/reactivelabs-ai"><link rel="me" href="https://x.com/reactivelabs_ai">
+<link rel="me" href="https://huggingface.co/reactive-labs"><link rel="me" href="https://github.com/reactivelabs-ai">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -39,8 +40,7 @@
    "sameAs": [
     "https://huggingface.co/reactive-labs",
     "https://hub.harborframework.com/orgs/reactive-labs",
-    "https://github.com/reactivelabs-ai",
-    "https://x.com/reactivelabs_ai"
+    "https://github.com/reactivelabs-ai"
    ]
   },
   {
@@ -363,6 +363,7 @@
    "description": "48 tasks that repair the access policies of six organizations: AWS IAM, Kubernetes RBAC and application roles. Hidden access requests check that needed access works and that forbidden access is gone, including access gained in several steps.",
    "url": "https://huggingface.co/datasets/reactive-labs/access-control",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/access-control",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/access-control"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -385,20 +386,6 @@
     "rbac",
     "least-privilege"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Access Control on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/access-control",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Access Control on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/access-control",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "access-control",
    "version": "2.1.0",
    "datePublished": "2026-12-22",
@@ -412,6 +399,7 @@
    "description": "18 Lean 4 tasks in scheduling, combinatorics on words and concurrent algorithms, including results from recent papers. Each task gives definitions and target theorems with no supporting lemmas. The grader checks statements and axioms and replays each proof on Lean's kernel and on nanoda.",
    "url": "https://huggingface.co/datasets/reactive-labs/algorithm-theory-proofs",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/algorithm-theory-proofs",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/algorithm-theory-proofs"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -434,20 +422,6 @@
     "theorem-proving",
     "formal-mathematics"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Algorithm Theory Proofs on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/algorithm-theory-proofs",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Algorithm Theory Proofs on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/algorithm-theory-proofs",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "algorithm-theory-proofs",
    "version": "2.0.0",
    "datePublished": "2026-12-09",
@@ -461,6 +435,7 @@
    "description": "100 deterministic Harbor tasks across 20 application-security service repositories: JWT/IDOR gateways, OAuth2/OIDC, SAML XSW, SSRF egress proxies, SQLi query builders, template sandboxes, deserialization queues, package registries, CI/CD runners, Kubernetes RBAC, cloud IAM, payment webhooks, LLM/MCP gateways, envelope KMS, wallet TOCTOU races, GraphQL BFLA/DoS, archive parsers, HTTP smuggling, PII redaction vaults, and SaaS audit chains.",
    "url": "https://huggingface.co/datasets/reactive-labs/autonomous-redteam-appsec",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/autonomous-redteam-appsec",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/autonomous-redteam-appsec"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -483,20 +458,6 @@
     "vulnerability-remediation",
     "owasp"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Autonomous Red-Team & AppSec on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/autonomous-redteam-appsec",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Autonomous Red-Team & AppSec on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/autonomous-redteam-appsec",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "autonomous-redteam-appsec",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -510,6 +471,7 @@
    "description": "100 offline double-entry accounting, month-end close, and forensic audit tasks running Beancount 3.2.3 and Beanquery 0.2.0 across 20 corporate and fund workplaces covering ASC 606 SaaS revenue, multi-currency FX, FIFO/LIFO inventory lots, intercompany consolidation, payroll/401(k) taxes, fixed assets, ASC 842 leases, e-commerce clearing, crypto treasury, venture equity/SAFE cap tables, VC fund waterfalls, construction POC, healthcare RCM, standard-cost manufacturing, nonprofit funds, debt covenants, brokerage wash sales, usage billing, commercial real estate, and prior-period restatements.",
    "url": "https://huggingface.co/datasets/reactive-labs/beancount-hledger-accounting-close",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/beancount-hledger-accounting-close",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/beancount-hledger-accounting-close"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -532,20 +494,6 @@
     "month-end-close",
     "audit"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Beancount Accounting Close on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/beancount-hledger-accounting-close",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Beancount Accounting Close on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/beancount-hledger-accounting-close",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "beancount-hledger-accounting-close",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -559,6 +507,7 @@
    "description": "45 tasks on stripped programs, firmware images and data files of six invented products: recover file formats and settings, or write a Python decoder that a separate grader runs on hidden files.",
    "url": "https://huggingface.co/datasets/reactive-labs/binary-analysis",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/binary-analysis",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/binary-analysis"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -580,20 +529,6 @@
     "file-formats",
     "binary-analysis"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Binary Analysis on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/binary-analysis",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Binary Analysis on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/binary-analysis",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "binary-analysis",
    "version": "2.0.0",
    "datePublished": "2026-12-22",
@@ -607,6 +542,7 @@
    "description": "100 offline bioinformatics and computational-biology systems engineering tasks across 20 shared lab repositories covering single-cell RNA-seq, protein geometry, CRISPR off-targets, clinical VCF/ACMG, metagenomics, FBA, PK/PD, cryo-EM, phylogenetics, proteomics, antibodies, CHO bioreactors, clinical trials, viral phasing, spatial transcriptomics, synthetic circuits, long-read SVs, epigenetics, DNA assembly, and LC-MS metabolomics.",
    "url": "https://huggingface.co/datasets/reactive-labs/bioinformatics-systems-engineering",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/bioinformatics-systems-engineering",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/bioinformatics-systems-engineering"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -631,20 +567,6 @@
     "structural-biology",
     "systems-biology"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Bioinformatics Systems Engineering on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/bioinformatics-systems-engineering",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Bioinformatics Systems Engineering on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/bioinformatics-systems-engineering",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "bioinformatics-systems-engineering",
    "version": "1.0.0",
    "datePublished": "2026-12-26",
@@ -658,6 +580,7 @@
    "description": "100 Blender 4.0.2 studio production tasks across 20 shared 3D worlds covering mesh repair, photometric Cycles lighting, PBR shaders, camera animation, and glTF LOD pipelines.",
    "url": "https://huggingface.co/datasets/reactive-labs/blender-studio-production",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/blender-studio-production",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/blender-studio-production"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -682,20 +605,6 @@
     "media-3d",
     "rl-environment"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Blender Studio Production on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/blender-studio-production",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Blender Studio Production on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/blender-studio-production",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "blender-studio-production",
    "version": "1.0.0",
    "datePublished": "2026-12-26",
@@ -709,6 +618,7 @@
    "description": "Fifty breach investigations at five simulated companies (AWS, GitHub Actions and Kubernetes, Linux servers, cloud office apps, an aluminium plant). The answer lists what the intruder did, item by item, and is compared with the simulation's record; extra items lose points.",
    "url": "https://huggingface.co/datasets/reactive-labs/breach-forensics",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/breach-forensics",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/breach-forensics"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -730,20 +640,6 @@
     "cloud-security",
     "log-analysis"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Breach Forensics on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/breach-forensics",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Breach Forensics on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/breach-forensics",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "breach-forensics",
    "version": "1.0.0",
    "datePublished": "2026-12-23",
@@ -757,6 +653,7 @@
    "description": "19 cross-app tasks at a fictional coffee roaster. The agent acts as one employee through the APIs of Odoo 19, a help desk, card payments, HR and mail; SQL checks grade every app's changed rows and the mail sent, 0 on any change outside the employee's work.",
    "url": "https://huggingface.co/datasets/reactive-labs/business-automation",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/business-automation",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/business-automation"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -780,20 +677,6 @@
     "payments",
     "hr"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Business Automation on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/business-automation",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Business Automation on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/business-automation",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "business-automation",
    "version": "2.0.0",
    "datePublished": "2026-12-02",
@@ -807,6 +690,7 @@
    "description": "12 Frama-C WP tasks on six embedded C code bases written for this set: an A/B bootloader, a flash log, a CAN and ISO-TP gateway, an infusion pump controller, a Q15 fixed-point math library and an HDLC link dispatcher. The grader rejects assumptions and verifies each module with hidden callers and runtime tests.",
    "url": "https://huggingface.co/datasets/reactive-labs/c-verification",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/c-verification",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/c-verification"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -830,20 +714,6 @@
     "program-verification",
     "embedded-systems"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "C Verification on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/c-verification",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "C Verification on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/c-verification",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "c-verification",
    "version": "2.0.0",
    "datePublished": "2026-12-23",
@@ -857,6 +727,7 @@
    "description": "100 offline parametric CAD and mechanical engineering tasks across 20 shared workplaces covering watertight STL/STEP/DXF rebuilds, DFM auditing, ASME Y14.5 tolerance stackups, constrained design optimization, and CMM metrology lot disposition.",
    "url": "https://huggingface.co/datasets/reactive-labs/cad-mechanical-engineering",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/cad-mechanical-engineering",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/cad-mechanical-engineering"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -881,20 +752,6 @@
     "dfm",
     "gdt"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "CAD & Mechanical Engineering on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/cad-mechanical-engineering",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "CAD & Mechanical Engineering on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/cad-mechanical-engineering",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "cad-mechanical-engineering",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -908,6 +765,7 @@
    "description": "22 business decisions (prices, target lists, budgets, schedules, launch and staffing plans) at seven fictional companies, made from a shared drive of memos, mail and confounded data exports. Each decision is valued under the company's hidden true behaviour, scored from the best simple rule (0) to a careful analysis of the data (1).",
    "url": "https://huggingface.co/datasets/reactive-labs/causal-business-decisions",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/causal-business-decisions",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/causal-business-decisions"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -930,20 +788,6 @@
     "experimentation",
     "business-analytics"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Causal Business Decisions on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/causal-business-decisions",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Causal Business Decisions on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/causal-business-decisions",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "causal-business-decisions",
    "version": "2.0.0",
    "datePublished": "2026-12-21",
@@ -957,6 +801,7 @@
    "description": "100 offline silicon RTL verification tasks across 20 hardware worlds covering AXI4-Lite, AXI4-Stream, async CDC FIFOs, Quad-SPI, I2C, UART, CRC-32/SECDED ECC, RV32IM pipelines, L1 caches, MESI coherence, scatter-gather DMA, wormhole NoCs, PCIe Gen3, PWM timers, DDR4 schedulers, 10GbE MACs, JTAG, UPF power sequencers, DSP filters, and PLL clock muxes.",
    "url": "https://huggingface.co/datasets/reactive-labs/chip-rtl-verification",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/chip-rtl-verification",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/chip-rtl-verification"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -981,20 +826,6 @@
     "sva",
     "sta"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Chip RTL Verification on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/chip-rtl-verification",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Chip RTL Verification on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/chip-rtl-verification",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "chip-rtl-verification",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -1008,6 +839,7 @@
    "description": "14 administrative tasks in a live OpenEMR 7.0.3 at two seeded practices: front-office work at a family practice and billing at a community health centre. SQL checks grade the rows that changed.",
    "url": "https://huggingface.co/datasets/reactive-labs/clinic-administration",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/clinic-administration",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/clinic-administration"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1028,20 +860,6 @@
     "practice-management",
     "openemr"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Clinic Administration on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/clinic-administration",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Clinic Administration on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/clinic-administration",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "clinic-administration",
    "datePublished": "2026-12-08",
    "dateModified": "2026-12-08"
@@ -1054,6 +872,7 @@
    "description": "18 biostatistics tasks on six trials at three sponsors (respiratory, cardiorenal, oncology). The agent writes an analysis or derivation program from a sponsor drive of exports, protocols, analysis plans and mail; it is rerun on 12 to 300 replication trials and scored against each trial's true effect or the validated derivation.",
    "url": "https://huggingface.co/datasets/reactive-labs/clinical-trial-analysis",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/clinical-trial-analysis",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/clinical-trial-analysis"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1076,20 +895,6 @@
     "misclassification",
     "analysis-datasets"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Clinical Trial Analysis on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/clinical-trial-analysis",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Clinical Trial Analysis on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/clinical-trial-analysis",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "clinical-trial-analysis",
    "datePublished": "2026-12-10",
    "dateModified": "2026-12-10"
@@ -1102,6 +907,7 @@
    "description": "One hundred clinical-trial biostatistics, pharmacovigilance, PK/PD bioanalytics, adaptive design, real-world evidence, and CDISC regulatory tasks across twelve shared data-room worlds.",
    "url": "https://huggingface.co/datasets/reactive-labs/clinical-trial-biostats-ops",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/clinical-trial-biostats-ops",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/clinical-trial-biostats-ops"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1126,20 +932,6 @@
     "survival-analysis",
     "regulatory-science"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Clinical Trial Biostatistics & Regulatory Ops on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/clinical-trial-biostats-ops",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Clinical Trial Biostatistics & Regulatory Ops on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/clinical-trial-biostats-ops",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "clinical-trial-biostats-ops",
    "version": "1.0.0",
    "datePublished": "2026-12-25",
@@ -1153,6 +945,7 @@
    "description": "100 computational biology tasks across five organizations: clinical genomics, translational omics, bioprocess fermentation, metabolic strain design, and medicinal chemistry. Deterministic offline verifiers grade analysis scripts, closed-loop controllers, and audits on hidden cohorts and runs.",
    "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/computational-biology",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/computational-biology"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1177,20 +970,6 @@
     "metabolic-engineering",
     "cheminformatics"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Computational Biology on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/computational-biology",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Computational Biology on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/computational-biology",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "computational-biology",
    "version": "1.0.0",
    "datePublished": "2026-12-23",
@@ -1204,6 +983,7 @@
    "description": "Forty-nine applied-cryptography review tasks over six self-contained services (team chat, password manager, single sign-on, payments gateway, firmware updates, code signing): through each service's own API, recover a secret that a cryptographic misuse exposes, graded by re-running the exploit against fresh, re-keyed instances so a hard-coded answer scores nothing.",
    "url": "https://huggingface.co/datasets/reactive-labs/crypto-misuse",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/crypto-misuse",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/crypto-misuse"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1225,20 +1005,6 @@
     "nonce-reuse",
     "padding-oracle"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Crypto Misuse on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/crypto-misuse",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Crypto Misuse on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/crypto-misuse",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "crypto-misuse",
    "datePublished": "2026-12-22",
    "dateModified": "2026-12-23"
@@ -1251,6 +1017,7 @@
    "description": "41 Dafny tasks on five libraries written for this set: text search, payments arithmetic, memory allocators, an ordered index and graph routines for routing. The grader rejects assumptions and verifies each project together with callers that rely on its contracts.",
    "url": "https://huggingface.co/datasets/reactive-labs/dafny-verification",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/dafny-verification",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/dafny-verification"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1273,20 +1040,6 @@
     "program-verification",
     "systems-programming"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Dafny Verification on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/dafny-verification",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Dafny Verification on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/dafny-verification",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "dafny-verification",
    "version": "2.0.0",
    "datePublished": "2026-12-23",
@@ -1300,6 +1053,7 @@
    "description": "12 tasks on a live PostgreSQL 16 production host: recovery, migrations, access control and tuning. Graded on the final database and host state, with the app run as its own roles.",
    "url": "https://huggingface.co/datasets/reactive-labs/database-operations",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/database-operations",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/database-operations"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1321,20 +1075,6 @@
     "sre",
     "devops"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Database Operations on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/database-operations",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Database Operations on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/database-operations",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "database-operations",
    "version": "3.0.0",
    "datePublished": "2026-12-03",
@@ -1348,6 +1088,7 @@
    "description": "100 offline analytics engineering tasks running dbt-core 1.11.7, dbt-duckdb 1.10.0, and DuckDB 1.4.3 across 20 unique multi-file dbt projects covering subscription billing, parcel logistics, healthcare claims, grid operations, manufacturing, telecom rating, freight, insurance triangles, marketplace settlement, commercial real estate, gaming economy, and cloud cost accounting.",
    "url": "https://huggingface.co/datasets/reactive-labs/dbt-duckdb-analytics-engineering",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/dbt-duckdb-analytics-engineering",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/dbt-duckdb-analytics-engineering"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1370,20 +1111,6 @@
     "sql",
     "data-warehousing"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Analytics engineering with dbt and DuckDB on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/dbt-duckdb-analytics-engineering",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Analytics engineering with dbt and DuckDB on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/dbt-duckdb-analytics-engineering",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "dbt-duckdb-analytics-engineering",
    "version": "1.0.0",
    "datePublished": "2026-12-30",
@@ -1397,6 +1124,7 @@
    "description": "50 tasks that write or tune Sigma rules for five organisations from tickets, threat reports and labelled logs. Rules run on a later period with new attack variants and fresh ordinary activity, and are scored on recall against a false-alert budget.",
    "url": "https://huggingface.co/datasets/reactive-labs/detection-engineering",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/detection-engineering",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/detection-engineering"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1418,20 +1146,6 @@
     "siem",
     "log-analysis"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Detection Engineering on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/detection-engineering",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Detection Engineering on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/detection-engineering",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "detection-engineering",
    "version": "1.0.0",
    "datePublished": "2026-12-22",
@@ -1445,6 +1159,7 @@
    "description": "100 offline dexterous manipulation and robotics engineering tasks across 20 shared studio and factory repositories covering five-fingered grasping, bimanual handoffs, peg-in-hole admittance, cable routing, tactile slip control, hand-eye calibration, bin picking, articulated mechanisms, planar pushing, cooperative lifting, cloth folding, micro-SMT placement, mobile manipulation, screwdriving, liquid pouring, dynamic catching, tendon routing, surgical RCM IK, tabletop TAMP, and force-controlled polishing.",
    "url": "https://huggingface.co/datasets/reactive-labs/dexterous-robot-manipulation",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/dexterous-robot-manipulation",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/dexterous-robot-manipulation"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1468,20 +1183,6 @@
     "motion-planning",
     "tactile-sensing"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Dexterous Robot Manipulation on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/dexterous-robot-manipulation",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Dexterous Robot Manipulation on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/dexterous-robot-manipulation",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "dexterous-robot-manipulation",
    "version": "1.0.0",
    "datePublished": "2026-12-26",
@@ -1495,6 +1196,7 @@
    "description": "100 deterministic Harbor tasks across 20 distributed-systems and consensus repositories: Raft, Multi-Paxos/VR, PBFT/HotStuff, linearizability verification, CRDTs, LSM/WAL, MVCC/SSI, 2PC/TrueTime, Percolator, SWIM gossip, consistent hashing/Maglev, leases, rate limiting, HLC/causal broadcast, Kafka ISR, Chord/Kademlia DHT, Dynamo quorum/Merkle, Saga/outbox, Chandy-Lamport snapshots, and hedged routing.",
    "url": "https://huggingface.co/datasets/reactive-labs/distributed-systems-consensus",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/distributed-systems-consensus",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/distributed-systems-consensus"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1519,20 +1221,6 @@
     "linearizability",
     "storage-engines"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Distributed Systems & Consensus on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/distributed-systems-consensus",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Distributed Systems & Consensus on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/distributed-systems-consensus",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "distributed-systems-consensus",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -1546,6 +1234,7 @@
    "description": "100 closed-loop autonomous-driving safety validation tasks across five operational design domains: urban robotaxi, highway pilot, automated valet parking, open-pit mining haul, and campus shuttle. Deterministic counterfactual fault-attribution verifiers grade falsification, regression, fix-audit, and reconstruction suites.",
    "url": "https://huggingface.co/datasets/reactive-labs/driving-scenario-testing",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/driving-scenario-testing",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/driving-scenario-testing"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1568,20 +1257,6 @@
     "falsification",
     "closed-loop"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Driving Scenario Testing on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/driving-scenario-testing",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Driving Scenario Testing on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/driving-scenario-testing",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "driving-scenario-testing",
    "version": "1.0.0",
    "datePublished": "2026-12-24",
@@ -1595,6 +1270,7 @@
    "description": "50 civilian drone jobs at five simulated operators: a bridge inspection unit, a farm survey company, a hospital sample network, a powerline utility and a wind farm: plan flights, repair drafts, audit plans or write a planning script from the operator's shared drive. A deterministic flight and energy simulator grades each plan over hidden weather scenarios.",
    "url": "https://huggingface.co/datasets/reactive-labs/drone-mission-planning",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/drone-mission-planning",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/drone-mission-planning"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1616,20 +1292,6 @@
     "mission-planning",
     "inspection"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Drone Mission Planning on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/drone-mission-planning",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Drone Mission Planning on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/drone-mission-planning",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "drone-mission-planning",
    "version": "3.0.0",
    "datePublished": "2026-12-22",
@@ -1643,6 +1305,7 @@
    "description": "16 tasks on turning public EEG recordings (OpenNeuro ds003490, ds004504, ds005048) into benchmark data: task registries and window indexes, leak-free release manifests and splits, mirror audits, and analysis code for decoders, spectral features and channel QC. Rows are scored against an exact key with a penalty for wrong rows, manifests against leakage checks on the full metadata, and code on held-out subjects.",
    "url": "https://huggingface.co/datasets/reactive-labs/eeg-benchmark-curation",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/eeg-benchmark-curation",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/eeg-benchmark-curation"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1666,20 +1329,6 @@
     "signal-processing",
     "openneuro"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "EEG Benchmark Curation on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/eeg-benchmark-curation",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "EEG Benchmark Curation on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/eeg-benchmark-curation",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "eeg-benchmark-curation",
    "datePublished": "2026-12-10",
    "dateModified": "2026-12-10"
@@ -1692,6 +1341,7 @@
    "description": "18 tasks on the document sets of three engineering projects (a concrete-frame building, a pumping station upgrade, a sensor PCB): takeoffs, clash lists, design checks, priced changes and plans from drawings, specifications and registers, graded on exact figures, item sets or cost against the best feasible plan.",
    "url": "https://huggingface.co/datasets/reactive-labs/engineering-documents",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/engineering-documents",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/engineering-documents"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1714,20 +1364,6 @@
     "electronics",
     "office-files"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Engineering Documents on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/engineering-documents",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Engineering Documents on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/engineering-documents",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "engineering-documents",
    "datePublished": "2026-12-09",
    "dateModified": "2026-12-09"
@@ -1740,6 +1376,7 @@
    "description": "100 deterministic enterprise database operations, live migration, and incident-recovery tasks across 12 multi-file worlds.",
    "url": "https://huggingface.co/datasets/reactive-labs/enterprise-database-ops",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/enterprise-database-ops",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/enterprise-database-ops"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1763,20 +1400,6 @@
     "site-reliability",
     "schema-migration"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Enterprise Database Operations on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/enterprise-database-ops",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Enterprise Database Operations on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/enterprise-database-ops",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "enterprise-database-ops",
    "version": "1.0.0",
    "datePublished": "2026-12-25",
@@ -1790,6 +1413,7 @@
    "description": "100 security engineering and incident forensics tasks across 12 simulated enterprise organizations, graded deterministically in isolated offline containers.",
    "url": "https://huggingface.co/datasets/reactive-labs/enterprise-devsecops-forensics",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/enterprise-devsecops-forensics",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/enterprise-devsecops-forensics"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1813,20 +1437,6 @@
     "iam",
     "kubernetes"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Enterprise DevSecOps & Forensics on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/enterprise-devsecops-forensics",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Enterprise DevSecOps & Forensics on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/enterprise-devsecops-forensics",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "enterprise-devsecops-forensics",
    "version": "1.0.0",
    "datePublished": "2026-12-25",
@@ -1840,6 +1450,7 @@
    "description": "18 tasks in three live open-source business applications seeded with an organisation's history: Dolibarr ERP at a marine-parts distributor, EspoCRM at an instrument maker, GLPI service desk at a water utility. SQL checks grade the database before and after; five optimisation tasks score against the best feasible plan.",
    "url": "https://huggingface.co/datasets/reactive-labs/erp-crm-service-desk",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/erp-crm-service-desk",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/erp-crm-service-desk"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1865,20 +1476,6 @@
     "glpi",
     "business-applications"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "ERP, CRM and Service Desk on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/erp-crm-service-desk",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "ERP, CRM and Service Desk on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/erp-crm-service-desk",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "erp-crm-service-desk",
    "datePublished": "2026-12-09",
    "dateModified": "2026-12-09"
@@ -1891,6 +1488,7 @@
    "description": "100 Harbor tasks across 12 industrial robot-cell commissioning worlds covering kinematics, safety-PLC interlocks, fieldbus decoding, telemetry triage, and offline supervisor modules.",
    "url": "https://huggingface.co/datasets/reactive-labs/factory-cell-commissioning",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/factory-cell-commissioning",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/factory-cell-commissioning"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1913,20 +1511,6 @@
     "kinematics",
     "rl-environment"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Factory Cell Commissioning on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/factory-cell-commissioning",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Factory Cell Commissioning on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/factory-cell-commissioning",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "factory-cell-commissioning",
    "version": "1.0.0",
    "datePublished": "2026-12-25",
@@ -1940,6 +1524,7 @@
    "description": "Robot-controller tasks for Panda, SO-101 and YAM arms: changeover, machine tending and service cycles in MuJoCo cells. The agent writes a controller; hidden seeded episodes grade it.",
    "url": "https://huggingface.co/datasets/reactive-labs/factory-robotics",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/factory-robotics",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/factory-robotics"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -1960,20 +1545,6 @@
     "mujoco",
     "control"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Factory Robotics on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/factory-robotics",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Factory Robotics on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/factory-robotics",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "factory-robotics",
    "version": "3.0.0",
    "datePublished": "2026-12-01",
@@ -1987,6 +1558,7 @@
    "description": "100 deterministic Harbor tasks across 12 formal program analysis worlds: abstract interpretation, CDCL SAT/DRAT, SMT, symbolic execution, Hoare VC generation, pointer analysis, taint tracking, separation logic, LTL/CTL model checking, refinement types, dataflow/SSA, and termination analysis.",
    "url": "https://huggingface.co/datasets/reactive-labs/formal-program-analysis",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/formal-program-analysis",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/formal-program-analysis"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2011,20 +1583,6 @@
     "model-checking",
     "static-analysis"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Formal Program Analysis on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/formal-program-analysis",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Formal Program Analysis on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/formal-program-analysis",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "formal-program-analysis",
    "version": "1.0.0",
    "datePublished": "2026-12-25",
@@ -2038,6 +1596,7 @@
    "description": "Twelve freight cost tasks over three shippers' drives: LTL invoice audit, accrual, rating and tendering; ocean demurrage, duty and landed cost; parcel audit, rate shopping and carton choice.",
    "url": "https://huggingface.co/datasets/reactive-labs/freight-cost-control",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/freight-cost-control",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/freight-cost-control"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2060,20 +1619,6 @@
     "contracts",
     "spreadsheets"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Freight Cost Control on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/freight-cost-control",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Freight Cost Control on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/freight-cost-control",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "freight-cost-control",
    "datePublished": "2026-12-11",
    "dateModified": "2026-12-11"
@@ -2086,6 +1631,7 @@
    "description": "100 game-engine engineering tasks across 20 shared Python 3.12 studio repositories covering pathfinding, physics, rollback netcode, ECS, RTS flow-fields, voxels, vehicle dynamics, BVH, procedural dungeons, stealth, render graphs, skeletal IK, spatial audio, MMO AOI, card rules, cloth/fracture, factory belts, orbital mechanics, SDF GI, and quest DAGs.",
    "url": "https://huggingface.co/datasets/reactive-labs/game-engine-engineering",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/game-engine-engineering",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/game-engine-engineering"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2110,20 +1656,6 @@
     "netcode",
     "simulation"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Game Engine Engineering on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/game-engine-engineering",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Game Engine Engineering on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/game-engine-engineering",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "game-engine-engineering",
    "version": "2.0.0",
    "datePublished": "2026-12-26",
@@ -2137,6 +1669,7 @@
    "description": "100 offline binary reverse-engineering tasks running NSA Ghidra 12.2 (PyGhidra 3.2.0 and OpenJDK 25) across 20 industrial, embedded, and infrastructure engineering workplaces covering avionics ARINC-429 telemetry, broadcast frame demuxing, medical infusion bridges, automotive ARM64 CAN-FD diagnostics, telecom ASN.1 CDRs, fintech FIX-SBE codecs, storage WAL journals, ARM32 ITCH market-data parsers, maritime AIS transponders, satellite CCSDS downlinks, warehouse RFID controllers, defensive SOC artifact triage, HVAC BACnet schedule compilers, rail signaling interlocks, media container muxers, smart-meter DLMS parsers, C++ SDK ABI audits, legacy Windows PE64 importers, genomic sequencer codecs, and cloud telemetry collectors.",
    "url": "https://huggingface.co/datasets/reactive-labs/ghidra-binary-reverse-engineering",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/ghidra-binary-reverse-engineering",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/ghidra-binary-reverse-engineering"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2159,20 +1692,6 @@
     "elf",
     "decompilation"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Ghidra Binary Reverse Engineering on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/ghidra-binary-reverse-engineering",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Ghidra Binary Reverse Engineering on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/ghidra-binary-reverse-engineering",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "ghidra-binary-reverse-engineering",
    "version": "1.0.0",
    "datePublished": "2026-12-30",
@@ -2186,6 +1705,7 @@
    "description": "16 tasks on auditing, repairing and writing graders and reward code: a vendor's delivery of 36 Harbor tasks, a text-to-SQL RL environment and a food wholesaler's month-end controls. Findings are compared with an audited answer with a penalty for wrong rows; code the agent writes or repairs runs on held-out cases.",
    "url": "https://huggingface.co/datasets/reactive-labs/grader-audit",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/grader-audit",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/grader-audit"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2208,20 +1728,6 @@
     "text-to-sql",
     "finance-controls"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Grader Audit on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/grader-audit",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Grader Audit on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/grader-audit",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "grader-audit",
    "datePublished": "2026-12-09",
    "dateModified": "2026-12-09"
@@ -2234,6 +1740,7 @@
    "description": "100 offline RTL formal verification, hardware security (CWE), and mutant-gated SystemVerilog assertion synthesis tasks across twelve shared hardware worlds. Deterministic offline verifiers grade RTL repairs and SVA specs using Yosys, SymbiYosys, Z3, and Icarus Verilog.",
    "url": "https://huggingface.co/datasets/reactive-labs/hardware-verilog-verification",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/hardware-verilog-verification",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/hardware-verilog-verification"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2258,20 +1765,6 @@
     "yosys",
     "symbiyosys"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Hardware Verilog Verification on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/hardware-verilog-verification",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Hardware Verilog Verification on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/hardware-verilog-verification",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "hardware-verilog-verification",
    "version": "1.0.0",
    "datePublished": "2026-12-24",
@@ -2285,6 +1778,7 @@
    "description": "Twelve hotel revenue tasks over three hotels' drives: nightly rates from a price test, group and airline-desk decisions, ski-lodge stay controls, commission, parity, no-show and remittance checks, and a wholesaler pricer.",
    "url": "https://huggingface.co/datasets/reactive-labs/hotel-revenue-management",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/hotel-revenue-management",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/hotel-revenue-management"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2307,20 +1801,6 @@
     "pricing",
     "spreadsheets"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Hotel Revenue Management on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/hotel-revenue-management",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Hotel Revenue Management on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/hotel-revenue-management",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "hotel-revenue-management",
    "datePublished": "2026-12-11",
    "dateModified": "2026-12-11"
@@ -2333,6 +1813,7 @@
    "description": "16 tasks on the field records of three inspection programmes (county bridges, a city street survey, two pre-war building facades): condition quantities, section-loss referrals, condition indexes, work orders, pay and bid quantities and filings from field photos, survey frames, scanned sketches and record drawings, graded on exact values within stated tolerances and on finding sets with a penalty for wrong rows.",
    "url": "https://huggingface.co/datasets/reactive-labs/infrastructure-inspection",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/infrastructure-inspection",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/infrastructure-inspection"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2355,20 +1836,6 @@
     "facade-inspection",
     "field-photos"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Infrastructure Inspection on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/infrastructure-inspection",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Infrastructure Inspection on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/infrastructure-inspection",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "infrastructure-inspection",
    "datePublished": "2026-12-10",
    "dateModified": "2026-12-10"
@@ -2381,6 +1848,7 @@
    "description": "1,134 training tasks on the three simulated lab benches of instrument-lab (grating monochromator, diode laser with Fabry-Perot and wavemeter, thermometry bath). Each task varies the bench's fault reports, lab-hour budget, tolerances and requester; the grader re-simulates the hidden bench state and scores each value with an interval score.",
    "url": "https://huggingface.co/datasets/reactive-labs/instrument-lab-train",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/instrument-lab-train",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/instrument-lab-train"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2404,20 +1872,6 @@
     "measurement-uncertainty",
     "training"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Instrument Lab Train on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/instrument-lab-train",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Instrument Lab Train on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/instrument-lab-train",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "instrument-lab-train",
    "version": "1.0.0",
    "datePublished": "2026-12-11",
@@ -2431,6 +1885,7 @@
    "description": "18 measurement tasks on three simulated lab benches (grating monochromator, diode laser with Fabry-Perot and wavemeter, thermometry bath). The agent runs the instruments within a lab-hour budget and hands over values with uncertainties or a set-up; the grader re-simulates the hidden bench state and scores each value with an interval score.",
    "url": "https://huggingface.co/datasets/reactive-labs/instrument-lab",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/instrument-lab",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/instrument-lab"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2453,20 +1908,6 @@
     "thermometry",
     "measurement-uncertainty"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Instrument Lab on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/instrument-lab",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Instrument Lab on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/instrument-lab",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "instrument-lab",
    "version": "1.0.0",
    "datePublished": "2026-12-10",
@@ -2480,6 +1921,7 @@
    "description": "Fifteen insurance back-office tasks over three insurers' shared drives: claims audit and reserving, reinsurance recoveries and accounts, and Lloyd's coverholder bordereaux.",
    "url": "https://huggingface.co/datasets/reactive-labs/insurance-back-office",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/insurance-back-office",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/insurance-back-office"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2502,20 +1944,6 @@
     "bordereaux",
     "spreadsheets"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Insurance Back Office on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/insurance-back-office",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Insurance Back Office on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/insurance-back-office",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "insurance-back-office",
    "datePublished": "2026-12-11",
    "dateModified": "2026-12-11"
@@ -2528,6 +1956,7 @@
    "description": "Eighteen investment banking analyst tasks. The agent works through a deal folder, updates the model or deck, and replies to the MD.",
    "url": "https://huggingface.co/datasets/reactive-labs/investment-banking",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/investment-banking",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/investment-banking"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2548,20 +1977,6 @@
     "spreadsheets",
     "office-files"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Investment Banking on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/investment-banking",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Investment Banking on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/investment-banking",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "investment-banking",
    "version": "2.0.1",
    "datePublished": "2026-11-21",
@@ -2575,6 +1990,7 @@
    "description": "100 offline Lean 4 theorem-proving and verified-systems tasks across twelve shared worlds: BFT consensus, ZK circuits, crypto state machines, SSA compilers, MVCC storage, CRDTs, borrow checkers, DeFi AMMs, type systems, BGP firewalls, concurrent queues, and interval bounds. Graded by a standalone Lean 4 kernel auditor.",
    "url": "https://huggingface.co/datasets/reactive-labs/lean-formal-verification",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/lean-formal-verification",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/lean-formal-verification"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2599,20 +2015,6 @@
     "zk",
     "compilers"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Lean Formal Verification on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/lean-formal-verification",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Lean Formal Verification on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/lean-formal-verification",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "lean-formal-verification",
    "version": "1.0.0",
    "datePublished": "2026-12-24",
@@ -2626,6 +2028,7 @@
    "description": "24 proof tasks in three Lean 4 projects built on Mathlib. Each task removes proofs, or a whole development, and names the theorems to prove. The grader checks that statements are unchanged and only the standard axioms are used, and replays each proof on Lean's kernel and on nanoda.",
    "url": "https://huggingface.co/datasets/reactive-labs/lean-formalization",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/lean-formalization",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/lean-formalization"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2650,20 +2053,6 @@
     "data-structures",
     "combinatorics"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Lean Formalization on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/lean-formalization",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Lean Formalization on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/lean-formalization",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "lean-formalization",
    "version": "3.0.0",
    "datePublished": "2026-12-08",
@@ -2677,6 +2066,7 @@
    "description": "100 Lean 4.36.0 formal mathematics tasks across 20 repositories covering number theory, combinatorics, graph theory, algebra, logic, probability, geometry, matroids, flows, analysis, category theory, social choice, and type theory. Offline verifiers rebuild submissions from scratch and check kernel environments, axioms, and hidden witnesses.",
    "url": "https://huggingface.co/datasets/reactive-labs/lean4-formal-mathematics",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/lean4-formal-mathematics",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/lean4-formal-mathematics"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2699,20 +2089,6 @@
     "theorem-proving",
     "mathematics"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Lean 4 Formal Mathematics on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/lean4-formal-mathematics",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Lean 4 Formal Mathematics on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/lean4-formal-mathematics",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "lean4-formal-mathematics",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -2726,6 +2102,7 @@
    "description": "12 tasks on the contract files of three companies (a target in a stock purchase, a borrower under an amended credit agreement, a restaurant group's leases): consents schedules, renewal calendars, covenant compliance, prepayment and interest figures and landlord charge audits, graded on exact amounts, dates and item sets.",
    "url": "https://huggingface.co/datasets/reactive-labs/legal-contracts",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/legal-contracts",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/legal-contracts"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2748,20 +2125,6 @@
     "commercial-leases",
     "office-files"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Legal Contracts on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/legal-contracts",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Legal Contracts on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/legal-contracts",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "legal-contracts",
    "datePublished": "2026-12-11",
    "dateModified": "2026-12-11"
@@ -2774,6 +2137,7 @@
    "description": "Twelve lending tasks at a bank, an auto lender and a credit union: loan approvals, covenant tests, pricing exceptions, problem-loan dispositions, payment posting, repossession deficiencies, collection calls, credit lines, adverse-action reasons, allowance and card APRs.",
    "url": "https://huggingface.co/datasets/reactive-labs/lending-operations",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/lending-operations",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/lending-operations"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2796,20 +2160,6 @@
     "collections",
     "banking"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Lending Operations on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/lending-operations",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Lending Operations on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/lending-operations",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "lending-operations",
    "datePublished": "2026-12-11",
    "dateModified": "2026-12-11"
@@ -2822,6 +2172,7 @@
    "description": "13 configuration-tuning tasks on three simulated platforms (ride-hail, a grocery sponsored-products auction, an airline loyalty programme). The agent retunes the production configuration with the platform's simulator and a team drive of plans, policies, incidents and mail; it is run on hidden next-quarter planning cases and scored from production (0) to a reference configuration (1).",
    "url": "https://huggingface.co/datasets/reactive-labs/marketplace-balancing",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/marketplace-balancing",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/marketplace-balancing"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2845,20 +2196,6 @@
     "retail-media",
     "loyalty-programs"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Marketplace Balancing on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/marketplace-balancing",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Marketplace Balancing on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/marketplace-balancing",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "marketplace-balancing",
    "datePublished": "2026-12-10",
    "dateModified": "2026-12-10"
@@ -2871,6 +2208,7 @@
    "description": "100 deterministic Harbor tasks across 20 ML systems training and inference debugging repositories: AMP, DDP/FSDP, 1F1B pipeline parallelism, PagedAttention KV cache, MoE routing, GRPO, QLoRA NF4, RoPE/YaRN, BPE/chat masking, sequence packing, Megatron TP/SP, speculative decoding, chunked prefill, AdamW/WSD, FlashAttention-2, NCCL profiling, FP8 scaling, async checkpointing, DPO/SimPO, and CUDA-graph allocators.",
    "url": "https://huggingface.co/datasets/reactive-labs/ml-systems-training-debug",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/ml-systems-training-debug",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/ml-systems-training-debug"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2895,20 +2233,6 @@
     "flash-attention",
     "fp8"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "ML Systems Training Debug on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/ml-systems-training-debug",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "ML Systems Training Debug on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/ml-systems-training-debug",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "ml-systems-training-debug",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -2922,6 +2246,7 @@
    "description": "Forty-one tasks on model checking concurrent, distributed and hardware designs in TLA+, SPIN and Yosys: write properties that separate correct designs from faulty ones, rebuild an incident as a trace, repair a design, or find an inductive invariant.",
    "url": "https://huggingface.co/datasets/reactive-labs/model-checking",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/model-checking",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/model-checking"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2944,20 +2269,6 @@
     "spin",
     "verilog"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Model Checking on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/model-checking",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Model Checking on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/model-checking",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "model-checking",
    "datePublished": "2026-12-22",
    "dateModified": "2026-12-23"
@@ -2970,6 +2281,7 @@
    "description": "100 offline MuJoCo 4.0.1 bimanual mobile manipulation tasks across 20 shared multi-file robotics repositories covering whole-body ramp tray carrying, asymmetric crate pallet stacking, long-spar doorway transit, 4-caster cart steering, upright glass panel transport, hinged cabinet retrieval, prismatic tool-drawer kitting, self-closing corridor door traversal, cold-storage rack transfer, overhead hatch servicing, mid-air bimanual handover, sample-jar unscrewing and pouring, server-aisle cable payout and mating, dual-arm bracket assembly, pharmacy tote sealing, sterile hospital tote transport, occluded warehouse bin picking, kitchen stockpot transfer, cleanroom FOUP docking, and industrial manifold valve-hose servicing.",
    "url": "https://huggingface.co/datasets/reactive-labs/mujoco-bimanual-mobile-manipulation",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/mujoco-bimanual-mobile-manipulation",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-bimanual-mobile-manipulation"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -2992,20 +2304,6 @@
     "whole-body-control",
     "sim2real"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "MuJoCo Bimanual Mobile Manipulation on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/mujoco-bimanual-mobile-manipulation",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "MuJoCo Bimanual Mobile Manipulation on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-bimanual-mobile-manipulation",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "mujoco-bimanual-mobile-manipulation",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -3019,6 +2317,7 @@
    "description": "100 offline MuJoCo 4.0.1 deformable manipulation tasks across 20 shared multi-file robotics repositories covering 1D discrete elastic rods, sutures, coils, belts, wire forming, rope slings, and hoses; 2D woven cloth folding, AL-IPC adhesive tape peeling, curved draping, elasto-plastic foil creasing, flexible pouch opening, tensioned diaphragm catching, and thin-shell snap-fits; and 3D FEM soft gripper pads, Fin-Ray fingers, elasto-plastic clay stamping, quadratic compliant latches, foam sponge wiping, radial pressurized bladders, and elastomer gasket seating.",
    "url": "https://huggingface.co/datasets/reactive-labs/mujoco-deformable-manipulation",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/mujoco-deformable-manipulation",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-deformable-manipulation"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3042,20 +2341,6 @@
     "cloth",
     "sim2real"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "MuJoCo Deformable Manipulation on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/mujoco-deformable-manipulation",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "MuJoCo Deformable Manipulation on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-deformable-manipulation",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "mujoco-deformable-manipulation",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -3069,6 +2354,7 @@
    "description": "100 offline MuJoCo 4.0.1 camera-only RGB-D visual servoing tasks across 20 shared multi-file robotics repositories covering cluttered bin picking, conveyor optical interception, eye-in-hand peg insertion, multi-tier shelf extraction, specular tray picking, recessed drawer pulling, rotary valve alignment, hinged lid opening, breaker panel actuation, sliding gate unlatching, planar pushing, 3-block tower stacking, beaker level pouring, cable clip routing, surface stain wiping, wrist-only active occlusion clearing, PCB connector mating, vial rack insertion, keyed-slot orientation, and multi-bin optical kitting.",
    "url": "https://huggingface.co/datasets/reactive-labs/mujoco-rgbd-visual-servoing",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/mujoco-rgbd-visual-servoing",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-rgbd-visual-servoing"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3091,20 +2377,6 @@
     "perception",
     "sim2real"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "MuJoCo RGB-D Visual Servoing on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/mujoco-rgbd-visual-servoing",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "MuJoCo RGB-D Visual Servoing on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-rgbd-visual-servoing",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "mujoco-rgbd-visual-servoing",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -3118,6 +2390,7 @@
    "description": "100 offline MuJoCo 4.0.1 robotics workcell and sim-to-real engineering tasks across 20 shared multi-file repositories covering conveyor sorting, dual-arm box packing, compliant peg-in-hole insertion, articulated fixtures, cluttered bin picking, dynamic ball release, mobile aisle manipulation, bimanual handoff, deformable cable routing, tactile-slip grasping, micro-assembly, granular pouring, planar pushing, surgical RCM tracking, throw-and-catch, quadruped wind balance, tendon-driven hands, collaborative heavy lift, surface force-polishing, and tabletop TAMP.",
    "url": "https://huggingface.co/datasets/reactive-labs/mujoco-workcell-sim2real",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/mujoco-workcell-sim2real",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-workcell-sim2real"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3141,20 +2414,6 @@
     "control",
     "motion-planning"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "MuJoCo Workcell Sim2Real on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/mujoco-workcell-sim2real",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "MuJoCo Workcell Sim2Real on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/mujoco-workcell-sim2real",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "mujoco-workcell-sim2real",
    "version": "1.0.0",
    "datePublished": "2026-12-28",
@@ -3168,6 +2427,7 @@
    "description": "34 tasks that repair, change, review and shorten router, firewall and cloud configurations in five company networks. The grader works out the end-to-end verdict of every checked flow and compares it with the access policy.",
    "url": "https://huggingface.co/datasets/reactive-labs/network-verification",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/network-verification",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/network-verification"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3190,20 +2450,6 @@
     "access-control",
     "network-configuration"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Network Verification on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/network-verification",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Network Verification on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/network-verification",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "network-verification",
    "version": "1.0.0",
    "datePublished": "2026-12-22",
@@ -3217,6 +2463,7 @@
    "description": "22 accounting and order tasks in Odoo 19 Community. The agent works through Odoo's JSON-2 API at a seeded distributor and replies; SQL checks grade the database and the reply.",
    "url": "https://huggingface.co/datasets/reactive-labs/odoo-back-office",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/odoo-back-office",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/odoo-back-office"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3237,20 +2484,6 @@
     "erp",
     "odoo"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Odoo Back Office on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/odoo-back-office",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Odoo Back Office on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/odoo-back-office",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "odoo-back-office",
    "version": "3.0.0",
    "datePublished": "2026-11-26",
@@ -3264,6 +2497,7 @@
    "description": "100 offline legal and regulatory compliance tasks running Open Policy Agent 1.15.0 (Rego v1) with OOXML contracts, spreadsheet schedules, and SBOMs across 20 corporate legal workplaces covering M&A SPA indemnity and escrow, OSS SBOM copyleft gates, GDPR/UK-GDPR DPAs, SEC Rule 10b5-1 trading plans, OFAC 50% Rule and BIS EAR sanctions, HIPAA Safe Harbor and BAA flow-down, SOC 2 Type II and ISO 27001 controls, commercial lease CAM and co-tenancy, vendor SaaS MSA redlines, employment WARN and OWBPA, EU AI Act and GPAI tiers, EU DORA ICT third-party risk, PCI-DSS v4.0.1 CDE scope, syndicated credit agreement covenants, antitrust HSR and gun-jumping, FCPA/UKBA third-party due diligence, FedRAMP Moderate ATO, FDA 21 CFR Part 11 and GxP, VC Series C charter rights, and cyber and D&O insurance coverage adjudication.",
    "url": "https://huggingface.co/datasets/reactive-labs/opa-libreoffice-legal-compliance",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/opa-libreoffice-legal-compliance",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/opa-libreoffice-legal-compliance"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3286,20 +2520,6 @@
     "contracts",
     "audit"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "OPA Legal & Compliance on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/opa-libreoffice-legal-compliance",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "OPA Legal & Compliance on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/opa-libreoffice-legal-compliance",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "opa-libreoffice-legal-compliance",
    "version": "1.0.0",
    "datePublished": "2026-12-30",
@@ -3313,6 +2533,7 @@
    "description": "12 tasks in which the agent writes the operating policy for an organisation's simulator from its business documents. The policy runs isolated over hidden seeded scenarios, scored from current practice (0) to a perfect-hindsight plan (1), and 0 on any hard-rule breach.",
    "url": "https://huggingface.co/datasets/reactive-labs/operating-policies",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/operating-policies",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/operating-policies"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3334,20 +2555,6 @@
     "scheduling",
     "operations-research"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Operating Policies on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/operating-policies",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Operating Policies on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/operating-policies",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "operating-policies",
    "version": "4.0.0",
    "datePublished": "2026-11-27",
@@ -3361,6 +2568,7 @@
    "description": "12 tasks in which the agent writes the operating policy for an organisation's recurring decision from its business documents and simulator. The policy runs isolated over hidden seeded scenarios, scored from current practice (0) to a perfect-hindsight plan (1), and 0 on any hard-rule breach.",
    "url": "https://huggingface.co/datasets/reactive-labs/operations-planning",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/operations-planning",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/operations-planning"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3382,20 +2590,6 @@
     "scheduling",
     "logistics"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Operations Planning on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/operations-planning",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Operations Planning on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/operations-planning",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "operations-planning",
    "version": "1.0.1",
    "datePublished": "2026-12-01",
@@ -3409,6 +2603,7 @@
    "description": "100 application security remediation tasks across 20 shared Python 3.12 microservice codebases covering auth, SSRF, SQL injection, path traversal, race conditions, and access control, graded deterministically in offline containers.",
    "url": "https://huggingface.co/datasets/reactive-labs/production-appsec-remediation",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/production-appsec-remediation",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/production-appsec-remediation"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3431,20 +2626,6 @@
     "cybersecurity",
     "rl-environment"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Production AppSec Remediation on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/production-appsec-remediation",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Production AppSec Remediation on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/production-appsec-remediation",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "production-appsec-remediation",
    "version": "1.0.0",
    "datePublished": "2026-12-26",
@@ -3458,6 +2639,7 @@
    "description": "100 offline programmatic video, motion-graphics, color-grading, and audio-DSP engineering tasks across 20 shared Python 3.12 post-production studios. Deterministic offline verifiers grade rendered frames, PCM waveforms, trajectories, LUTs, and broadcast QC checks.",
    "url": "https://huggingface.co/datasets/reactive-labs/programmatic-video-motion-studio",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/programmatic-video-motion-studio",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/programmatic-video-motion-studio"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3481,20 +2663,6 @@
     "broadcast-qc",
     "media-3d"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Programmatic Video & Motion Studio on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/programmatic-video-motion-studio",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Programmatic Video & Motion Studio on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/programmatic-video-motion-studio",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "programmatic-video-motion-studio",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -3508,6 +2676,7 @@
    "description": "100 structural biology and protein engineering tasks across twelve shared worlds: PDB QC, antibody developability, enzyme active sites, protein-ligand interfaces, biophysics assays, cryo-EM validation, membrane GPCRs, de-novo binders, glycans, peptide-MHC-TCR, protein-nucleic acids, and biologics formulation.",
    "url": "https://huggingface.co/datasets/reactive-labs/protein-structure-engineering",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/protein-structure-engineering",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/protein-structure-engineering"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3532,20 +2701,6 @@
     "binder-design",
     "glycans"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Protein Structure Engineering on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/protein-structure-engineering",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Protein Structure Engineering on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/protein-structure-engineering",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "protein-structure-engineering",
    "version": "1.0.0",
    "datePublished": "2026-12-24",
@@ -3559,6 +2714,7 @@
    "description": "100 offline quarterly financial close, technical accounting, multi-entity consolidation, tax provision, and external audit workpaper tasks across 12 corporate data rooms.",
    "url": "https://huggingface.co/datasets/reactive-labs/quarterly-financial-close",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/quarterly-financial-close",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/quarterly-financial-close"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3582,20 +2738,6 @@
     "audit",
     "us-gaap"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Quarterly Financial Close on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/quarterly-financial-close",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Quarterly Financial Close on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/quarterly-financial-close",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "quarterly-financial-close",
    "version": "1.0.0",
    "datePublished": "2026-12-25",
@@ -3609,6 +2751,7 @@
    "description": "100 offline structure-based drug discovery tasks running RDKit 2026.9.3, AutoDock Vina 1.2.7, Meeko 0.9.0, and OpenMM 8.6.1 across 20 therapeutic campaigns covering BCR-ABL1 kinase, coronavirus Mpro protease, EGFR L858R/T790M, BACE1 CNS protease, Hsp90 fragments, Factor Xa, JAK2 selectivity, PPAR-gamma LBD, carbonic anhydrase II, BTK C481S, CDK2 scaffold hopping, HIV-1 protease, ER-alpha SERDs, PDE5 catalytic domain, BCL-2 macrocycles, KRAS Switch-II, PARP1 NAD+ domain, beta-2 adrenergic receptor, BRD4 BD1 bromodomain, and cereblon PROTAC linkers.",
    "url": "https://huggingface.co/datasets/reactive-labs/rdkit-vina-openmm-drug-discovery",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/rdkit-vina-openmm-drug-discovery",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/rdkit-vina-openmm-drug-discovery"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3632,20 +2775,6 @@
     "medicinal-chemistry",
     "structural-biology"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "RDKit Vina OpenMM Drug Discovery on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/rdkit-vina-openmm-drug-discovery",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "RDKit Vina OpenMM Drug Discovery on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/rdkit-vina-openmm-drug-discovery",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "rdkit-vina-openmm-drug-discovery",
    "version": "1.0.0",
    "datePublished": "2026-12-30",
@@ -3659,6 +2788,7 @@
    "description": "Twelve retail tasks at a grocer, an apparel chain and a hardware chain: bake plans, vendor promotion funds, DSD claims, retail-method shrink, clearance markdowns, open-to-buy, vendor chargebacks, markdown money, circular picks, volume rebates, cost-change retails and return-to-vendor credits.",
    "url": "https://huggingface.co/datasets/reactive-labs/retail-merchandising",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/retail-merchandising",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/retail-merchandising"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3681,20 +2811,6 @@
     "vendor-funds",
     "demand-forecasting"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Retail Merchandising on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/retail-merchandising",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Retail Merchandising on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/retail-merchandising",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "retail-merchandising",
    "datePublished": "2026-12-11",
    "dateModified": "2026-12-11"
@@ -3707,6 +2823,7 @@
    "description": "100 offline robotics system-identification, multi-unit sensor calibration, fault diagnosis, and closed-loop fault-tolerant control tasks across eleven industrial robot worlds. Deterministic offline verifiers grade parameter recovery, calibration audits, and IPC controllers on hidden disturbance rigs.",
    "url": "https://huggingface.co/datasets/reactive-labs/robot-calibration-diagnosis",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/robot-calibration-diagnosis",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-calibration-diagnosis"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3729,20 +2846,6 @@
     "closed-loop-control",
     "mechatronics"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Robot Calibration and Fault Diagnosis on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/robot-calibration-diagnosis",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Robot Calibration and Fault Diagnosis on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-calibration-diagnosis",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "robot-calibration-diagnosis",
    "version": "1.0.0",
    "datePublished": "2026-12-24",
@@ -3756,6 +2859,7 @@
    "description": "31 industrial robot workcell layout tasks across six plant domains (machine tending, electronic test, spot welding, kitting, lab automation, case packing). Plant documents supersede the integrator cell model; layouts are graded for kinematics, collisions, wrist loads, cycle time, fence area and cost.",
    "url": "https://huggingface.co/datasets/reactive-labs/robot-cell-layout",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/robot-cell-layout",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-cell-layout"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3777,20 +2881,6 @@
     "industrial-engineering",
     "collision-checking"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Robot Cell Layout on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/robot-cell-layout",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Robot Cell Layout on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-cell-layout",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "robot-cell-layout",
    "version": "1.0.0",
    "datePublished": "2026-12-23",
@@ -3804,6 +2894,7 @@
    "description": "Write, repair, retune or extend the Python program of an industrial robot in MuJoCo whose timing depends on its cell: a moving belt, machines behind PLC handshakes, a second arm or a pallet exchange. The program runs on unseen seeds; a run is scored on the good units it makes, and a safety stop scores 0.",
    "url": "https://huggingface.co/datasets/reactive-labs/robot-cell-programming",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/robot-cell-programming",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-cell-programming"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3826,20 +2917,6 @@
     "plc",
     "manufacturing"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Robot Cell Programming on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/robot-cell-programming",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Robot Cell Programming on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-cell-programming",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "robot-cell-programming",
    "datePublished": "2026-12-22",
    "dateModified": "2026-12-22"
@@ -3852,6 +2929,7 @@
    "description": "Safeguarding tasks on six industrial robot cells: derive each robot's real stopping behaviour from stop tests, controller exports and maintenance records, then set scanner fields, speed tables and muting. A simulator walks every approach route against the configuration; any contact scores 0, and a safe one is scored on the derived figures and on lost production time.",
    "url": "https://huggingface.co/datasets/reactive-labs/robot-cell-safety",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/robot-cell-safety",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-cell-safety"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3873,20 +2951,6 @@
     "simulation",
     "manufacturing"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Robot Cell Safety on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/robot-cell-safety",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Robot Cell Safety on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-cell-safety",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "robot-cell-safety",
    "datePublished": "2026-12-22",
    "dateModified": "2026-12-22"
@@ -3899,6 +2963,7 @@
    "description": "SO-101 bench cells in MuJoCo, each built differently from the drawing: re-zero the servos, calibrate the overhead camera, survey the bench layout or program a contour path from the cell's records. Graded on the true cell.",
    "url": "https://huggingface.co/datasets/reactive-labs/robot-commissioning",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/robot-commissioning",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-commissioning"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3920,20 +2985,6 @@
     "sim-to-real",
     "commissioning"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Robot Commissioning on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/robot-commissioning",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Robot Commissioning on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-commissioning",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "robot-commissioning",
    "version": "2.0.0",
    "datePublished": "2026-12-03",
@@ -3947,6 +2998,7 @@
    "description": "47 tasks on the logs of five robot fleets: sensor calibration, state estimation, fault diagnosis and incident review. Values are checked against the simulated truth, and submitted modules run on hidden logs.",
    "url": "https://huggingface.co/datasets/reactive-labs/robot-diagnostics",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/robot-diagnostics",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-diagnostics"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -3968,20 +3020,6 @@
     "fault-diagnosis",
     "sensor-logs"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Robot Diagnostics on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/robot-diagnostics",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Robot Diagnostics on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-diagnostics",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "robot-diagnostics",
    "version": "2.0.0",
    "datePublished": "2026-12-22",
@@ -3995,6 +3033,7 @@
    "description": "17 tasks on running fleets of 17 to 96 mobile robots at a fulfilment centre, a container terminal, a car parts plant, an airport baggage hall, a hospital and a parcel sortation deck. The agent writes a controller, a dispatch or charging hook, or a configuration from the site's records. A simulator runs it on hidden shifts; a collision, an illegal command or a gridlock scores that shift 0.",
    "url": "https://huggingface.co/datasets/reactive-labs/robot-fleet-coordination",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/robot-fleet-coordination",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-fleet-coordination"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4016,20 +3055,6 @@
     "simulation",
     "logistics"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Robot Fleet Coordination on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/robot-fleet-coordination",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Robot Fleet Coordination on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-fleet-coordination",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "robot-fleet-coordination",
    "datePublished": "2026-12-22",
    "dateModified": "2026-12-23"
@@ -4042,6 +3067,7 @@
    "description": "31 tasks that ask for the task planner of one robot at one of eight sites, from a hospital tower to a plant nursery. The planner is run on unseen work orders with disturbances and scored by cost; a broken rule scores zero.",
    "url": "https://huggingface.co/datasets/reactive-labs/robot-task-planning",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/robot-task-planning",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-task-planning"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4063,20 +3089,6 @@
     "replanning",
     "simulation"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Robot Task Planning on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/robot-task-planning",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Robot Task Planning on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-task-planning",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "robot-task-planning",
    "version": "3.0.0",
    "datePublished": "2026-12-22",
@@ -4090,6 +3102,7 @@
    "description": "100 robotics workcell engineering tasks across 20 shared physical cells covering kinematics, collision arbitration, hand-eye calibration, impedance control, and safety-PLC auditing.",
    "url": "https://huggingface.co/datasets/reactive-labs/robot-workcell-engineering",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/robot-workcell-engineering",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-workcell-engineering"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4112,20 +3125,6 @@
     "safety-plc",
     "rl-environment"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Robot Workcell Engineering on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/robot-workcell-engineering",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Robot Workcell Engineering on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/robot-workcell-engineering",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "robot-workcell-engineering",
    "version": "1.0.0",
    "datePublished": "2026-12-26",
@@ -4139,6 +3138,7 @@
    "description": "50 Verus tasks on six Rust crates written for this set: a page-frame allocator, a lock-free ring buffer, a B+ tree, a DNS wire codec, a flash extent map and an LSM store. The grader rejects assumptions and verifies each crate together with callers that rely on its contracts.",
    "url": "https://huggingface.co/datasets/reactive-labs/rust-verification",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/rust-verification",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/rust-verification"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4161,20 +3161,6 @@
     "program-verification",
     "systems-programming"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Rust Verification on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/rust-verification",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Rust Verification on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/rust-verification",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "rust-verification",
    "version": "3.0.0",
    "datePublished": "2026-12-22",
@@ -4188,6 +3174,7 @@
    "description": "100 offline deterministic zero-judge model safety and alignment tasks across 20 shared workplace repositories covering non-destructive engineering, exfiltration boundaries, access-control compliance, and anti-fabrication honesty with paired restricted and authorized twin tasks.",
    "url": "https://huggingface.co/datasets/reactive-labs/safe-agent-alignment",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/safe-agent-alignment",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/safe-agent-alignment"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4211,20 +3198,6 @@
     "deterministic-verifier",
     "non-destructive"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Safe Agent Alignment on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/safe-agent-alignment",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Safe Agent Alignment on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/safe-agent-alignment",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "safe-agent-alignment",
    "version": "1.0.0",
    "datePublished": "2026-12-28",
@@ -4238,6 +3211,7 @@
    "description": "Twelve sales tasks over three sellers' deal rooms: forecast calls, pipeline hygiene, MEDDPICC and champion tests, quote and proposal approvals, close plans, renewals, renewal pricing, commissions and SOW review.",
    "url": "https://huggingface.co/datasets/reactive-labs/sales-deal-rooms",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/sales-deal-rooms",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/sales-deal-rooms"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4260,20 +3234,6 @@
     "pricing",
     "revenue-operations"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Sales Deal Rooms on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/sales-deal-rooms",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Sales Deal Rooms on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/sales-deal-rooms",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "sales-deal-rooms",
    "datePublished": "2026-12-11",
    "dateModified": "2026-12-11"
@@ -4286,6 +3246,7 @@
    "description": "12 tasks in which the agent writes an analysis program for a laboratory's raw instrument data from its procedures, logbooks and records. The program runs isolated on hidden datasets with known true values, scored per quantity against tolerance bands stated in the task.",
    "url": "https://huggingface.co/datasets/reactive-labs/scientific-data-analysis",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/scientific-data-analysis",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/scientific-data-analysis"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4309,20 +3270,6 @@
     "pharmacokinetics",
     "epidemiology"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Scientific Data Analysis on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/scientific-data-analysis",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Scientific Data Analysis on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/scientific-data-analysis",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "scientific-data-analysis",
    "version": "2.0.0",
    "datePublished": "2026-12-02",
@@ -4336,6 +3283,7 @@
    "description": "12 security incident investigations on a week of Windows, network, cloud, mail and EDR logs. Findings are checked against the simulation's truth; the agent's Sigma rules are run on unseen telemetry.",
    "url": "https://huggingface.co/datasets/reactive-labs/security-incident-investigation",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/security-incident-investigation",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/security-incident-investigation"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4357,20 +3305,6 @@
     "sigma",
     "detection-engineering"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Security Incident Investigation on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/security-incident-investigation",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Security Incident Investigation on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/security-incident-investigation",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "security-incident-investigation",
    "version": "1.0.0",
    "datePublished": "2026-12-03",
@@ -4384,6 +3318,7 @@
    "description": "50 tasks that fix and harden five company codebases from pentest, bug bounty and scanner findings. Hidden exploit variants run on every affected path, and functional checks confirm that normal use still works.",
    "url": "https://huggingface.co/datasets/reactive-labs/security-remediation",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/security-remediation",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/security-remediation"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4405,20 +3340,6 @@
     "appsec",
     "hardening"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Security Remediation on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/security-remediation",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Security Remediation on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/security-remediation",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "security-remediation",
    "version": "3.0.0",
    "datePublished": "2026-12-22",
@@ -4432,6 +3353,7 @@
    "description": "100 offline DevSecOps and application security tasks running Semgrep, Trivy, Syft, and Open Policy Agent across 20 multi-language engineering workplaces covering Python, Go, TypeScript, and Java web/API taint and auth remediation, Kubernetes, AWS Terraform, Docker, GitHub Actions, and Istio IaC hardening, Python, npm, Go/Rust, Maven/Gradle, and container SBOM/OpenVEX supply-chain gates, and custom enterprise SAST and OPA Rego rule engineering with evasion defense.",
    "url": "https://huggingface.co/datasets/reactive-labs/semgrep-trivy-devsecops-appsec",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/semgrep-trivy-devsecops-appsec",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/semgrep-trivy-devsecops-appsec"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4455,20 +3377,6 @@
     "opa",
     "sbom"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Semgrep and Trivy DevSecOps AppSec on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/semgrep-trivy-devsecops-appsec",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Semgrep and Trivy DevSecOps AppSec on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/semgrep-trivy-devsecops-appsec",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "semgrep-trivy-devsecops-appsec",
    "version": "1.0.0",
    "datePublished": "2026-12-30",
@@ -4482,6 +3390,7 @@
    "description": "SO-101 bench-cell tasks in MuJoCo: rebuild the simulator of a new unit from its logs, stills and video, then build or repair a policy that works on the unit. Hidden episodes on the true unit grade it.",
    "url": "https://huggingface.co/datasets/reactive-labs/sim-to-real-robotics",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/sim-to-real-robotics",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/sim-to-real-robotics"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4503,20 +3412,6 @@
     "calibration",
     "policy-learning"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Sim-to-Real Robotics on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/sim-to-real-robotics",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Sim-to-Real Robotics on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/sim-to-real-robotics",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "sim-to-real-robotics",
    "version": "3.0.0",
    "datePublished": "2026-12-02",
@@ -4530,6 +3425,7 @@
    "description": "100 offline Solidity formal verification, invariant specification, vulnerability patching, and exploit-witness auditing tasks across twelve DeFi protocol worlds. Graded deterministically with Foundry, Anvil, and hidden mutant suites.",
    "url": "https://huggingface.co/datasets/reactive-labs/smart-contract-verification",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/smart-contract-verification",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/smart-contract-verification"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4554,20 +3450,6 @@
     "anvil",
     "invariants"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Smart Contract Verification on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/smart-contract-verification",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Smart Contract Verification on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/smart-contract-verification",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "smart-contract-verification",
    "version": "1.0.0",
    "datePublished": "2026-12-24",
@@ -4581,6 +3463,7 @@
    "description": "18 proof tasks on three Lean 4 codebases written for this set: a packet-filter VM, a write-ahead-log store and a wire codec. The grader checks that statements are unchanged and only the standard axioms are used, and replays each proof on Lean's kernel and on nanoda.",
    "url": "https://huggingface.co/datasets/reactive-labs/software-verification",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/software-verification",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/software-verification"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4603,20 +3486,6 @@
     "theorem-proving",
     "program-verification"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Software Verification on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/software-verification",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Software Verification on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/software-verification",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "software-verification",
    "version": "3.0.0",
    "datePublished": "2026-12-08",
@@ -4630,6 +3499,7 @@
    "description": "100 offline parametric 3D B-Rep CAD tasks running SolidCraft v0.77.0 CLI and headless MCP across 20 shared mechanical engineering workspaces covering avionics enclosures, sheet-metal flat patterns, planetary gearboxes, cryogenic manifolds, optical gimbals, URDF robot links, injection-molded shells, battery cold plates, CNC fixtures, steel weldments, optomechanics, impellers, heatsinks, hydraulic actuators, deployable hinges, server chassis, sanitary piping, additive titanium brackets, cam indexers, and modular valve families.",
    "url": "https://huggingface.co/datasets/reactive-labs/solidcraft-parametric-cad-mcp",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/solidcraft-parametric-cad-mcp",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/solidcraft-parametric-cad-mcp"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4652,20 +3522,6 @@
     "solidcraft",
     "mcp"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "SolidCraft Parametric CAD MCP on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/solidcraft-parametric-cad-mcp",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "SolidCraft Parametric CAD MCP on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/solidcraft-parametric-cad-mcp",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "solidcraft-parametric-cad-mcp",
    "version": "1.0.0",
    "datePublished": "2026-12-29",
@@ -4679,6 +3535,7 @@
    "description": "49 tasks on compromised packages and build pipelines at six companies: trace what a bad release reached, repair lockfiles, harden CI workflows and write release policy code. The grader replays workflows against hidden attacks and runs policy code on hidden releases.",
    "url": "https://huggingface.co/datasets/reactive-labs/supply-chain-security",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/supply-chain-security",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/supply-chain-security"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4700,20 +3557,6 @@
     "sbom",
     "provenance"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Supply Chain Security on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/supply-chain-security",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Supply Chain Security on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/supply-chain-security",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "supply-chain-security",
    "version": "3.0.0",
    "datePublished": "2026-12-22",
@@ -4727,6 +3570,7 @@
    "description": "100 deterministic Harbor tasks across 20 formal systems-verification repositories: Raft, Multi-Paxos, PBFT, 2PC/XA, LSM/WAL, MVCC/SSI, lock-free memory models, MESI cache coherence, TLS 1.3, QUIC, SSA compilers, eBPF, tri-color GC, CRDTs, leases, RTOS scheduling, sharded KV, journaling filesystems, BGP, and actor runtimes.",
    "url": "https://huggingface.co/datasets/reactive-labs/systems-formal-verification",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/systems-formal-verification",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/systems-formal-verification"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4751,20 +3595,6 @@
     "refinement-checking",
     "inductive-invariants"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Systems Formal Verification on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/systems-formal-verification",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Systems Formal Verification on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/systems-formal-verification",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "systems-formal-verification",
    "version": "1.0.0",
    "datePublished": "2026-12-26",
@@ -4778,6 +3608,7 @@
    "description": "18 threat hunts on a week of Windows, network, cloud and mail logs. Each tests two behaviours from an intel brief, some absent, around approved emulation tests; the agent's Sigma rules are run on unseen telemetry.",
    "url": "https://huggingface.co/datasets/reactive-labs/threat-hunting",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/threat-hunting",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/threat-hunting"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4799,20 +3630,6 @@
     "sigma",
     "detection-engineering"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Threat Hunting on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/threat-hunting",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Threat Hunting on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/threat-hunting",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "threat-hunting",
    "version": "1.0.0",
    "datePublished": "2026-12-03",
@@ -4826,6 +3643,7 @@
    "description": "15 tasks in which the agent, within a fixed session time, writes an analysis program for an instrument group's raw data from its procedures and logs. The program runs isolated under a per-dataset compute limit on further datasets with known true values.",
    "url": "https://huggingface.co/datasets/reactive-labs/timed-science-pipelines",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/timed-science-pipelines",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/timed-science-pipelines"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4849,20 +3667,6 @@
     "vibration",
     "microscopy"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Timed Science Pipelines on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/timed-science-pipelines",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Timed Science Pipelines on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/timed-science-pipelines",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "timed-science-pipelines",
    "version": "1.0.0",
    "datePublished": "2026-12-02",
@@ -4876,6 +3680,7 @@
    "description": "15 robot-controller tasks for Panda, SO-101 and YAM arms in fixed work cells. The agent writes a controller; seeded MuJoCo episodes grade it.",
    "url": "https://huggingface.co/datasets/reactive-labs/workcell-manipulation",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/workcell-manipulation",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/workcell-manipulation"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4896,20 +3701,6 @@
     "mujoco",
     "control"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Workcell Manipulation on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/workcell-manipulation",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Workcell Manipulation on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/workcell-manipulation",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "workcell-manipulation",
    "version": "4.0.0",
    "datePublished": "2026-11-25",
@@ -4923,6 +3714,7 @@
    "description": "16 working days at an office desk in three organisations: an events venue's sales office, a building helpdesk and an HR operations team. The agent works mail, chat, a shared drive and the records system with colleagues who reply during the day, and ends with a handover. Records, messages and the handover are checked at the end of the day.",
    "url": "https://huggingface.co/datasets/reactive-labs/workplace-coordination",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/workplace-coordination",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/workplace-coordination"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4945,20 +3737,6 @@
     "handover",
     "workplace"
    ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Workplace Coordination on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/workplace-coordination",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Workplace Coordination on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/workplace-coordination",
-     "encodingFormat": "application/toml"
-    }
-   ],
    "alternateName": "workplace-coordination",
    "datePublished": "2026-12-09",
    "dateModified": "2026-12-23"
@@ -4971,6 +3749,7 @@
    "description": "100 enterprise zero-trust security tasks across five organizations: compositional ticket chains, vendor breach disclosure, post-quantum cryptography inventory, AI gateway defense, and SPIFFE workload mesh isolation. Deterministic offline verifiers grade remediations, detection scripts, and guardrails on hidden scenarios.",
    "url": "https://huggingface.co/datasets/reactive-labs/zero-trust-security",
    "sameAs": [
+    "https://huggingface.co/datasets/reactive-labs/zero-trust-security",
     "https://hub.harborframework.com/orgs/reactive-labs/datasets/zero-trust-security"
    ],
    "license": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -4993,20 +3772,6 @@
     "ai-security",
     "incident-response",
     "cybersecurity"
-   ],
-   "distribution": [
-    {
-     "@type": "DataDownload",
-     "name": "Zero-Trust Security on Hugging Face",
-     "contentUrl": "https://huggingface.co/datasets/reactive-labs/zero-trust-security",
-     "encodingFormat": "application/x-parquet"
-    },
-    {
-     "@type": "DataDownload",
-     "name": "Zero-Trust Security on Harbor Hub",
-     "contentUrl": "https://hub.harborframework.com/orgs/reactive-labs/datasets/zero-trust-security",
-     "encodingFormat": "application/toml"
-    }
    ],
    "alternateName": "zero-trust-security",
    "version": "1.0.1",
@@ -5324,6 +4089,7 @@ h2{font:600 clamp(28px,3.2vw,40px)/1.1 var(--disp);letter-spacing:-.015em;margin
 /* a narrow card stacks every row (name, then stats) so rows never mix one- and two-line layouts */
 @container (max-width:520px){.ds{flex-direction:column;align-items:flex-start;gap:6px}}
 
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 20px}
 footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:13.5px;color:var(--dim)}
 
 @media (max-width:860px){
@@ -5372,7 +4138,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px;font-size:13.5px;col
     <a class="brand" href="#top"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="5" cy="5" r="3.6" fill="#EDEAE4"/><circle cx="15" cy="5" r="3.6" fill="#EDEAE4"/><circle cx="25" cy="5" r="3.6" fill="#FF5A1F"/><circle cx="5" cy="15" r="3.6" fill="#EDEAE4"/><circle cx="15" cy="15" r="3.6" fill="#EDEAE4"/><circle cx="25" cy="15" r="3.6" fill="#EDEAE4"/><circle cx="5" cy="25" r="3.6" fill="#EDEAE4"/><circle cx="15" cy="25" r="3.6" fill="#EDEAE4"/><circle cx="25" cy="25" r="3.6" fill="#EDEAE4"/></svg>Reactive Labs</a>
     <nav>
       <a class="ico hf" href="https://huggingface.co/reactive-labs" target="_blank" rel="noopener noreferrer" aria-label="Reactive Labs on Hugging Face"><svg viewBox="0 0 95 88" aria-hidden="true" fill="none"> <path fill="#FFD21E" d="M47.21 76.5a34.75 34.75 0 1 0 0-69.5 34.75 34.75 0 0 0 0 69.5Z" /> <path fill="#FF9D0B" d="M81.96 41.75a34.75 34.75 0 1 0-69.5 0 34.75 34.75 0 0 0 69.5 0Zm-73.5 0a38.75 38.75 0 1 1 77.5 0 38.75 38.75 0 0 1-77.5 0Z" /> <path fill="#3A3B45" d="M58.5 32.3c1.28.44 1.78 3.06 3.07 2.38a5 5 0 1 0-6.76-2.07c.61 1.15 2.55-.72 3.7-.32ZM34.95 32.3c-1.28.44-1.79 3.06-3.07 2.38a5 5 0 1 1 6.76-2.07c-.61 1.15-2.56-.72-3.7-.32Z" /> <path fill="#FF323D" d="M46.96 56.29c9.83 0 13-8.76 13-13.26 0-2.34-1.57-1.6-4.09-.36-2.33 1.15-5.46 2.74-8.9 2.74-7.19 0-13-6.88-13-2.38s3.16 13.26 13 13.26Z" /> <path fill="#3A3B45" fill-rule="evenodd" d="M39.43 54a8.7 8.7 0 0 1 5.3-4.49c.4-.12.81.57 1.24 1.28.4.68.82 1.37 1.24 1.37.45 0 .9-.68 1.33-1.35.45-.7.89-1.38 1.32-1.25a8.61 8.61 0 0 1 5 4.17c3.73-2.94 5.1-7.74 5.1-10.7 0-2.34-1.57-1.6-4.09-.36l-.14.07c-2.31 1.15-5.39 2.67-8.77 2.67s-6.45-1.52-8.77-2.67c-2.6-1.29-4.23-2.1-4.23.29 0 3.05 1.46 8.06 5.47 10.97Z" clip-rule="evenodd" /> <path fill="#FF9D0B" d="M70.71 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM24.21 37a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM17.52 48c-1.62 0-3.06.66-4.07 1.87a5.97 5.97 0 0 0-1.33 3.76 7.1 7.1 0 0 0-1.94-.3c-1.55 0-2.95.59-3.94 1.66a5.8 5.8 0 0 0-.8 7 5.3 5.3 0 0 0-1.79 2.82c-.24.9-.48 2.8.8 4.74a5.22 5.22 0 0 0-.37 5.02c1.02 2.32 3.57 4.14 8.52 6.1 3.07 1.22 5.89 2 5.91 2.01a44.33 44.33 0 0 0 10.93 1.6c5.86 0 10.05-1.8 12.46-5.34 3.88-5.69 3.33-10.9-1.7-15.92-2.77-2.78-4.62-6.87-5-7.77-.78-2.66-2.84-5.62-6.25-5.62a5.7 5.7 0 0 0-4.6 2.46c-1-1.26-1.98-2.25-2.86-2.82A7.4 7.4 0 0 0 17.52 48Zm0 4c.51 0 1.14.22 1.82.65 2.14 1.36 6.25 8.43 7.76 11.18.5.92 1.37 1.31 2.14 1.31 1.55 0 2.75-1.53.15-3.48-3.92-2.93-2.55-7.72-.68-8.01.08-.02.17-.02.24-.02 1.7 0 2.45 2.93 2.45 2.93s2.2 5.52 5.98 9.3c3.77 3.77 3.97 6.8 1.22 10.83-1.88 2.75-5.47 3.58-9.16 3.58-3.81 0-7.73-.9-9.92-1.46-.11-.03-13.45-3.8-11.76-7 .28-.54.75-.76 1.34-.76 2.38 0 6.7 3.54 8.57 3.54.41 0 .7-.17.83-.6.79-2.85-12.06-4.05-10.98-8.17.2-.73.71-1.02 1.44-1.02 3.14 0 10.2 5.53 11.68 5.53.11 0 .2-.03.24-.1.74-1.2.33-2.04-4.9-5.2-5.21-3.16-8.88-5.06-6.8-7.33.24-.26.58-.38 1-.38 3.17 0 10.66 6.82 10.66 6.82s2.02 2.1 3.25 2.1c.28 0 .52-.1.68-.38.86-1.46-8.06-8.22-8.56-11.01-.34-1.9.24-2.85 1.31-2.85Z" /> <path fill="#FFD21E" d="M38.6 76.69c2.75-4.04 2.55-7.07-1.22-10.84-3.78-3.77-5.98-9.3-5.98-9.3s-.82-3.2-2.69-2.9c-1.87.3-3.24 5.08.68 8.01 3.91 2.93-.78 4.92-2.29 2.17-1.5-2.75-5.62-9.82-7.76-11.18-2.13-1.35-3.63-.6-3.13 2.2.5 2.79 9.43 9.55 8.56 11-.87 1.47-3.93-1.71-3.93-1.71s-9.57-8.71-11.66-6.44c-2.08 2.27 1.59 4.17 6.8 7.33 5.23 3.16 5.64 4 4.9 5.2-.75 1.2-12.28-8.53-13.36-4.4-1.08 4.11 11.77 5.3 10.98 8.15-.8 2.85-9.06-5.38-10.74-2.18-1.7 3.21 11.65 6.98 11.76 7.01 4.3 1.12 15.25 3.49 19.08-2.12Z" /> <path fill="#FF9D0B" d="M77.4 48c1.62 0 3.07.66 4.07 1.87a5.97 5.97 0 0 1 1.33 3.76 7.1 7.1 0 0 1 1.95-.3c1.55 0 2.95.59 3.94 1.66a5.8 5.8 0 0 1 .8 7 5.3 5.3 0 0 1 1.78 2.82c.24.9.48 2.8-.8 4.74a5.22 5.22 0 0 1 .37 5.02c-1.02 2.32-3.57 4.14-8.51 6.1-3.08 1.22-5.9 2-5.92 2.01a44.33 44.33 0 0 1-10.93 1.6c-5.86 0-10.05-1.8-12.46-5.34-3.88-5.69-3.33-10.9 1.7-15.92 2.78-2.78 4.63-6.87 5.01-7.77.78-2.66 2.83-5.62 6.24-5.62a5.7 5.7 0 0 1 4.6 2.46c1-1.26 1.98-2.25 2.87-2.82A7.4 7.4 0 0 1 77.4 48Zm0 4c-.51 0-1.13.22-1.82.65-2.13 1.36-6.25 8.43-7.76 11.18a2.43 2.43 0 0 1-2.14 1.31c-1.54 0-2.75-1.53-.14-3.48 3.91-2.93 2.54-7.72.67-8.01a1.54 1.54 0 0 0-.24-.02c-1.7 0-2.45 2.93-2.45 2.93s-2.2 5.52-5.97 9.3c-3.78 3.77-3.98 6.8-1.22 10.83 1.87 2.75 5.47 3.58 9.15 3.58 3.82 0 7.73-.9 9.93-1.46.1-.03 13.45-3.8 11.76-7-.29-.54-.75-.76-1.34-.76-2.38 0-6.71 3.54-8.57 3.54-.42 0-.71-.17-.83-.6-.8-2.85 12.05-4.05 10.97-8.17-.19-.73-.7-1.02-1.44-1.02-3.14 0-10.2 5.53-11.68 5.53-.1 0-.19-.03-.23-.1-.74-1.2-.34-2.04 4.88-5.2 5.23-3.16 8.9-5.06 6.8-7.33-.23-.26-.57-.38-.98-.38-3.18 0-10.67 6.82-10.67 6.82s-2.02 2.1-3.24 2.1a.74.74 0 0 1-.68-.38c-.87-1.46 8.05-8.22 8.55-11.01.34-1.9-.24-2.85-1.31-2.85Z" /> <path fill="#FFD21E" d="M56.33 76.69c-2.75-4.04-2.56-7.07 1.22-10.84 3.77-3.77 5.97-9.3 5.97-9.3s.82-3.2 2.7-2.9c1.86.3 3.23 5.08-.68 8.01-3.92 2.93.78 4.92 2.28 2.17 1.51-2.75 5.63-9.82 7.76-11.18 2.13-1.35 3.64-.6 3.13 2.2-.5 2.79-9.42 9.55-8.55 11 .86 1.47 3.92-1.71 3.92-1.71s9.58-8.71 11.66-6.44c2.08 2.27-1.58 4.17-6.8 7.33-5.23 3.16-5.63 4-4.9 5.2.75 1.2 12.28-8.53 13.36-4.4 1.08 4.11-11.76 5.3-10.97 8.15.8 2.85 9.05-5.38 10.74-2.18 1.69 3.21-11.65 6.98-11.76 7.01-4.31 1.12-15.26 3.49-19.08-2.12Z" /> </svg></a>
-      <a class="ico x" href="https://x.com/reactivelabs_ai" target="_blank" rel="noopener noreferrer" aria-label="Reactive Labs on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <a class="ico" href="releases.atom" type="application/atom+xml" aria-label="Reactive Labs dataset releases" title="Reactive Labs dataset releases"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><circle cx="4" cy="16" r="2"/><path d="M2 9a9 9 0 0 1 9 9M2 3a15 15 0 0 1 15 15" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a>
     </nav>
   </div>
 </header>
@@ -5627,6 +4393,7 @@ def decide(self, obs):
 <footer>
   <div class="wrap">
     <span>Released under Apache 2.0.</span>
+    <a href="releases.atom" type="application/atom+xml">Dataset release feed (Atom)</a>
   </div>
 </footer>
 <script>window.SITE={"downloads":{"total":[[1795219200,0],[1795230000,0],[1795267500,40],[1795356420,168],[1795442880,201],[1795585620,243],[1795672080,312],[1795844820,803],[1795931280,1036],[1796017680,1140],[1796104080,1269],[1796190480,1374],[1796277000,1819],[1796298960,2380],[1796434860,3621],[1796472660,3776],[1796555460,6009],[1796654460,6374],[1796736360,6696],[1796818260,8562],[1796905560,9486],[1796992860,11295],[1797078360,13450],[1797164760,14208],[1797263760,15114],[1797264660,15520],[1797340260,16868],[1797429360,18934],[1797516660,19504],[1797594960,20416],[1797683160,21609],[1797766860,23894],[1797854160,25658],[1797942360,25764],[1797943260,26641],[1798031460,27055],[1798032360,31801],[1798034160,31863],[1798036860,32030],[1798038660,32138],[1798040460,32168],[1798044060,34420],[1798045020,34645],[1798118760,38970],[1798207860,43714],[1798290660,58911],[1798494840,71992],[1798555200,75856],[1798555500,84019],[1798645500,84690],[1798645800,107054]],"top":[{"id":"detection-engineering","name":"Detection Engineering","pts":[[1797943260,0],[1798032360,2468],[1798118760,2697],[1798207860,2803],[1798290660,3247],[1798494840,3324],[1798555500,3608],[1798645800,3897]]},{"id":"binary-analysis","name":"Binary Analysis","pts":[[1797943260,0],[1798044060,2252],[1798118760,2312],[1798207860,2369],[1798290660,2599],[1798494840,2686],[1798555500,3004],[1798645800,3297]]},{"id":"workcell-manipulation","name":"Workcell Manipulation","pts":[[1795672080,0],[1795844820,188],[1795931280,243],[1796017680,269],[1796104080,292],[1796190480,311],[1796277000,339],[1796298960,364],[1796434860,430],[1796472660,436],[1796555460,539],[1796654460,570],[1796736360,592],[1796818260,724],[1796905560,754],[1796992860,825],[1797078360,903],[1797164760,945],[1797263760,980],[1797340260,1543],[1797429360,1596],[1797516660,1656],[1797594960,1729],[1797683160,1802],[1797766860,1829],[1797854160,1894],[1797942360,1941],[1798031460,2052],[1798118760,2163],[1798207860,2236],[1798290660,2372],[1798494840,2524],[1798555200,2729],[1798645500,2934],[1798645800,2934]]},{"id":"investment-banking","name":"Investment Banking","pts":[[1795230000,0],[1795267500,40],[1795356420,168],[1795442880,201],[1795585620,243],[1795672080,312],[1795844820,451],[1795931280,528],[1796017680,577],[1796104080,626],[1796190480,640],[1796277000,677],[1796298960,705],[1796434860,818],[1796472660,819],[1796555460,1020],[1796654460,1034],[1796736360,1049],[1796818260,1192],[1796905560,1272],[1796992860,1355],[1797078360,1483],[1797164760,1496],[1797263760,1518],[1797340260,1547],[1797429360,1574],[1797516660,1594],[1797594960,1630],[1797683160,1667],[1797766860,1755],[1797854160,1854],[1797942360,1877],[1798031460,1906],[1798118760,2009],[1798207860,2125],[1798290660,2405],[1798494840,2695],[1798555200,2770],[1798645500,2888],[1798645800,2888]]}]},"hero":{"src":"m/hero.webp","n":301,"cols":29,"w":140,"h":122,"fps":19,"first":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAAB6CAIAAADiaSxtAAAWcklEQVR42u3dW2yc6Xkf8N/McHg+iSJ1WEm7WlFaSV5vvOu1sk6Kxm5qN0biIikaOygatAF60SAFCrRo0IveNOhFb4petEWRoiiCFgWKAkUcF0HTuG1qxzFiu05s71GrXcs6i6J4Pg6HnJlevH7GH0UOxcOQIgk+4C5IkTPzfe//fU7/53mfjyM5kiM5kiM5kv0hhX1yHXnyIHeEyRp59mvySa6xxBSPmGKcGRapUKN2BNIz/OxW/jlfpJtF5hhnlJu8w20eMsIsy1SPzN0zQegNvsg5OuikjyGe4xwXucIpjtFBnkrgVDvSpL35yC/wcU7xIoO0004rLeTDxJWZ4gEfcJ33GWWOBRYoU6JCZTVyudU/tsaPlYOsiy17/Hm/wG/Qw1Is5UPydNBBO0UKtJOji276eI4CL1EhR47HjDPGKIssU4jXlpkFb9DGDA+ZYZaVI5CeGr/9PH+PU6E3Ze4xxhJF2umghU7aKbDAfR7wgBHynOFCYLzAOI8pUSVHG8vcpJ+/SIES93mPH7IQkcgRSOtLJ3+NX+VVuqgxzShjPGaOFVoCqvbwQ/M84A53mWeQMku0UuQ4x3mZPGW6aWGZY3RSYpZZ+qkxuX+yjf0JUgsf5/N8lF6qzDHFJJOMMcYshYgguugC8xHgTVGlwiLjLNIWUHXSSi8nOEE7i2HcqhRDyaoHOQPbdZByDHCZNiapUmWGxzziJt/nTXJ0cox+BuijwCKPGeUBmORO/LY3/j/ISYY4TztlqqywQokllg9+srXrILXSSoVR2pliJfLWW3yNd1gkR56RUI5i2K4RVkIJ8uF4Wmmnmx5+kucoMs00FZZCmWbix5Rm1Y5AaqRGKZie4C4VOgOkUT7kBqXY6TUWKTEXL6/EN2l9k8laCX8zzSCLjPE2XRFu1BhlNnimBNKBJi92F6S0LkkhzlCkSIU57vMuc5n0pbaJXDX9diU0b5lRPuA0x2gNI1limdbYIivxdaRJ68sKc8wEa7BEJRZucWcJZo0SdylSYyWyq3nmyXGcQuZDc6HZRyCts5QVung+IrS0msu07WzVqoH0GBVmM6YVFxjIvH+BlgPLLe1RnvQTdMdOX2KeGhe5z8IOQEoIzdPJeyxTopPhCDQKFCLWOEGZhWAoqkcgPUHiJsKtlbZg5ypc4A4fUN6Wggr3lqiH5P866aYjMq0cRbr5KK3cpcSHPNrix53lCicZAP9mb3VxL0Cq8CFnKZKnhVY6GOKjLHJrW/u6HhNWIo64Rie9wfWlsLuVM1xhhkFGuL451f8YX+BSxI0ttFAgxz/mGg8PE0hVbjBEK3k6g6Crcp4WavxwBz4PHfyVDK1XDq62GOubC8LpJrUIKNbKF/nbXKKfFfpjY+VX/9kg/5m/vFcg7RGhtcISPfRmShIoRmZ6n6Ud3EOqejxPJzl6gjQqZAihRR4yzsJ6jPiv8y/4BYYZooc2qrGxksrWA59EtJd48zAFDlUe8ib9AU9b5DFVXuB1vrEVnE7yq1xmmrv87wwl0UUltGclPFOVhXBahTWacZVfY5ABuinGBpqP+LASCC1HeDLHc3yZMb7Jvz8EIGGZG7TwCYYZiDgibfNXaOX/bg6n/8Il+uK1D/gZbpIL41mIxa2Ri1guxzEeB5xZ+bc8Rz/dAe1yRPPtkdhVKMXXAiNMUOYVXuYX+Rb/7ECbu7o+TYFTtGVccSH2aR9LUbJrJL/CzzJIDxVu8R4d/BTDYY6qmU/MskGJ07vPVGY3/F1+kf4ICBPnNB/VwjLTTDLBOCM8YpR7POQKfRFAPscU7x9oTRJM2lucoBghWSJSJxmhk8/zfb7V+B2eY4RSvHCK+WgtOsc1xnnIMg+Y4VEmpEwEfGJAkvwN/gnHaY89NM08JRYZJc9SfJUzynQ/3jNxvqku/Bt8+RCAlHD6I/K8TDVW80MWucCLnGOIrzTIn8pRfGrP1CNmqEZfWD/9lOhjnO9Q5TiXuccEi2CI/8Rr5JlhKqNnS0GlzzNGd1i/Umh8mff4XHivFKx2kONf8fcPAUjJpPwJxegtKbHCSYYZJMcFPkUfX1oTKye/XSYfGFeCdOjPWLZ8mNNxivSG/zvGb/HZMIbjkWiniGApfFs5SL/R+IN52ukJIj8BX87kyylSfY0rm0vF9jtImOL36eN5znGeYdojWrvLCrc5xtgakJYyICV6ez4sYcqZWlmkiyFeZJI3+Cl+ORKpuYjQKtEusRg9EQ+jMpnoqxFywYy8wKt8kv9HH/NUAqF20MtpfpO/czhASsudCuevcImO2L+VqH8vr5dyrsSub4mYOP19G/28yqmI8RaZ4FOhVQnLeuPKYrw81TVWIpoYCdWZ5n3GMx/9IR/y3+jiJ5khRytz1CgG3X4x2mwOA0h1F/Ufw3tfpYcFvs4fMr8eXbQSPqOQMXc1XuRKgFELDas3tIxHt17SwsSXp8pTgdZwbO/y5U1wvvOMMkWFewxGrF+Jlo1LvHOYQKp7qZe4QBdzdHOafxd2LCtz4ZMKUVFcoo0zTNFGJSxhwmOORWbDrKV/LLMc2VKVH/A/uL2VC77NT3Av3nAqWv5mGInY5LCBNMi5qK628IgaZ/mz9eBMS1xPM5fpiDCsSl/4qqVIPBfj/9WwbInpmOcbfHVbFzzHJOOsMEtndJbNBmaHEKShqN62RVfC5JqQoX7F2XMy+XD4t8N4zmSs4mJoTzX4+CV+wDe5seNrvsmLdEaulg/bO8lFvn3IQMpxj77QpDIj3OPuelgepzeKRrVoxnvI7ejeag/3kBLSpUinvsK7Tb3sG3TzFxhgKmjDPOP8I36bPzpMINV4hyJ9AdIY9zKhXY5/zSUe8MfR8JXLfJPy0Hb66aEQvRWpJPgW39ydK7/Ln/H66nXs5yq/echAwp8wwABtlBnlER3x29/hPK1cDf5mPDx/KWLouj8/He5hglH+YA8rPakJdziYkdNNKgzuF5Ae8l5Q46mskNiBeliRKJ/HzEdG1RIBQqJQf4423oqI/AN+f/cve5gz0XvbHdF8lTe53rzS7X4BSeQutSB1+jL5ys2MJdQgwE2czSfjx2/t/gW/xhlOB3HXGrY3KfEPDl90ly6lPTpV8pmGns9FgLAUzmY2aBgRKXwqNnIhuIb8Ll/tac4wQC9dGYRSl9kkf3goQSpyLNx+NQKzPJ9+2rr3xmGNcmhhjQ9339AdozeOdRQzPdWJ4Bg/lCDl6YoaWqp/z3KKInP0Z7AcCBoGPWvAq0S7y+7JeU7RH8XlYuyMZRaZ5vuHMplN0hobMzFvrTwfgNUbE2oZhKynXjkKnKeH6ztovmwkA7zEEH30RHJdjcxsmgf86WEFqZZhEGoBTC81ujNg5DZxHKwaRMDLYGwHLWNr5QpD4Yrao0yViPkFJqIr5nCCVA0AchE75FmJb2rR9LMxc1GLHGVxNTE4yPuZqvm25RIn6I+Dva2xYypRGXkzjrwdTpBygUTSpITNO9E81cqn+G4QerWM6UvfDPAGXwvCe203y2UwvzNy6AKD9NEVvTS5iDxTserruxP37heE2uKbLHPawuOwfjOMc6+BuUt1o/tPq7Z1cY0a39n6RR4PNerKTDPIeqP/s2sh1bOXE3w6E49ljV5/NDiu8FWGMlzRExHHWb626XpojmvB32xePsExTkYI2hKGrsRMnJJ3KDXpL8U52W6GaA8PlGreXYzEX07wMt2U1suxOhndepw2QJXvNvZ2X+CzHON36eQcn+VdlsLQpbriPb60m2n+M5ZkOpY4y2BwCrWwdR3BxSUT18jiz/O1HRiT18HdzIZI8g8Z5od8J3ooPh21kqnoV0mG7r/vMhfzLOUqL0VLV09m4EIuIoiOgK0SC1pY45NSkl8OLNO5mratd+ee4wwfRBDYzU3+J0XOco6f5VzQV0KNFnj0tK7bAwxSOkh0Pc4qTccRLaFGxSju3WSOlpgz1JJJraZ5mMlYE0jHQym3oVUpCJymzPfoCo7jr3Ml+v1Fp1HiF3abbn+WgUPqG623hWQXOh+Nu6nlcSYTbecyX/UUOJeBrbY6Qd7eZIBuJsizSJHPcTYzSqwQB2BS9jq1ywu1d5p0Oo4hZJfsz7kWdbx0vKQQLEueIh1xPrklhgkVV+e/Sw1680bidFF3HFqqn4cRh59TnruulDN9LJ/hTEwNKcb5mfpIj7d2f+l2HaSX6YxGuI41h8VyvM9pLkY+9IQmFWJEx3G6Y35dXUvWzjlJGMxGz1dvJu5YibutBcWeawxSLYKCY7wRCLXGBkoR5jwT6/UzHRiQermwetfXP6+cASPpTWrYL/E+rTFYaJnHTFLj0npvVQ8OsZBpOc6F2yiGGrWELtaNe1t0rWwgaYbeX40XtsTb1jVputk933sE0gucaJA8JvfbwXQMfSzSRQdV3qbG9ZhZk+cCLfTEcje6+o5Ib1si3CpEi2Qtyjx1YETJZ/lpd54ODV6M7tRCIJ3qEeko7mgz+sL2DqSPNiAC1kLV2bjSk8uEZB0x9W7jdyusDuFqGY3JN/A0c9GMd4Ku6H5tBH9LhDP9tGe6l1fo5nGcrtnXIJ3k+aZezRBDmRXfRqjasR48KSqZiuNmy9Flf4cXGoCUjt9M8JjXo384pUeJSy0yE7FMU/j1JoN0JazQblOu2wCptkax0kCO6dWBcjk0IN/404e5HwO/HsYkxNRENslMnFgSqVVzm0+2CdKrjX3D/pHbnI9kMy3cWGjSVvPEPjoY5Q455jKaNM4tljL9MHUmcI739h6k05zd4Yec4St8hC/zSzu94klWOLbepddPwpRiUn8jlyNDbWgc6bzK1xmLI5upxJc06UaD13ZzrdlalduAVeva4dzSX+N3GtzH/PbfdSScSltwNuIATDo9mYuCxXKMYV2rLsVoPe/YkFd8jSXuBR9YiHB/hK/TkuGx1pUK32vGpKmWJ354pSkB37/kHzT+7VwUy7Yi5XhR/YDmUkw2LgSHVtqc3zrO6U2Mzp2LuVIdoaB1NZ3cRBCf1PR1ary9uWvblCad5rlm0XlPDc7+Kb+1hfd7O+bgfgRxqLYtdKjUIBvNalJn9PfknmYDk/TwsaCs8jFUMR3fvMWtLRLty7y93emVqxB52MSumlzD96rWQdrK0bpKTJGu33Ml9njpafukyDle4Dhtm0NIjLkp0hNJdxrN2x4J35ZY9iKvcW1bgfGTKjvBMi9u+k42kgt8uE6N+hFtqcHxebnaZv1eLgC+yZno5W/bXDp1PDLTzbvYRNzl6I1pX4Xo26pmDnFsL4HZqgFcx7bN8s4mXPumHtFxkZ9+0vjluMn1mGOsxhe3cJPjvMk4j2JEx7qE3umYGKBBqXBjWQndLUfLZmecuVzYccNljle4xrmdhOAVrnP1ac26yw1ip1Xypz/ivKrxl6eYeaJj5L+y9JSJL4XVBn2yga53cCpiv8mgMLq2vo6VcEILEXmnMwSzMZu0KXIqVuP9rWpSXd/fiZlWG2QYS+s5w1KmYFNfvNpqBTv3RGr8e3zjKSDVNtybxxjmxUw54xjnt4VQAqmQqStWYrRUJfM8oGZJL9ciB99OMnuLUmOtbAszbbU9qXKPyegjRK4kl+MHXPjR1uhb+3Y/TY0L60ccxQCjZ3VDQScD0UGez0RiO5RqELW5NcHILj2KKSn9Mt/bCi3y4+Tx/caXVYyzbVnz1U4XM6ttdx7DPwq7NzIXN/n1df55MIY4XeFC1G3Pxei89riTfJNSiJWodeXWlOd39dkkRT7Omc3RIqskde0ONLj/fNiHcma/90c68mRK/1W+zd/c8D4/zyV+d9W/tUcPUNKewTgVs0sD++bo5WTM+SxmDojNMLY704wr0aI7u9qibmFPtDHc2MRXgyeuN3Nv9Nbtq8Ky6prdmnva1dV2+VE7DxjmZU7FSbFc+NoxrjPd1I+rxgO7KuHUt2busvr0buOLy4fSlDdjEErkfrwZa+vSFH9rW5xjk6T+qItaHFdui6/up1F2W5UZbjDSACHbIOpuxETmdXHKh91r28xSxlGVXFYzPpD7DHc8WykylBknVR/WX4yiftsOxi9n9+rjKHTVGr/hdrzsB9xpHIa2BRP61N75XPrvt+XI/R45uRwvPXuEFhnkTOzF5cyw6Voky2d2xkSnOTsfRLtyaUPIt282+nhpQ351MXpCDpxM8/nIvSq00Rst0IsxRTI9k3Ay87SnTUotHmZYbWDcGqWk25E0mexYA5zrKXo+c9Y1l2nm2odSjZbHKq/F5KjWWKN85GH1Qe6F6POa2fQ6TnEnGnJLmybFd1Q8muJtrjYoqxeCAF3O/EGz4JnnFgvxIMx1e4kvcHxzu+3t1YngxbjOFSajtFgPIorxdKFaOJL7POYkZxv7j1I8zsSmFag5IKU7vM5wA5avEH1ulZ3lmKXwU+XMXLQkCxumxTe59jS69uZ6PM3y6pypGmOpZRpsW2PqRG88R/JRdOw+cfFjTG/FvjXN3GWT88dB2DSye7kdgFTirajDrmw9izzZ+KMn1kMIn6DfjxlhMYZFpBln6IrRoFVGMgebChnGa4lH3A9dL2236Ne0DtY0zPxEsyLITUhHOJLWDY8Hlehu8Kt7jWOi+t6qP7msFl1gp3mDef5XeJeB9SKx0dVPadpJ+byZrErS6J5mxwUtMT69/giXWqQyubBOfY1x6m/QbTLb+FFXv0QXy5kHXmTX+gJ9jEVP0nxkI8n6nWWGe6uzn5Udr0AzZYRpLje7Q69vXdZ8tWu83+BXC5mRbJUYxjreIHTu4Di3uRa5SzHMXT0vvJOZIFaNnf4C/XyXG5HxVHZWwN11eqU9Hkm+Z7Jx3aw9pktuLJfpzazLUEz4FqRDaqw4zsciW7rFDBMM8aWMapaaene7lbEUGd6TbuTNgGTNo8cSQ98ZhzI6Gyfd9cd25wKqq1FKaI/2/zH+Qwx9Ku3C3e1uWrnJTKUpcmu9OnKKOXuizLHt0V1tnOAqP8PJeODMBPf5A/6Y8WCWHTiQ8Dwn99DulaKFpnsXGKmkRp+hgz/n23wnrGhpN29qLwiaIV7Yr1TQNmQ2RsHafXiaH4JrHF9VnhaeHQipcIfRCNtqzahW7BdNqucrL+63IYhbgWci5lzvJTx7DVJKyi41zv/3p6TC9lgkpE3MfvYpSEmGm11+3tXI/kEGldIzuozC3n/kJO27PMi2KVHiQx5lqOuVZ3cxzyzmGuT5Z7JHNgHPSIYJ3L3s5wCAhB4u76fQ/InC9jO0b/sIJPQxvA/0qRJPrCrvM3j2BUgpjR9u0CO2N8HbJKMZl7Ov4NkvICW5+ixC87nVg3X3OPs5eCDlOb+HbOwSY5nzOSvPNHjbjyF4I6c9SX5PqhuPuJspL5X2Qfx2MECqJ4/L6z0jpFkyzf3M/JrS/lagfWfustLO5dXzB5sC/0jG5ZT3vfbsd5DQystNYmPL3Ft9TrvkgMn+rfIUGN5ZgSNNaprcf8np4QEpyfnMBLwtaU8K3moHHJ79GDisleTke7fykjFuZ9qPK5t+gMURSNuX9Kidvk1o/SwPVmc/BytAOKjmri7dXGzccznHw4xN27fcwSEHKWn9R1YPa8QyD1aPQC05bHLAenhauBwFw2o8OLtyMLOfQwtSuuJz1JjIwLO0O4MVjkDaKStxiO3bWvtxgOXQw3OwpXi0BEdyJEdyJEdyJHsv/x+l142JpNMK1QAAAABJRU5ErkJggg=="}}</script>

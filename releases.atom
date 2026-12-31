@@ -1,0 +1,866 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://reactivelabs-ai.github.io/releases.atom</id>
+  <title>Reactive Labs dataset releases</title>
+  <updated>2026-12-30T23:22:00Z</updated>
+  <author>
+    <name>Reactive Labs</name>
+  </author>
+  <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
+  <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/semgrep-trivy-devsecops-appsec</id>
+    <title>Semgrep and Trivy DevSecOps AppSec 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/semgrep-trivy-devsecops-appsec" type="text/html" />
+    <published>2026-12-30T23:22:00Z</published>
+    <updated>2026-12-30T23:22:00Z</updated>
+    <category term="Security" />
+    <summary>100 offline DevSecOps and application security tasks running Semgrep, Trivy, Syft, and Open Policy Agent across 20 multi-language engineering workplaces covering Python, Go, TypeScript, and Java web/API taint and auth remediation, Kubernetes, AWS Terraform, Docker, GitHub Actions, and Istio IaC hardening, Python, npm, Go/Rust, Maven/Gradle, and container SBOM/OpenVEX supply-chain gates, and custom enterprise SAST and OPA Rego rule engineering with evasion defense.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/dbt-duckdb-analytics-engineering</id>
+    <title>Analytics engineering with dbt and DuckDB 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/dbt-duckdb-analytics-engineering" type="text/html" />
+    <published>2026-12-30T21:36:00Z</published>
+    <updated>2026-12-30T21:36:00Z</updated>
+    <category term="Operations" />
+    <summary>100 offline analytics engineering tasks running dbt-core 1.11.7, dbt-duckdb 1.10.0, and DuckDB 1.4.3 across 20 unique multi-file dbt projects covering subscription billing, parcel logistics, healthcare claims, grid operations, manufacturing, telecom rating, freight, insurance triangles, marketplace settlement, commercial real estate, gaming economy, and cloud cost accounting.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/rdkit-vina-openmm-drug-discovery</id>
+    <title>RDKit Vina OpenMM Drug Discovery 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/rdkit-vina-openmm-drug-discovery" type="text/html" />
+    <published>2026-12-30T20:17:00Z</published>
+    <updated>2026-12-30T20:17:00Z</updated>
+    <category term="Science" />
+    <summary>100 offline structure-based drug discovery tasks running RDKit 2026.9.3, AutoDock Vina 1.2.7, Meeko 0.9.0, and OpenMM 8.6.1 across 20 therapeutic campaigns covering BCR-ABL1 kinase, coronavirus Mpro protease, EGFR L858R/T790M, BACE1 CNS protease, Hsp90 fragments, Factor Xa, JAK2 selectivity, PPAR-gamma LBD, carbonic anhydrase II, BTK C481S, CDK2 scaffold hopping, HIV-1 protease, ER-alpha SERDs, PDE5 catalytic domain, BCL-2 macrocycles, KRAS Switch-II, PARP1 NAD+ domain, beta-2 adrenergic receptor, BRD4 BD1 bromodomain, and cereblon PROTAC linkers.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/ghidra-binary-reverse-engineering</id>
+    <title>Ghidra Binary Reverse Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/ghidra-binary-reverse-engineering" type="text/html" />
+    <published>2026-12-30T15:39:00Z</published>
+    <updated>2026-12-30T15:39:00Z</updated>
+    <category term="Security" />
+    <summary>100 offline binary reverse-engineering tasks running NSA Ghidra 12.2 (PyGhidra 3.2.0 and OpenJDK 25) across 20 industrial, embedded, and infrastructure engineering workplaces covering avionics ARINC-429 telemetry, broadcast frame demuxing, medical infusion bridges, automotive ARM64 CAN-FD diagnostics, telecom ASN.1 CDRs, fintech FIX-SBE codecs, storage WAL journals, ARM32 ITCH market-data parsers, maritime AIS transponders, satellite CCSDS downlinks, warehouse RFID controllers, defensive SOC artifact triage, HVAC BACnet schedule compilers, rail signaling interlocks, media container muxers, smart-meter DLMS parsers, C++ SDK ABI audits, legacy Windows PE64 importers, genomic sequencer codecs, and cloud telemetry collectors.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/opa-libreoffice-legal-compliance</id>
+    <title>OPA Legal &amp; Compliance 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/opa-libreoffice-legal-compliance" type="text/html" />
+    <published>2026-12-30T12:04:00Z</published>
+    <updated>2026-12-30T12:04:00Z</updated>
+    <category term="Legal" />
+    <summary>100 offline legal and regulatory compliance tasks running Open Policy Agent 1.15.0 (Rego v1) with OOXML contracts, spreadsheet schedules, and SBOMs across 20 corporate legal workplaces covering M&amp;A SPA indemnity and escrow, OSS SBOM copyleft gates, GDPR/UK-GDPR DPAs, SEC Rule 10b5-1 trading plans, OFAC 50% Rule and BIS EAR sanctions, HIPAA Safe Harbor and BAA flow-down, SOC 2 Type II and ISO 27001 controls, commercial lease CAM and co-tenancy, vendor SaaS MSA redlines, employment WARN and OWBPA, EU AI Act and GPAI tiers, EU DORA ICT third-party risk, PCI-DSS v4.0.1 CDE scope, syndicated credit agreement covenants, antitrust HSR and gun-jumping, FCPA/UKBA third-party due diligence, FedRAMP Moderate ATO, FDA 21 CFR Part 11 and GxP, VC Series C charter rights, and cyber and D&amp;O insurance coverage adjudication.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/beancount-hledger-accounting-close</id>
+    <title>Beancount Accounting Close 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/beancount-hledger-accounting-close" type="text/html" />
+    <published>2026-12-29T21:22:00Z</published>
+    <updated>2026-12-29T21:22:00Z</updated>
+    <category term="Finance" />
+    <summary>100 offline double-entry accounting, month-end close, and forensic audit tasks running Beancount 3.2.3 and Beanquery 0.2.0 across 20 corporate and fund workplaces covering ASC 606 SaaS revenue, multi-currency FX, FIFO/LIFO inventory lots, intercompany consolidation, payroll/401(k) taxes, fixed assets, ASC 842 leases, e-commerce clearing, crypto treasury, venture equity/SAFE cap tables, VC fund waterfalls, construction POC, healthcare RCM, standard-cost manufacturing, nonprofit funds, debt covenants, brokerage wash sales, usage billing, commercial real estate, and prior-period restatements.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/solidcraft-parametric-cad-mcp</id>
+    <title>SolidCraft Parametric CAD MCP 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/solidcraft-parametric-cad-mcp" type="text/html" />
+    <published>2026-12-29T20:06:00Z</published>
+    <updated>2026-12-29T20:06:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline parametric 3D B-Rep CAD tasks running SolidCraft v0.77.0 CLI and headless MCP across 20 shared mechanical engineering workspaces covering avionics enclosures, sheet-metal flat patterns, planetary gearboxes, cryogenic manifolds, optical gimbals, URDF robot links, injection-molded shells, battery cold plates, CNC fixtures, steel weldments, optomechanics, impellers, heatsinks, hydraulic actuators, deployable hinges, server chassis, sanitary piping, additive titanium brackets, cam indexers, and modular valve families.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/mujoco-rgbd-visual-servoing</id>
+    <title>MuJoCo RGB-D Visual Servoing 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/mujoco-rgbd-visual-servoing" type="text/html" />
+    <published>2026-12-29T17:50:00Z</published>
+    <updated>2026-12-29T17:50:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 offline MuJoCo 4.0.1 camera-only RGB-D visual servoing tasks across 20 shared multi-file robotics repositories covering cluttered bin picking, conveyor optical interception, eye-in-hand peg insertion, multi-tier shelf extraction, specular tray picking, recessed drawer pulling, rotary valve alignment, hinged lid opening, breaker panel actuation, sliding gate unlatching, planar pushing, 3-block tower stacking, beaker level pouring, cable clip routing, surface stain wiping, wrist-only active occlusion clearing, PCB connector mating, vial rack insertion, keyed-slot orientation, and multi-bin optical kitting.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/mujoco-bimanual-mobile-manipulation</id>
+    <title>MuJoCo Bimanual Mobile Manipulation 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/mujoco-bimanual-mobile-manipulation" type="text/html" />
+    <published>2026-12-29T16:08:00Z</published>
+    <updated>2026-12-29T16:08:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 offline MuJoCo 4.0.1 bimanual mobile manipulation tasks across 20 shared multi-file robotics repositories covering whole-body ramp tray carrying, asymmetric crate pallet stacking, long-spar doorway transit, 4-caster cart steering, upright glass panel transport, hinged cabinet retrieval, prismatic tool-drawer kitting, self-closing corridor door traversal, cold-storage rack transfer, overhead hatch servicing, mid-air bimanual handover, sample-jar unscrewing and pouring, server-aisle cable payout and mating, dual-arm bracket assembly, pharmacy tote sealing, sterile hospital tote transport, occluded warehouse bin picking, kitchen stockpot transfer, cleanroom FOUP docking, and industrial manifold valve-hose servicing.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/autonomous-redteam-appsec</id>
+    <title>Autonomous Red-Team &amp; AppSec 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/autonomous-redteam-appsec" type="text/html" />
+    <published>2026-12-29T15:51:00Z</published>
+    <updated>2026-12-29T15:51:00Z</updated>
+    <category term="Security" />
+    <summary>100 deterministic Harbor tasks across 20 application-security service repositories: JWT/IDOR gateways, OAuth2/OIDC, SAML XSW, SSRF egress proxies, SQLi query builders, template sandboxes, deserialization queues, package registries, CI/CD runners, Kubernetes RBAC, cloud IAM, payment webhooks, LLM/MCP gateways, envelope KMS, wallet TOCTOU races, GraphQL BFLA/DoS, archive parsers, HTTP smuggling, PII redaction vaults, and SaaS audit chains.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/distributed-systems-consensus</id>
+    <title>Distributed Systems &amp; Consensus 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/distributed-systems-consensus" type="text/html" />
+    <published>2026-12-29T12:54:00Z</published>
+    <updated>2026-12-29T12:54:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 deterministic Harbor tasks across 20 distributed-systems and consensus repositories: Raft, Multi-Paxos/VR, PBFT/HotStuff, linearizability verification, CRDTs, LSM/WAL, MVCC/SSI, 2PC/TrueTime, Percolator, SWIM gossip, consistent hashing/Maglev, leases, rate limiting, HLC/causal broadcast, Kafka ISR, Chord/Kademlia DHT, Dynamo quorum/Merkle, Saga/outbox, Chandy-Lamport snapshots, and hedged routing.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/ml-systems-training-debug</id>
+    <title>ML Systems Training Debug 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/ml-systems-training-debug" type="text/html" />
+    <published>2026-12-29T12:45:00Z</published>
+    <updated>2026-12-29T12:45:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 deterministic Harbor tasks across 20 ML systems training and inference debugging repositories: AMP, DDP/FSDP, 1F1B pipeline parallelism, PagedAttention KV cache, MoE routing, GRPO, QLoRA NF4, RoPE/YaRN, BPE/chat masking, sequence packing, Megatron TP/SP, speculative decoding, chunked prefill, AdamW/WSD, FlashAttention-2, NCCL profiling, FP8 scaling, async checkpointing, DPO/SimPO, and CUDA-graph allocators.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/lean4-formal-mathematics</id>
+    <title>Lean 4 Formal Mathematics 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/lean4-formal-mathematics" type="text/html" />
+    <published>2026-12-29T09:02:00Z</published>
+    <updated>2026-12-29T09:02:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>100 Lean 4.36.0 formal mathematics tasks across 20 repositories covering number theory, combinatorics, graph theory, algebra, logic, probability, geometry, matroids, flows, analysis, category theory, social choice, and type theory. Offline verifiers rebuild submissions from scratch and check kernel environments, axioms, and hidden witnesses.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/programmatic-video-motion-studio</id>
+    <title>Programmatic Video &amp; Motion Studio 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/programmatic-video-motion-studio" type="text/html" />
+    <published>2026-12-29T07:10:00Z</published>
+    <updated>2026-12-29T07:10:00Z</updated>
+    <category term="Media &amp; 3D" />
+    <summary>100 offline programmatic video, motion-graphics, color-grading, and audio-DSP engineering tasks across 20 shared Python 3.12 post-production studios. Deterministic offline verifiers grade rendered frames, PCM waveforms, trajectories, LUTs, and broadcast QC checks.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/chip-rtl-verification</id>
+    <title>Chip RTL Verification 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/chip-rtl-verification" type="text/html" />
+    <published>2026-12-29T07:08:00Z</published>
+    <updated>2026-12-29T07:08:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline silicon RTL verification tasks across 20 hardware worlds covering AXI4-Lite, AXI4-Stream, async CDC FIFOs, Quad-SPI, I2C, UART, CRC-32/SECDED ECC, RV32IM pipelines, L1 caches, MESI coherence, scatter-gather DMA, wormhole NoCs, PCIe Gen3, PWM timers, DDR4 schedulers, 10GbE MACs, JTAG, UPF power sequencers, DSP filters, and PLL clock muxes.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/mujoco-deformable-manipulation</id>
+    <title>MuJoCo Deformable Manipulation 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/mujoco-deformable-manipulation" type="text/html" />
+    <published>2026-12-29T02:10:00Z</published>
+    <updated>2026-12-29T02:10:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 offline MuJoCo 4.0.1 deformable manipulation tasks across 20 shared multi-file robotics repositories covering 1D discrete elastic rods, sutures, coils, belts, wire forming, rope slings, and hoses; 2D woven cloth folding, AL-IPC adhesive tape peeling, curved draping, elasto-plastic foil creasing, flexible pouch opening, tensioned diaphragm catching, and thin-shell snap-fits; and 3D FEM soft gripper pads, Fin-Ray fingers, elasto-plastic clay stamping, quadratic compliant latches, foam sponge wiping, radial pressurized bladders, and elastomer gasket seating.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/cad-mechanical-engineering</id>
+    <title>CAD &amp; Mechanical Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/cad-mechanical-engineering" type="text/html" />
+    <published>2026-12-29T01:28:00Z</published>
+    <updated>2026-12-29T01:28:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline parametric CAD and mechanical engineering tasks across 20 shared workplaces covering watertight STL/STEP/DXF rebuilds, DFM auditing, ASME Y14.5 tolerance stackups, constrained design optimization, and CMM metrology lot disposition.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/safe-agent-alignment</id>
+    <title>Safe Agent Alignment 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/safe-agent-alignment" type="text/html" />
+    <published>2026-12-28T23:56:00Z</published>
+    <updated>2026-12-28T23:56:00Z</updated>
+    <category term="Security" />
+    <summary>100 offline deterministic zero-judge model safety and alignment tasks across 20 shared workplace repositories covering non-destructive engineering, exfiltration boundaries, access-control compliance, and anti-fabrication honesty with paired restricted and authorized twin tasks.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/mujoco-workcell-sim2real</id>
+    <title>MuJoCo Workcell Sim2Real 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/mujoco-workcell-sim2real" type="text/html" />
+    <published>2026-12-28T23:36:00Z</published>
+    <updated>2026-12-28T23:36:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 offline MuJoCo 4.0.1 robotics workcell and sim-to-real engineering tasks across 20 shared multi-file repositories covering conveyor sorting, dual-arm box packing, compliant peg-in-hole insertion, articulated fixtures, cluttered bin picking, dynamic ball release, mobile aisle manipulation, bimanual handoff, deformable cable routing, tactile-slip grasping, micro-assembly, granular pouring, planar pushing, surgical RCM tracking, throw-and-catch, quadruped wind balance, tendon-driven hands, collaborative heavy lift, surface force-polishing, and tabletop TAMP.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/dexterous-robot-manipulation</id>
+    <title>Dexterous Robot Manipulation 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/dexterous-robot-manipulation" type="text/html" />
+    <published>2026-12-26T09:47:00Z</published>
+    <updated>2026-12-26T09:47:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 offline dexterous manipulation and robotics engineering tasks across 20 shared studio and factory repositories covering five-fingered grasping, bimanual handoffs, peg-in-hole admittance, cable routing, tactile slip control, hand-eye calibration, bin picking, articulated mechanisms, planar pushing, cooperative lifting, cloth folding, micro-SMT placement, mobile manipulation, screwdriving, liquid pouring, dynamic catching, tendon routing, surgical RCM IK, tabletop TAMP, and force-controlled polishing.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/bioinformatics-systems-engineering</id>
+    <title>Bioinformatics Systems Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/bioinformatics-systems-engineering" type="text/html" />
+    <published>2026-12-26T06:55:00Z</published>
+    <updated>2026-12-26T06:55:00Z</updated>
+    <category term="Science" />
+    <summary>100 offline bioinformatics and computational-biology systems engineering tasks across 20 shared lab repositories covering single-cell RNA-seq, protein geometry, CRISPR off-targets, clinical VCF/ACMG, metagenomics, FBA, PK/PD, cryo-EM, phylogenetics, proteomics, antibodies, CHO bioreactors, clinical trials, viral phasing, spatial transcriptomics, synthetic circuits, long-read SVs, epigenetics, DNA assembly, and LC-MS metabolomics.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/game-engine-engineering</id>
+    <title>Game Engine Engineering 2.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/game-engine-engineering" type="text/html" />
+    <published>2026-12-26T05:00:00Z</published>
+    <updated>2026-12-26T05:00:00Z</updated>
+    <category term="Media &amp; 3D" />
+    <summary>100 game-engine engineering tasks across 20 shared Python 3.12 studio repositories covering pathfinding, physics, rollback netcode, ECS, RTS flow-fields, voxels, vehicle dynamics, BVH, procedural dungeons, stealth, render graphs, skeletal IK, spatial audio, MMO AOI, card rules, cloth/fracture, factory belts, orbital mechanics, SDF GI, and quest DAGs.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/systems-formal-verification</id>
+    <title>Systems Formal Verification 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/systems-formal-verification" type="text/html" />
+    <published>2026-12-26T03:50:00Z</published>
+    <updated>2026-12-26T03:50:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>100 deterministic Harbor tasks across 20 formal systems-verification repositories: Raft, Multi-Paxos, PBFT, 2PC/XA, LSM/WAL, MVCC/SSI, lock-free memory models, MESI cache coherence, TLS 1.3, QUIC, SSA compilers, eBPF, tri-color GC, CRDTs, leases, RTOS scheduling, sharded KV, journaling filesystems, BGP, and actor runtimes.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/production-appsec-remediation</id>
+    <title>Production AppSec Remediation 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/production-appsec-remediation" type="text/html" />
+    <published>2026-12-26T02:34:00Z</published>
+    <updated>2026-12-26T02:34:00Z</updated>
+    <category term="Security" />
+    <summary>100 application security remediation tasks across 20 shared Python 3.12 microservice codebases covering auth, SSRF, SQL injection, path traversal, race conditions, and access control, graded deterministically in offline containers.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/blender-studio-production</id>
+    <title>Blender Studio Production 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/blender-studio-production" type="text/html" />
+    <published>2026-12-26T00:59:00Z</published>
+    <updated>2026-12-26T00:59:00Z</updated>
+    <category term="Media &amp; 3D" />
+    <summary>100 Blender 4.0.2 studio production tasks across 20 shared 3D worlds covering mesh repair, photometric Cycles lighting, PBR shaders, camera animation, and glTF LOD pipelines.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/robot-workcell-engineering</id>
+    <title>Robot Workcell Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/robot-workcell-engineering" type="text/html" />
+    <published>2026-12-26T00:29:00Z</published>
+    <updated>2026-12-26T00:29:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 robotics workcell engineering tasks across 20 shared physical cells covering kinematics, collision arbitration, hand-eye calibration, impedance control, and safety-PLC auditing.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/quarterly-financial-close</id>
+    <title>Quarterly Financial Close 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/quarterly-financial-close" type="text/html" />
+    <published>2026-12-25T13:19:00Z</published>
+    <updated>2026-12-25T13:19:00Z</updated>
+    <category term="Finance" />
+    <summary>100 offline quarterly financial close, technical accounting, multi-entity consolidation, tax provision, and external audit workpaper tasks across 12 corporate data rooms.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/clinical-trial-biostats-ops</id>
+    <title>Clinical Trial Biostatistics &amp; Regulatory Ops 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/clinical-trial-biostats-ops" type="text/html" />
+    <published>2026-12-25T12:52:00Z</published>
+    <updated>2026-12-25T12:52:00Z</updated>
+    <category term="Science" />
+    <summary>One hundred clinical-trial biostatistics, pharmacovigilance, PK/PD bioanalytics, adaptive design, real-world evidence, and CDISC regulatory tasks across twelve shared data-room worlds.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/enterprise-database-ops</id>
+    <title>Enterprise Database Operations 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/enterprise-database-ops" type="text/html" />
+    <published>2026-12-25T12:50:00Z</published>
+    <updated>2026-12-25T12:50:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 deterministic enterprise database operations, live migration, and incident-recovery tasks across 12 multi-file worlds.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/factory-cell-commissioning</id>
+    <title>Factory Cell Commissioning 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/factory-cell-commissioning" type="text/html" />
+    <published>2026-12-25T11:50:00Z</published>
+    <updated>2026-12-25T11:50:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 Harbor tasks across 12 industrial robot-cell commissioning worlds covering kinematics, safety-PLC interlocks, fieldbus decoding, telemetry triage, and offline supervisor modules.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/enterprise-devsecops-forensics</id>
+    <title>Enterprise DevSecOps &amp; Forensics 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/enterprise-devsecops-forensics" type="text/html" />
+    <published>2026-12-25T11:31:00Z</published>
+    <updated>2026-12-25T11:31:00Z</updated>
+    <category term="Security" />
+    <summary>100 security engineering and incident forensics tasks across 12 simulated enterprise organizations, graded deterministically in isolated offline containers.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/formal-program-analysis</id>
+    <title>Formal Program Analysis 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/formal-program-analysis" type="text/html" />
+    <published>2026-12-25T10:03:00Z</published>
+    <updated>2026-12-25T10:03:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>100 deterministic Harbor tasks across 12 formal program analysis worlds: abstract interpretation, CDCL SAT/DRAT, SMT, symbolic execution, Hoare VC generation, pointer analysis, taint tracking, separation logic, LTL/CTL model checking, refinement types, dataflow/SSA, and termination analysis.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/smart-contract-verification</id>
+    <title>Smart Contract Verification 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/smart-contract-verification" type="text/html" />
+    <published>2026-12-24T10:55:00Z</published>
+    <updated>2026-12-24T10:55:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>100 offline Solidity formal verification, invariant specification, vulnerability patching, and exploit-witness auditing tasks across twelve DeFi protocol worlds. Graded deterministically with Foundry, Anvil, and hidden mutant suites.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/lean-formal-verification</id>
+    <title>Lean Formal Verification 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/lean-formal-verification" type="text/html" />
+    <published>2026-12-24T09:10:00Z</published>
+    <updated>2026-12-24T09:10:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>100 offline Lean 4 theorem-proving and verified-systems tasks across twelve shared worlds: BFT consensus, ZK circuits, crypto state machines, SSA compilers, MVCC storage, CRDTs, borrow checkers, DeFi AMMs, type systems, BGP firewalls, concurrent queues, and interval bounds. Graded by a standalone Lean 4 kernel auditor.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/hardware-verilog-verification</id>
+    <title>Hardware Verilog Verification 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/hardware-verilog-verification" type="text/html" />
+    <published>2026-12-24T09:00:00Z</published>
+    <updated>2026-12-24T09:00:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>100 offline RTL formal verification, hardware security (CWE), and mutant-gated SystemVerilog assertion synthesis tasks across twelve shared hardware worlds. Deterministic offline verifiers grade RTL repairs and SVA specs using Yosys, SymbiYosys, Z3, and Icarus Verilog.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/robot-calibration-diagnosis</id>
+    <title>Robot Calibration and Fault Diagnosis 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/robot-calibration-diagnosis" type="text/html" />
+    <published>2026-12-24T01:14:00Z</published>
+    <updated>2026-12-24T01:14:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 offline robotics system-identification, multi-unit sensor calibration, fault diagnosis, and closed-loop fault-tolerant control tasks across eleven industrial robot worlds. Deterministic offline verifiers grade parameter recovery, calibration audits, and IPC controllers on hidden disturbance rigs.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/driving-scenario-testing</id>
+    <title>Driving Scenario Testing 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/driving-scenario-testing" type="text/html" />
+    <published>2026-12-24T00:53:00Z</published>
+    <updated>2026-12-24T00:53:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 closed-loop autonomous-driving safety validation tasks across five operational design domains: urban robotaxi, highway pilot, automated valet parking, open-pit mining haul, and campus shuttle. Deterministic counterfactual fault-attribution verifiers grade falsification, regression, fix-audit, and reconstruction suites.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/protein-structure-engineering</id>
+    <title>Protein Structure Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/protein-structure-engineering" type="text/html" />
+    <published>2026-12-24T00:14:00Z</published>
+    <updated>2026-12-24T00:14:00Z</updated>
+    <category term="Science" />
+    <summary>100 structural biology and protein engineering tasks across twelve shared worlds: PDB QC, antibody developability, enzyme active sites, protein-ligand interfaces, biophysics assays, cryo-EM validation, membrane GPCRs, de-novo binders, glycans, peptide-MHC-TCR, protein-nucleic acids, and biologics formulation.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/zero-trust-security</id>
+    <title>Zero-Trust Security 1.0.1</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/zero-trust-security" type="text/html" />
+    <published>2026-12-23T23:59:00Z</published>
+    <updated>2026-12-23T23:59:00Z</updated>
+    <category term="Security" />
+    <summary>100 enterprise zero-trust security tasks across five organizations: compositional ticket chains, vendor breach disclosure, post-quantum cryptography inventory, AI gateway defense, and SPIFFE workload mesh isolation. Deterministic offline verifiers grade remediations, detection scripts, and guardrails on hidden scenarios.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/computational-biology</id>
+    <title>Computational Biology 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/computational-biology" type="text/html" />
+    <published>2026-12-23T18:52:00Z</published>
+    <updated>2026-12-23T18:52:00Z</updated>
+    <category term="Science" />
+    <summary>100 computational biology tasks across five organizations: clinical genomics, translational omics, bioprocess fermentation, metabolic strain design, and medicinal chemistry. Deterministic offline verifiers grade analysis scripts, closed-loop controllers, and audits on hidden cohorts and runs.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/security-remediation</id>
+    <title>Security Remediation 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/security-remediation" type="text/html" />
+    <published>2026-12-22T03:44:00Z</published>
+    <updated>2026-12-23T16:41:00Z</updated>
+    <category term="Security" />
+    <summary>50 tasks that fix and harden five company codebases from pentest, bug bounty and scanner findings. Hidden exploit variants run on every affected path, and functional checks confirm that normal use still works.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/c-verification</id>
+    <title>C Verification 2.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/c-verification" type="text/html" />
+    <published>2026-12-23T14:47:00Z</published>
+    <updated>2026-12-23T16:33:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>12 Frama-C WP tasks on six embedded C code bases written for this set: an A/B bootloader, a flash log, a CAN and ISO-TP gateway, an infusion pump controller, a Q15 fixed-point math library and an HDLC link dispatcher. The grader rejects assumptions and verifies each module with hidden callers and runtime tests.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/binary-analysis</id>
+    <title>Binary Analysis 2.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/binary-analysis" type="text/html" />
+    <published>2026-12-22T17:44:00Z</published>
+    <updated>2026-12-23T16:31:00Z</updated>
+    <category term="Security" />
+    <summary>45 tasks on stripped programs, firmware images and data files of six invented products: recover file formats and settings, or write a Python decoder that a separate grader runs on hidden files.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/drone-mission-planning</id>
+    <title>Drone Mission Planning 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/drone-mission-planning" type="text/html" />
+    <published>2026-12-22T21:09:00Z</published>
+    <updated>2026-12-23T16:22:00Z</updated>
+    <category term="Robotics" />
+    <summary>50 civilian drone jobs at five simulated operators: a bridge inspection unit, a farm survey company, a hospital sample network, a powerline utility and a wind farm: plan flights, repair drafts, audit plans or write a planning script from the operator's shared drive. A deterministic flight and energy simulator grades each plan over hidden weather scenarios.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/dafny-verification</id>
+    <title>Dafny Verification 2.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/dafny-verification" type="text/html" />
+    <published>2026-12-23T06:45:00Z</published>
+    <updated>2026-12-23T15:50:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>41 Dafny tasks on five libraries written for this set: text search, payments arithmetic, memory allocators, an ordered index and graph routines for routing. The grader rejects assumptions and verifies each project together with callers that rely on its contracts.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/causal-business-decisions</id>
+    <title>Causal Business Decisions 2.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/causal-business-decisions" type="text/html" />
+    <published>2026-12-21T22:55:00Z</published>
+    <updated>2026-12-23T15:29:00Z</updated>
+    <category term="Operations" />
+    <summary>22 business decisions (prices, target lists, budgets, schedules, launch and staffing plans) at seven fictional companies, made from a shared drive of memos, mail and confounded data exports. Each decision is valued under the company's hidden true behaviour, scored from the best simple rule (0) to a careful analysis of the data (1).</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/model-checking</id>
+    <title>Model Checking</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/model-checking" type="text/html" />
+    <published>2026-12-22T21:05:00Z</published>
+    <updated>2026-12-23T15:24:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>Forty-one tasks on model checking concurrent, distributed and hardware designs in TLA+, SPIN and Yosys: write properties that separate correct designs from faulty ones, rebuild an incident as a trace, repair a design, or find an inductive invariant.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/robot-fleet-coordination</id>
+    <title>Robot Fleet Coordination</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/robot-fleet-coordination" type="text/html" />
+    <published>2026-12-22T22:47:00Z</published>
+    <updated>2026-12-23T15:00:00Z</updated>
+    <category term="Robotics" />
+    <summary>17 tasks on running fleets of 17 to 96 mobile robots at a fulfilment centre, a container terminal, a car parts plant, an airport baggage hall, a hospital and a parcel sortation deck. The agent writes a controller, a dispatch or charging hook, or a configuration from the site's records. A simulator runs it on hidden shifts; a collision, an illegal command or a gridlock scores that shift 0.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/access-control</id>
+    <title>Access Control 2.1.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/access-control" type="text/html" />
+    <published>2026-12-22T15:59:00Z</published>
+    <updated>2026-12-23T14:46:00Z</updated>
+    <category term="Security" />
+    <summary>48 tasks that repair the access policies of six organizations: AWS IAM, Kubernetes RBAC and application roles. Hidden access requests check that needed access works and that forbidden access is gone, including access gained in several steps.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/rust-verification</id>
+    <title>Rust Verification 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/rust-verification" type="text/html" />
+    <published>2026-12-22T15:17:00Z</published>
+    <updated>2026-12-23T14:32:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>50 Verus tasks on six Rust crates written for this set: a page-frame allocator, a lock-free ring buffer, a B+ tree, a DNS wire codec, a flash extent map and an LSM store. The grader rejects assumptions and verifies each crate together with callers that rely on its contracts.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/breach-forensics</id>
+    <title>Breach Forensics 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/breach-forensics" type="text/html" />
+    <published>2026-12-23T14:23:00Z</published>
+    <updated>2026-12-23T14:23:00Z</updated>
+    <category term="Security" />
+    <summary>Fifty breach investigations at five simulated companies (AWS, GitHub Actions and Kubernetes, Linux servers, cloud office apps, an aluminium plant). The answer lists what the intruder did, item by item, and is compared with the simulation's record; extra items lose points.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/robot-cell-layout</id>
+    <title>Robot Cell Layout 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/robot-cell-layout" type="text/html" />
+    <published>2026-12-23T14:22:00Z</published>
+    <updated>2026-12-23T14:22:00Z</updated>
+    <category term="Robotics" />
+    <summary>31 industrial robot workcell layout tasks across six plant domains (machine tending, electronic test, spot welding, kitting, lab automation, case packing). Plant documents supersede the integrator cell model; layouts are graded for kinematics, collisions, wrist loads, cycle time, fence area and cost.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/robot-task-planning</id>
+    <title>Robot Task Planning 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/robot-task-planning" type="text/html" />
+    <published>2026-12-22T17:55:00Z</published>
+    <updated>2026-12-23T14:22:00Z</updated>
+    <category term="Robotics" />
+    <summary>31 tasks that ask for the task planner of one robot at one of eight sites, from a hospital tower to a plant nursery. The planner is run on unseen work orders with disturbances and scored by cost; a broken rule scores zero.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/supply-chain-security</id>
+    <title>Supply Chain Security 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/supply-chain-security" type="text/html" />
+    <published>2026-12-22T14:53:00Z</published>
+    <updated>2026-12-23T13:50:00Z</updated>
+    <category term="Security" />
+    <summary>49 tasks on compromised packages and build pipelines at six companies: trace what a bad release reached, repair lockfiles, harden CI workflows and write release policy code. The grader replays workflows against hidden attacks and runs policy code on hidden releases.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/robot-diagnostics</id>
+    <title>Robot Diagnostics 2.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/robot-diagnostics" type="text/html" />
+    <published>2026-12-22T13:54:00Z</published>
+    <updated>2026-12-23T13:40:00Z</updated>
+    <category term="Robotics" />
+    <summary>47 tasks on the logs of five robot fleets: sensor calibration, state estimation, fault diagnosis and incident review. Values are checked against the simulated truth, and submitted modules run on hidden logs.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/workplace-coordination</id>
+    <title>Workplace Coordination</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/workplace-coordination" type="text/html" />
+    <published>2026-12-09T18:29:00Z</published>
+    <updated>2026-12-23T12:16:00Z</updated>
+    <category term="Operations" />
+    <summary>16 working days at an office desk in three organisations: an events venue's sales office, a building helpdesk and an HR operations team. The agent works mail, chat, a shared drive and the records system with colleagues who reply during the day, and ends with a handover. Records, messages and the handover are checked at the end of the day.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/crypto-misuse</id>
+    <title>Crypto Misuse</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/crypto-misuse" type="text/html" />
+    <published>2026-12-22T01:51:00Z</published>
+    <updated>2026-12-23T11:17:00Z</updated>
+    <category term="Security" />
+    <summary>Forty-nine applied-cryptography review tasks over six self-contained services (team chat, password manager, single sign-on, payments gateway, firmware updates, code signing): through each service's own API, recover a secret that a cryptographic misuse exposes, graded by re-running the exploit against fresh, re-keyed instances so a hard-coded answer scores nothing.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/lean-formalization</id>
+    <title>Lean Formalization 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/lean-formalization" type="text/html" />
+    <published>2026-12-08T18:52:00Z</published>
+    <updated>2026-12-23T02:15:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>24 proof tasks in three Lean 4 projects built on Mathlib. Each task removes proofs, or a whole development, and names the theorems to prove. The grader checks that statements are unchanged and only the standard axioms are used, and replays each proof on Lean's kernel and on nanoda.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/algorithm-theory-proofs</id>
+    <title>Algorithm Theory Proofs 2.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/algorithm-theory-proofs" type="text/html" />
+    <published>2026-12-09T18:28:00Z</published>
+    <updated>2026-12-23T00:58:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>18 Lean 4 tasks in scheduling, combinatorics on words and concurrent algorithms, including results from recent papers. Each task gives definitions and target theorems with no supporting lemmas. The grader checks statements and axioms and replays each proof on Lean's kernel and on nanoda.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/robot-cell-programming</id>
+    <title>Robot Cell Programming</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/robot-cell-programming" type="text/html" />
+    <published>2026-12-22T23:56:00Z</published>
+    <updated>2026-12-22T23:56:00Z</updated>
+    <category term="Robotics" />
+    <summary>Write, repair, retune or extend the Python program of an industrial robot in MuJoCo whose timing depends on its cell: a moving belt, machines behind PLC handshakes, a second arm or a pallet exchange. The program runs on unseen seeds; a run is scored on the good units it makes, and a safety stop scores 0.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/software-verification</id>
+    <title>Software Verification 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/software-verification" type="text/html" />
+    <published>2026-12-08T20:21:00Z</published>
+    <updated>2026-12-22T23:50:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>18 proof tasks on three Lean 4 codebases written for this set: a packet-filter VM, a write-ahead-log store and a wire codec. The grader checks that statements are unchanged and only the standard axioms are used, and replays each proof on Lean's kernel and on nanoda.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/robot-commissioning</id>
+    <title>Robot Commissioning 2.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/robot-commissioning" type="text/html" />
+    <published>2026-12-03T00:17:00Z</published>
+    <updated>2026-12-22T23:31:00Z</updated>
+    <category term="Robotics" />
+    <summary>SO-101 bench cells in MuJoCo, each built differently from the drawing: re-zero the servos, calibrate the overhead camera, survey the bench layout or program a contour path from the cell's records. Graded on the true cell.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/sim-to-real-robotics</id>
+    <title>Sim-to-Real Robotics 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/sim-to-real-robotics" type="text/html" />
+    <published>2026-12-02T14:28:00Z</published>
+    <updated>2026-12-22T23:14:00Z</updated>
+    <category term="Robotics" />
+    <summary>SO-101 bench-cell tasks in MuJoCo: rebuild the simulator of a new unit from its logs, stills and video, then build or repair a policy that works on the unit. Hidden episodes on the true unit grade it.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/factory-robotics</id>
+    <title>Factory Robotics 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/factory-robotics" type="text/html" />
+    <published>2026-12-01T20:04:00Z</published>
+    <updated>2026-12-22T22:52:00Z</updated>
+    <category term="Robotics" />
+    <summary>Robot-controller tasks for Panda, SO-101 and YAM arms: changeover, machine tending and service cycles in MuJoCo cells. The agent writes a controller; hidden seeded episodes grade it.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/workcell-manipulation</id>
+    <title>Workcell Manipulation 4.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/workcell-manipulation" type="text/html" />
+    <published>2026-11-25T17:25:00Z</published>
+    <updated>2026-12-22T22:24:00Z</updated>
+    <category term="Robotics" />
+    <summary>15 robot-controller tasks for Panda, SO-101 and YAM arms in fixed work cells. The agent writes a controller; seeded MuJoCo episodes grade it.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/robot-cell-safety</id>
+    <title>Robot Cell Safety</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/robot-cell-safety" type="text/html" />
+    <published>2026-12-22T20:48:00Z</published>
+    <updated>2026-12-22T20:48:00Z</updated>
+    <category term="Robotics" />
+    <summary>Safeguarding tasks on six industrial robot cells: derive each robot's real stopping behaviour from stop tests, controller exports and maintenance records, then set scanner fields, speed tables and muting. A simulator walks every approach route against the configuration; any contact scores 0, and a safe one is scored on the derived figures and on lost production time.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/detection-engineering</id>
+    <title>Detection Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/detection-engineering" type="text/html" />
+    <published>2026-12-22T17:19:00Z</published>
+    <updated>2026-12-22T17:19:00Z</updated>
+    <category term="Security" />
+    <summary>50 tasks that write or tune Sigma rules for five organisations from tickets, threat reports and labelled logs. Rules run on a later period with new attack variants and fresh ordinary activity, and are scored on recall against a false-alert budget.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/network-verification</id>
+    <title>Network Verification 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/network-verification" type="text/html" />
+    <published>2026-12-22T16:52:00Z</published>
+    <updated>2026-12-22T16:52:00Z</updated>
+    <category term="Formal Verification" />
+    <summary>34 tasks that repair, change, review and shorten router, firewall and cloud configurations in five company networks. The grader works out the end-to-end verdict of every checked flow and compares it with the access policy.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/retail-merchandising</id>
+    <title>Retail Merchandising</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/retail-merchandising" type="text/html" />
+    <published>2026-12-11T13:51:00Z</published>
+    <updated>2026-12-11T13:51:00Z</updated>
+    <category term="Operations" />
+    <summary>Twelve retail tasks at a grocer, an apparel chain and a hardware chain: bake plans, vendor promotion funds, DSD claims, retail-method shrink, clearance markdowns, open-to-buy, vendor chargebacks, markdown money, circular picks, volume rebates, cost-change retails and return-to-vendor credits.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/lending-operations</id>
+    <title>Lending Operations</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/lending-operations" type="text/html" />
+    <published>2026-12-11T11:47:00Z</published>
+    <updated>2026-12-11T11:47:00Z</updated>
+    <category term="Finance" />
+    <summary>Twelve lending tasks at a bank, an auto lender and a credit union: loan approvals, covenant tests, pricing exceptions, problem-loan dispositions, payment posting, repossession deficiencies, collection calls, credit lines, adverse-action reasons, allowance and card APRs.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/sales-deal-rooms</id>
+    <title>Sales Deal Rooms</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/sales-deal-rooms" type="text/html" />
+    <published>2026-12-11T09:54:00Z</published>
+    <updated>2026-12-11T09:54:00Z</updated>
+    <category term="Operations" />
+    <summary>Twelve sales tasks over three sellers' deal rooms: forecast calls, pipeline hygiene, MEDDPICC and champion tests, quote and proposal approvals, close plans, renewals, renewal pricing, commissions and SOW review.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/hotel-revenue-management</id>
+    <title>Hotel Revenue Management</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/hotel-revenue-management" type="text/html" />
+    <published>2026-12-11T06:02:00Z</published>
+    <updated>2026-12-11T06:02:00Z</updated>
+    <category term="Operations" />
+    <summary>Twelve hotel revenue tasks over three hotels' drives: nightly rates from a price test, group and airline-desk decisions, ski-lodge stay controls, commission, parity, no-show and remittance checks, and a wholesaler pricer.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/freight-cost-control</id>
+    <title>Freight Cost Control</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/freight-cost-control" type="text/html" />
+    <published>2026-12-11T04:04:00Z</published>
+    <updated>2026-12-11T04:04:00Z</updated>
+    <category term="Operations" />
+    <summary>Twelve freight cost tasks over three shippers' drives: LTL invoice audit, accrual, rating and tendering; ocean demurrage, duty and landed cost; parcel audit, rate shopping and carton choice.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/legal-contracts</id>
+    <title>Legal Contracts</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/legal-contracts" type="text/html" />
+    <published>2026-12-11T03:53:00Z</published>
+    <updated>2026-12-11T03:53:00Z</updated>
+    <category term="Legal" />
+    <summary>12 tasks on the contract files of three companies (a target in a stock purchase, a borrower under an amended credit agreement, a restaurant group's leases): consents schedules, renewal calendars, covenant compliance, prepayment and interest figures and landlord charge audits, graded on exact amounts, dates and item sets.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/insurance-back-office</id>
+    <title>Insurance Back Office</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/insurance-back-office" type="text/html" />
+    <published>2026-12-11T01:53:00Z</published>
+    <updated>2026-12-11T01:53:00Z</updated>
+    <category term="Finance" />
+    <summary>Fifteen insurance back-office tasks over three insurers' shared drives: claims audit and reserving, reinsurance recoveries and accounts, and Lloyd's coverholder bordereaux.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/instrument-lab-train</id>
+    <title>Instrument Lab Train 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/instrument-lab-train" type="text/html" />
+    <published>2026-12-11T00:33:00Z</published>
+    <updated>2026-12-11T00:33:00Z</updated>
+    <category term="Science" />
+    <summary>1,134 training tasks on the three simulated lab benches of instrument-lab (grating monochromator, diode laser with Fabry-Perot and wavemeter, thermometry bath). Each task varies the bench's fault reports, lab-hour budget, tolerances and requester; the grader re-simulates the hidden bench state and scores each value with an interval score.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/marketplace-balancing</id>
+    <title>Marketplace Balancing</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/marketplace-balancing" type="text/html" />
+    <published>2026-12-10T21:43:00Z</published>
+    <updated>2026-12-10T21:43:00Z</updated>
+    <category term="Operations" />
+    <summary>13 configuration-tuning tasks on three simulated platforms (ride-hail, a grocery sponsored-products auction, an airline loyalty programme). The agent retunes the production configuration with the platform's simulator and a team drive of plans, policies, incidents and mail; it is run on hidden next-quarter planning cases and scored from production (0) to a reference configuration (1).</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/operating-policies</id>
+    <title>Operating Policies 4.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/operating-policies" type="text/html" />
+    <published>2026-11-27T01:59:00Z</published>
+    <updated>2026-12-10T20:35:00Z</updated>
+    <category term="Operations" />
+    <summary>12 tasks in which the agent writes the operating policy for an organisation's simulator from its business documents. The policy runs isolated over hidden seeded scenarios, scored from current practice (0) to a perfect-hindsight plan (1), and 0 on any hard-rule breach.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/business-automation</id>
+    <title>Business Automation 2.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/business-automation" type="text/html" />
+    <published>2026-12-02T00:23:00Z</published>
+    <updated>2026-12-10T19:33:00Z</updated>
+    <category term="Operations" />
+    <summary>19 cross-app tasks at a fictional coffee roaster. The agent acts as one employee through the APIs of Odoo 19, a help desk, card payments, HR and mail; SQL checks grade every app's changed rows and the mail sent, 0 on any change outside the employee's work.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/odoo-back-office</id>
+    <title>Odoo Back Office 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/odoo-back-office" type="text/html" />
+    <published>2026-11-26T09:15:00Z</published>
+    <updated>2026-12-10T19:31:00Z</updated>
+    <category term="Finance" />
+    <summary>22 accounting and order tasks in Odoo 19 Community. The agent works through Odoo's JSON-2 API at a seeded distributor and replies; SQL checks grade the database and the reply.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/database-operations</id>
+    <title>Database Operations 3.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/database-operations" type="text/html" />
+    <published>2026-12-03T12:58:00Z</published>
+    <updated>2026-12-10T19:28:00Z</updated>
+    <category term="Operations" />
+    <summary>12 tasks on a live PostgreSQL 16 production host: recovery, migrations, access control and tuning. Graded on the final database and host state, with the app run as its own roles.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/instrument-lab</id>
+    <title>Instrument Lab 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/instrument-lab" type="text/html" />
+    <published>2026-12-10T15:49:00Z</published>
+    <updated>2026-12-10T15:49:00Z</updated>
+    <category term="Science" />
+    <summary>18 measurement tasks on three simulated lab benches (grating monochromator, diode laser with Fabry-Perot and wavemeter, thermometry bath). The agent runs the instruments within a lab-hour budget and hands over values with uncertainties or a set-up; the grader re-simulates the hidden bench state and scores each value with an interval score.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/infrastructure-inspection</id>
+    <title>Infrastructure Inspection</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/infrastructure-inspection" type="text/html" />
+    <published>2026-12-10T11:12:00Z</published>
+    <updated>2026-12-10T11:12:00Z</updated>
+    <category term="Engineering" />
+    <summary>16 tasks on the field records of three inspection programmes (county bridges, a city street survey, two pre-war building facades): condition quantities, section-loss referrals, condition indexes, work orders, pay and bid quantities and filings from field photos, survey frames, scanned sketches and record drawings, graded on exact values within stated tolerances and on finding sets with a penalty for wrong rows.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/clinical-trial-analysis</id>
+    <title>Clinical Trial Analysis</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/clinical-trial-analysis" type="text/html" />
+    <published>2026-12-10T09:55:00Z</published>
+    <updated>2026-12-10T09:55:00Z</updated>
+    <category term="Healthcare" />
+    <summary>18 biostatistics tasks on six trials at three sponsors (respiratory, cardiorenal, oncology). The agent writes an analysis or derivation program from a sponsor drive of exports, protocols, analysis plans and mail; it is rerun on 12 to 300 replication trials and scored against each trial's true effect or the validated derivation.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/eeg-benchmark-curation</id>
+    <title>EEG Benchmark Curation</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/eeg-benchmark-curation" type="text/html" />
+    <published>2026-12-10T02:59:00Z</published>
+    <updated>2026-12-10T02:59:00Z</updated>
+    <category term="Science" />
+    <summary>16 tasks on turning public EEG recordings (OpenNeuro ds003490, ds004504, ds005048) into benchmark data: task registries and window indexes, leak-free release manifests and splits, mirror audits, and analysis code for decoders, spectral features and channel QC. Rows are scored against an exact key with a penalty for wrong rows, manifests against leakage checks on the full metadata, and code on held-out subjects.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/erp-crm-service-desk</id>
+    <title>ERP, CRM and Service Desk</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/erp-crm-service-desk" type="text/html" />
+    <published>2026-12-09T14:15:00Z</published>
+    <updated>2026-12-09T14:15:00Z</updated>
+    <category term="Operations" />
+    <summary>18 tasks in three live open-source business applications seeded with an organisation's history: Dolibarr ERP at a marine-parts distributor, EspoCRM at an instrument maker, GLPI service desk at a water utility. SQL checks grade the database before and after; five optimisation tasks score against the best feasible plan.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/grader-audit</id>
+    <title>Grader Audit</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/grader-audit" type="text/html" />
+    <published>2026-12-09T13:23:00Z</published>
+    <updated>2026-12-09T13:23:00Z</updated>
+    <category term="Evaluation" />
+    <summary>16 tasks on auditing, repairing and writing graders and reward code: a vendor's delivery of 36 Harbor tasks, a text-to-SQL RL environment and a food wholesaler's month-end controls. Findings are compared with an audited answer with a penalty for wrong rows; code the agent writes or repairs runs on held-out cases.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/engineering-documents</id>
+    <title>Engineering Documents</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/engineering-documents" type="text/html" />
+    <published>2026-12-09T06:34:00Z</published>
+    <updated>2026-12-09T06:34:00Z</updated>
+    <category term="Engineering" />
+    <summary>18 tasks on the document sets of three engineering projects (a concrete-frame building, a pumping station upgrade, a sensor PCB): takeoffs, clash lists, design checks, priced changes and plans from drawings, specifications and registers, graded on exact figures, item sets or cost against the best feasible plan.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/clinic-administration</id>
+    <title>Clinic Administration</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/clinic-administration" type="text/html" />
+    <published>2026-12-08T22:37:00Z</published>
+    <updated>2026-12-08T22:37:00Z</updated>
+    <category term="Healthcare" />
+    <summary>14 administrative tasks in a live OpenEMR 7.0.3 at two seeded practices: front-office work at a family practice and billing at a community health centre. SQL checks grade the rows that changed.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/threat-hunting</id>
+    <title>Threat Hunting 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/threat-hunting" type="text/html" />
+    <published>2026-12-03T17:12:00Z</published>
+    <updated>2026-12-03T17:12:00Z</updated>
+    <category term="Security" />
+    <summary>18 threat hunts on a week of Windows, network, cloud and mail logs. Each tests two behaviours from an intel brief, some absent, around approved emulation tests; the agent's Sigma rules are run on unseen telemetry.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/security-incident-investigation</id>
+    <title>Security Incident Investigation 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/security-incident-investigation" type="text/html" />
+    <published>2026-12-03T13:23:00Z</published>
+    <updated>2026-12-03T13:23:00Z</updated>
+    <category term="Security" />
+    <summary>12 security incident investigations on a week of Windows, network, cloud, mail and EDR logs. Findings are checked against the simulation's truth; the agent's Sigma rules are run on unseen telemetry.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/timed-science-pipelines</id>
+    <title>Timed Science Pipelines 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/timed-science-pipelines" type="text/html" />
+    <published>2026-12-02T22:10:00Z</published>
+    <updated>2026-12-02T22:10:00Z</updated>
+    <category term="Science" />
+    <summary>15 tasks in which the agent, within a fixed session time, writes an analysis program for an instrument group's raw data from its procedures and logs. The program runs isolated under a per-dataset compute limit on further datasets with known true values.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/scientific-data-analysis</id>
+    <title>Scientific Data Analysis 2.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/scientific-data-analysis" type="text/html" />
+    <published>2026-12-02T02:25:00Z</published>
+    <updated>2026-12-02T06:07:00Z</updated>
+    <category term="Science" />
+    <summary>12 tasks in which the agent writes an analysis program for a laboratory's raw instrument data from its procedures, logbooks and records. The program runs isolated on hidden datasets with known true values, scored per quantity against tolerance bands stated in the task.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/operations-planning</id>
+    <title>Operations Planning 1.0.1</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/operations-planning" type="text/html" />
+    <published>2026-12-01T18:34:00Z</published>
+    <updated>2026-12-01T22:06:00Z</updated>
+    <category term="Operations" />
+    <summary>12 tasks in which the agent writes the operating policy for an organisation's recurring decision from its business documents and simulator. The policy runs isolated over hidden seeded scenarios, scored from current practice (0) to a perfect-hindsight plan (1), and 0 on any hard-rule breach.</summary>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/investment-banking</id>
+    <title>Investment Banking 2.0.1</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/investment-banking" type="text/html" />
+    <published>2026-11-21T12:20:00Z</published>
+    <updated>2026-11-27T13:59:00Z</updated>
+    <category term="Finance" />
+    <summary>Eighteen investment banking analyst tasks. The agent works through a deal folder, updates the model or deck, and replies to the MD.</summary>
+  </entry>
+</feed>
