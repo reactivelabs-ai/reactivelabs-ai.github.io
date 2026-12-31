@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2026-12-31T19:14:00Z</updated>
+  <updated>2026-12-31T21:35:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/robotics-scene-engineering</id>
+    <title>Robotics Scene Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/robotics-scene-engineering" type="text/html" />
+    <published>2026-12-31T21:35:00Z</published>
+    <updated>2026-12-31T21:35:00Z</updated>
+    <category term="Robotics" />
+    <summary>100 offline MuJoCo 4.0.1 and headless Blender 4.3.2 robotics scene engineering tasks across 20 shared multi-file robotics workspaces covering PCB pick-place, warehouse bin picking, biolab pipetting, articulated kitchen cabinets, bimanual cable harness routing, palletizing cells, surgical peg transfer, EV battery pack disassembly, greenhouse harvesting, cloth folding, CNC machine tending, quadruped inspection, dexterous hand tendons, perching quadrotors, solar panel cleaning, retail shelf restocking, rotary welding jigs, dental lab tray sorting, cable-driven marine cranes, and humanoid workbench tools.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/building-information-modeling</id>
     <title>Building Information Modeling 1.0.0</title>
