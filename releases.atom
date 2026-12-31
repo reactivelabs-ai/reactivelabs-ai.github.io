@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2026-12-31T13:33:00Z</updated>
+  <updated>2026-12-31T16:37:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/parametric-cad-modeling</id>
+    <title>Parametric CAD Modeling 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/parametric-cad-modeling" type="text/html" />
+    <published>2026-12-31T16:37:00Z</published>
+    <updated>2026-12-31T16:37:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline build123d 0.15.0 and OpenCascade parametric 3D CAD modeling tasks across 20 shared mechanical engineering workspaces covering flanged pump housings, planetary gear carriers, sheetmetal enclosures, linear rail carriages, CNC bike stem clamps, heat sink extrusions, drone gimbal yokes, hydraulic manifolds, optical lens barrels, robotic gripper jaws, injection molded bezels, valve actuator brackets, extruded frame gussets, EV battery trays, wind turbine hub adapters, medical syringe cradles, CNC fixture softjaws, solar tracker slew mounts, microscope filter wheels, and satellite reaction wheels.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/hapi-fhir-clinical-interop</id>
     <title>HAPI FHIR Clinical Interoperability 1.0.0</title>
