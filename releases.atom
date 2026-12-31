@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2026-12-31T18:31:00Z</updated>
+  <updated>2026-12-31T19:14:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/building-information-modeling</id>
+    <title>Building Information Modeling 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/building-information-modeling" type="text/html" />
+    <published>2026-12-31T19:14:00Z</published>
+    <updated>2026-12-31T19:14:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline IfcOpenShell 0.9 and IfcTester 0.9 Building Information Modeling tasks across 20 shared IFC4 and IFC4X3_ADD2 project workspaces covering IDS compliance, 3D clash coordination, spatial topology, code compliance, and void-aware geometric quantity takeoff across office towers, hospitals, schools, bridges, data centers, warehouses, mass timber, transit stations, laboratories, solar canopies, hotels, water treatment, airports, cold storage, auditoriums, parking garages, cleanrooms, retail retrofits, substations, and ferry terminals.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/olap-analytics-engineering</id>
     <title>OLAP Analytics Engineering 1.0.0</title>
