@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2026-12-31T18:13:00Z</updated>
+  <updated>2026-12-31T18:31:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/olap-analytics-engineering</id>
+    <title>OLAP Analytics Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/olap-analytics-engineering" type="text/html" />
+    <published>2026-12-31T18:31:00Z</published>
+    <updated>2026-12-31T18:31:00Z</updated>
+    <category term="Operations" />
+    <summary>100 offline ClickHouse 26.8 OLAP analytics engineering, schema design, materialized view, and reconciliation tasks across 20 shared production workspaces covering windowFunnel attribution, AggregatingMergeTree and SummingMergeTree rollups, primary sort key granule pruning, WITH FILL and CODEC telemetry, ReplacingMergeTree CDC, ASOF joins, arrayJoin fee dedup, quantileState CDN metrics, cloud billing partitions, DST cohort alignment, telecom CDR mediation, smart meter interval ledgers, streaming QoE, hospital ED throughput, manufacturing OEE, search ranking NDCG, aviation OTP, insurance earned exposure, warehouse pick waves, and SaaS MRR waterfalls.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/database-vector-operations</id>
     <title>Database &amp; Vector Operations 1.0.0</title>
