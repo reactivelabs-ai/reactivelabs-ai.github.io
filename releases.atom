@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-01T12:40:00Z</updated>
+  <updated>2027-01-01T14:04:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/broadcast-media-engineering</id>
+    <title>Broadcast Media Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/broadcast-media-engineering" type="text/html" />
+    <published>2027-01-01T14:04:00Z</published>
+    <updated>2027-01-01T14:04:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline FFmpeg 8.1.4, FFprobe 8.1.4, and SoX 14.4.2 broadcast media engineering tasks across 20 shared transmission, streaming, postproduction, and live production workspaces covering EBU R128 loudness, HLS rendition switching, podcast mixing, subtitle timing, cinema channel mapping, ingest drift, color grading, DASH segmentation, disc restoration, ad insertion, vision mixing, CD mastering, time-lapse assembly, telephony codecs, news graphics, privacy masking, bus alignment, deinterlacing, web encoding, and sports replay.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/manufacturing-erp-workflows</id>
     <title>Manufacturing ERP Workflows 1.0.0</title>
