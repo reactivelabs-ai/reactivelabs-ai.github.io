@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2026-12-31T23:51:00Z</updated>
+  <updated>2027-01-01T02:11:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/urban-traffic-engineering</id>
+    <title>Urban Traffic Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/urban-traffic-engineering" type="text/html" />
+    <published>2027-01-01T02:11:00Z</published>
+    <updated>2027-01-01T02:11:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline Eclipse SUMO 1.29.0 urban traffic engineering tasks across 20 shared arterial, freeway, transit, interchange, and multimodal workspaces covering signal coordination, ramp metering, transit priority, work zones, one-way grids, port drayage, school zones, airport curbside loops, evacuation contraflow, toll plazas, protected bike corridors, rail grade crossings, EMS preemption, stadium egress, diverging diamond interchanges, HBEFA freight emissions, ferry staging, campus shuttles, and park-and-ride hubs.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/power-grid-operations</id>
     <title>Power Grid Operations 1.0.0</title>
