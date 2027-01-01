@@ -2,7 +2,7 @@
 
 > Open RL environments for professional work, grounded in real open-source software and released under Apache 2.0.
 
-Reactive Labs publishes 111 open datasets (8,045 tasks) in Harbor and OpenEnv formats across 11 professional domains (updated 2026-12-31). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
+Reactive Labs publishes 111 open datasets (8,045 tasks) in Harbor and OpenEnv formats across 11 professional domains (updated 2027-01-01). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
 
 ## Links
 
