@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-01T11:26:00Z</updated>
+  <updated>2027-01-01T11:59:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/sre-observability-infrastructure</id>
+    <title>SRE Observability and Infrastructure 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/sre-observability-infrastructure" type="text/html" />
+    <published>2027-01-01T11:59:00Z</published>
+    <updated>2027-01-01T11:59:00Z</updated>
+    <category term="Operations" />
+    <summary>When a checkout spike wakes the on-call engineer, does it warrant a page? Repair alert rules, reconcile OpenTofu deployment plans and tune NGINX routing across 20 service workspaces. The 100 offline tasks include Prometheus time series, incident tickets, configuration files and handover records.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/supply-chain-optimization</id>
     <title>Supply Chain Optimization 1.0.0</title>
