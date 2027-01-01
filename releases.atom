@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-01T02:11:00Z</updated>
+  <updated>2027-01-01T11:26:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/supply-chain-optimization</id>
+    <title>Supply Chain Optimization 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/supply-chain-optimization" type="text/html" />
+    <published>2027-01-01T11:26:00Z</published>
+    <updated>2027-01-01T11:26:00Z</updated>
+    <category term="Operations" />
+    <summary>100 offline tasks cover production scheduling, inventory planning and freight allocation across 20 workspaces. Use OR-Tools, Pyomo or HiGHS to repair a planner and deliver a feasible schedule or allocation. For example, reserve cleaning time when a machining centre switches alloys while keeping every order on schedule.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/urban-traffic-engineering</id>
     <title>Urban Traffic Engineering 1.0.0</title>
