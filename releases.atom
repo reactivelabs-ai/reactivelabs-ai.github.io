@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-01T14:04:00Z</updated>
+  <updated>2027-01-01T14:51:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/technical-document-publishing</id>
+    <title>Technical Document Publishing 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/technical-document-publishing" type="text/html" />
+    <published>2027-01-01T14:51:00Z</published>
+    <updated>2027-01-01T14:51:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline Typst 0.15.1, WeasyPrint 70.0, and Pandoc 3.9 technical document publishing tasks across 20 shared editorial, engineering, finance, and regulatory workspaces covering investor letters, conference pagination, multilingual instructions, receiver datasheets, journal metadata, invoice batches, municipal budgets, API bulletins, clinical tables, construction specifications, safety sheets, contract redlines, parts catalogues, audit dossiers, thesis folios, insurance declarations, environmental assessments, maintenance cards, grant proposals, and sustainability disclosures.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/broadcast-media-engineering</id>
     <title>Broadcast Media Engineering 1.0.0</title>
