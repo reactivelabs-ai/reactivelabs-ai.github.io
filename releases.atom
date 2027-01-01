@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2026-12-31T21:35:00Z</updated>
+  <updated>2026-12-31T23:51:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/power-grid-operations</id>
+    <title>Power Grid Operations 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/power-grid-operations" type="text/html" />
+    <published>2026-12-31T23:51:00Z</published>
+    <updated>2026-12-31T23:51:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline PyPSA 1.2, HiGHS 1.16, and pandapower 3.1 power grid operations tasks across 20 shared transmission, distribution, microgrid, storage, and market workspaces covering AC power flow, IEC 60909 short-circuit studies, N-1 contingency screening, battery arbitrage, EV depot smart charging, cascaded hydro, district heating CHP, offshore HVDC, industrial power factor, rural reclosers, rail traction, zonal LMP markets, pumped-hydro unit commitment, campus chilled water, and transmission expansion.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/robotics-scene-engineering</id>
     <title>Robotics Scene Engineering 1.0.0</title>
