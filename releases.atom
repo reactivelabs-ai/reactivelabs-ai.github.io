@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-01T11:59:00Z</updated>
+  <updated>2027-01-01T12:40:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/manufacturing-erp-workflows</id>
+    <title>Manufacturing ERP Workflows 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/manufacturing-erp-workflows" type="text/html" />
+    <published>2027-01-01T12:40:00Z</published>
+    <updated>2027-01-01T12:40:00Z</updated>
+    <category term="Operations" />
+    <summary>100 offline Temporal CLI 1.11.0, Temporal Python SDK 1.38.0, and SQLite 3.46.1 manufacturing ERP tasks across 20 shared planning, purchasing, warehouse, production, and accounting workspaces covering bill-of-materials expansion, credit reservations, lot picking, supplier awards, stock counts, returns, kitting, engineering changes, depot transfers, consignment, cold-chain excursions, invoice matching, calibration, direct fulfillment, custom builds, two-bin replenishment, export packing, supplier reviews, maintenance spares, and month-end valuation.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/sre-observability-infrastructure</id>
     <title>SRE Observability and Infrastructure 1.0.0</title>
