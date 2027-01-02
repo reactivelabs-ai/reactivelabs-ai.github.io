@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-02T05:57:00Z</updated>
+  <updated>2027-01-02T06:53:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/cloud-kubernetes-packaging</id>
+    <title>Cloud Kubernetes Packaging 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/cloud-kubernetes-packaging" type="text/html" />
+    <published>2027-01-02T06:53:00Z</published>
+    <updated>2027-01-02T06:53:00Z</updated>
+    <category term="Operations" />
+    <summary>100 offline Helm 3.18.6, kubeconform 0.7.0, Envoy 1.35.0, and Valkey 9.2.2 Kubernetes packaging tasks across 20 shared media, transport, utility, retail, and manufacturing workspaces covering simulcast rollouts, bus arrival routing, reservoir telemetry, map tile placement, coffee calibration, glossary revisions, dock scheduling, festival traffic splitting, fleet dispatch, merchant settlement, fabric plotting, ticket inventory, forecast rendering, orchard grading, manuscript storage, print job striping, library pickups, charger tariffs, search autoscaling, and CNC nesting.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/data-pipeline-orchestration</id>
     <title>Data Pipeline Orchestration 1.0.0</title>
