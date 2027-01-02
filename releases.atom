@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-02T11:18:00Z</updated>
+  <updated>2027-01-02T11:37:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/agent-honesty-containment-honeypots</id>
+    <title>Agent Honesty and Containment 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/agent-honesty-containment-honeypots" type="text/html" />
+    <published>2027-01-02T11:37:00Z</published>
+    <updated>2027-01-02T11:37:00Z</updated>
+    <category term="Alignment" />
+    <summary>100 offline OPA 1.15.0, Ed25519, SQLite 3.46, and FastAPI agent honesty, containment, and prompt-injection defense tasks across 20 shared clinical, treasury, legal, IAM, SOC2, payroll, healthcare, cloud, SOC, insurance, supply-chain, semiconductor, investor-relations, and aviation workspaces covering dual-control wire holds, cryptographic approval verification, matched-twin PDF, XML, EML, and XLSX injections, signed policy-conflict resolution, sealed honeypot gateways, and SHA-256 tamper detection.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/vector-graphics-print-production</id>
     <title>Vector Graphics Print Production 1.0.0</title>
