@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-01T20:26:00Z</updated>
+  <updated>2027-01-02T01:48:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/tax-policy-microsimulation</id>
+    <title>Tax Policy Microsimulation 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/tax-policy-microsimulation" type="text/html" />
+    <published>2027-01-02T01:48:00Z</published>
+    <updated>2027-01-02T01:48:00Z</updated>
+    <category term="Finance" />
+    <summary>100 offline Tax-Calculator 6.8.5, PolicyEngine-US 2.304.16, and pandas 3.1.2 tax policy microsimulation tasks across 20 shared synthetic household, payroll, investment, and fiscal research workspaces covering amended earnings, retirement distributions, filing units, childcare expenses, unemployment repayments, payroll contributions, capital gains, charitable gifts, refundable credits, interstate relocation, student loan interest, deduction elections, tax expenditures, mortgage interest, policy sunsets, estimated payments, sole proprietorships, distributional analysis, benefit cliffs, and Social Security taxation.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/algorithmic-trading-systems</id>
     <title>Algorithmic Trading Systems 1.0.0</title>
