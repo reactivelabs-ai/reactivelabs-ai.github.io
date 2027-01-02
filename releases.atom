@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-02T09:10:00Z</updated>
+  <updated>2027-01-02T09:46:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/circuit-analog-simulation</id>
+    <title>Circuit Analog Simulation 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/circuit-analog-simulation" type="text/html" />
+    <published>2027-01-02T09:46:00Z</published>
+    <updated>2027-01-02T09:46:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline ngspice 44.2, NumPy 2.6.0, and SciPy 1.18.1 analog circuit simulation tasks across 20 shared electronics workspaces covering relay flyback, geophone calibration, phono equalization, bridge rectifiers, fan tachometry, LED strobe timing, photodiode response, capacitive tank gauges, weighbridge amplifiers, pulse sequencing, antenna matching, cryostat thermistors, envelope detection, voice coil positioning, speaker crossovers, thermostat hysteresis, photovoltaic strings, rotary encoders, sample and hold circuits, and humidity sensors.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/rsi-gpu-kernel-engineering-h100</id>
     <title>GPU Kernel Engineering (H100) 1.0.0</title>
