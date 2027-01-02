@@ -18,6 +18,15 @@
     <summary>100 offline Inkscape 1.4, ImageMagick 7.1.1-43, Ghostscript 10.05.1, and CairoSVG 2.8.2 vector graphics and print production tasks across 20 shared prepress workspaces covering foil registration, compass calibration, letterpress trapping, map folds, stencil apertures, carton dielines, stained glass tracery, spoke reflectors, ticket numbering, transfer shrinkage, bookplate gilding, ceramic decals, jacket imposition, sundial projection, platform wayfinding, tapered bottle seals, lens resolution charts, quilting allowances, mirrored window films, and pennant separations.</summary>
   </entry>
   <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/rsi-llm-posttraining-serving-h100</id>
+    <title>LLM Post-Training and Serving (H100) 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/rsi-llm-posttraining-serving-h100" type="text/html" />
+    <published>2027-01-02T11:10:00Z</published>
+    <updated>2027-01-02T11:10:00Z</updated>
+    <category term="Recursive Self Improvement" />
+    <summary>18 offline vLLM 0.8.5, SGLang 0.4.6, verl 0.3.0, and TRL 0.17.0 post-training and serving tasks on 1x NVIDIA H100 80GB HBM3 covering chunked prefill, RadixAttention routing, speculative decoding, FP8 KV throughput, xgrammar decoding, multi-LoRA serving, deadline admission, VRAM-capped long context, hybrid Conv-Attention, multi-file GRPO repair, SQL and CLI RL, DAPO filtering, SFT-to-RL budgets, anti-hack rewards, actor-rollout sync, LoRA regularization, and self-play data generation.</summary>
+  </entry>
+  <entry>
     <id>https://huggingface.co/datasets/reactive-labs/circuit-analog-simulation</id>
     <title>Circuit Analog Simulation 1.0.0</title>
     <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/circuit-analog-simulation" type="text/html" />

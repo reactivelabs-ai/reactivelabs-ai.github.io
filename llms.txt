@@ -2,7 +2,7 @@
 
 > Open RL environments for professional work, grounded in real open-source software and released under Apache 2.0.
 
-Reactive Labs publishes 123 open datasets (9,165 tasks) in Harbor and OpenEnv formats across 12 professional domains (updated 2027-01-01). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
+Reactive Labs publishes 124 open datasets (9,183 tasks) in Harbor and OpenEnv formats across 12 professional domains (updated 2027-01-01). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
 
 ## Links
 
@@ -205,8 +205,9 @@ Game engines, 3D graphics and media.
 - [Game Engine Engineering](https://huggingface.co/datasets/reactive-labs/game-engine-engineering) (`reactive-labs/game-engine-engineering`, 100 tasks): 100 game-engine engineering tasks across 20 shared Python 3.12 studio repositories covering pathfinding, physics, rollback netcode, ECS, RTS flow-fields, voxels, vehicle dynamics, BVH, procedural dungeons, stealth, render graphs, skeletal IK, spatial audio, MMO AOI, card rules, cloth/fracture, factory belts, orbital mechanics, SDF GI, and quest DAGs. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/game-engine-engineering)
 - [Programmatic Video & Motion Studio](https://huggingface.co/datasets/reactive-labs/programmatic-video-motion-studio) (`reactive-labs/programmatic-video-motion-studio`, 100 tasks): 100 offline programmatic video, motion-graphics, color-grading, and audio-DSP engineering tasks across 20 shared Python 3.12 post-production studios. Deterministic offline verifiers grade rendered frames, PCM waveforms, trajectories, LUTs, and broadcast QC checks. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/programmatic-video-motion-studio)
 
-### Recursive Self Improvement (1 datasets, 20 tasks)
+### Recursive Self Improvement (2 datasets, 38 tasks)
 Recursive self-improvement and AI R&D.
 - Hugging Face Collection: https://huggingface.co/collections/reactive-labs/recursive-self-improvement-6b38beb4127ebc96c630e0af
 
 - [GPU Kernel Engineering (H100)](https://huggingface.co/datasets/reactive-labs/rsi-gpu-kernel-engineering-h100) (`reactive-labs/rsi-gpu-kernel-engineering-h100`, 20 tasks): 20 offline Triton 3.2.0 and CUDA 12.6 GPU kernel engineering tasks on 1x NVIDIA H100 80GB HBM3 covering ragged paged attention, FP8 MLA decode, block-sparse backward, FP8 grouped GEMM, fused MoE routing, chunked cross-entropy, quantized LoRA and AWQ GEMV, Muon and 8-bit AdamW optimizers, packed Mamba-2 SSD, fused sampling, and DAPO/GRPO loss. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/rsi-gpu-kernel-engineering-h100)
+- [LLM Post-Training and Serving (H100)](https://huggingface.co/datasets/reactive-labs/rsi-llm-posttraining-serving-h100) (`reactive-labs/rsi-llm-posttraining-serving-h100`, 18 tasks): 18 offline vLLM 0.8.5, SGLang 0.4.6, verl 0.3.0, and TRL 0.17.0 post-training and serving tasks on 1x NVIDIA H100 80GB HBM3 covering chunked prefill, RadixAttention routing, speculative decoding, FP8 KV throughput, xgrammar decoding, multi-LoRA serving, deadline admission, VRAM-capped long context, hybrid Conv-Attention, multi-file GRPO repair, SQL and CLI RL, DAPO filtering, SFT-to-RL budgets, anti-hack rewards, actor-rollout sync, LoRA regularization, and self-play data generation. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/rsi-llm-posttraining-serving-h100)
