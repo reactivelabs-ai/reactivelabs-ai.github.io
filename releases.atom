@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-02T06:53:00Z</updated>
+  <updated>2027-01-02T08:35:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/lidar-pointcloud-engineering</id>
+    <title>LiDAR Point Cloud Engineering 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/lidar-pointcloud-engineering" type="text/html" />
+    <published>2027-01-02T08:35:00Z</published>
+    <updated>2027-01-02T08:35:00Z</updated>
+    <category term="Engineering" />
+    <summary>100 offline PDAL 2.10.2, GDAL 3.13.4, laspy 2.7.0, and SciPy 1.18.1 LiDAR point cloud engineering tasks across 20 shared infrastructure, industrial, terrain, and vegetation survey workspaces covering viaduct arch fitting, rail gauge, vineyard canopy clearance, dryer alignment, stockpile volumes, rink resurfacing, beach erosion, fender compression, masonry offsets, turf drainage, runway rutting, wetland cover, snow depth, nursery crown spacing, roof ponding, hull lofting, rack deflection, timber scaling, canal sections, and cave mapping.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/cloud-kubernetes-packaging</id>
     <title>Cloud Kubernetes Packaging 1.0.0</title>
