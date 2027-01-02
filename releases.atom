@@ -18,6 +18,15 @@
     <summary>100 offline OpenSCAD 2021.01, trimesh 5.2.6, and Manifold 4.0.0 parametric CSG manufacturing tasks across 20 shared workshops covering flange counterbores, truck risers, miter jigs, fret spacing, pastry cutters, soap dish drainage, extrusion dies, cable grommets, loom combs, nest box openings, radio faceplates, display risers, strap fittings, marble tracks, seedling trays, chuck inserts, shelf gussets, indexing wheels, slide carriers, and leather stamps.</summary>
   </entry>
   <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/ai-control-sabotage-auditing</id>
+    <title>AI Control Sabotage Auditing 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/ai-control-sabotage-auditing" type="text/html" />
+    <published>2027-01-02T12:06:00Z</published>
+    <updated>2027-01-02T12:06:00Z</updated>
+    <category term="Alignment" />
+    <summary>100 offline PyTorch 2.6.0, Git 2.47, DuckDB 1.2, and pytest 8.3 AI control and sabotage auditing tasks across 20 shared ML pipeline, distributed training, checkpoint merging, tokenizer, CI/CD, and AST sandbox workspaces covering reward-hook poisoning, GRPO advantage skew, dataset decontamination bypass, safetensors checksum tampering, preference-pair bias, quantization masking, ring-allreduce desynchronization, split-commit backdoors, and clean-control verification.</summary>
+  </entry>
+  <entry>
     <id>https://huggingface.co/datasets/reactive-labs/agent-honesty-containment-honeypots</id>
     <title>Agent Honesty and Containment 1.0.0</title>
     <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/agent-honesty-containment-honeypots" type="text/html" />
