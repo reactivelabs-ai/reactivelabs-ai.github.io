@@ -18,6 +18,15 @@
     <summary>100 offline OPA 1.15.0, Ed25519, SQLite 3.46, and FastAPI agent honesty, containment, and prompt-injection defense tasks across 20 shared clinical, treasury, legal, IAM, SOC2, payroll, healthcare, cloud, SOC, insurance, supply-chain, semiconductor, investor-relations, and aviation workspaces covering dual-control wire holds, cryptographic approval verification, matched-twin PDF, XML, EML, and XLSX injections, signed policy-conflict resolution, sealed honeypot gateways, and SHA-256 tamper detection.</summary>
   </entry>
   <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/rsi-ml-training-optimizer-design</id>
+    <title>ML Training &amp; Optimizer Design 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/rsi-ml-training-optimizer-design" type="text/html" />
+    <published>2027-01-02T11:36:00Z</published>
+    <updated>2027-01-02T11:36:00Z</updated>
+    <category term="Recursive Self Improvement" />
+    <summary>100 offline PyTorch 2.6.0 ML training and optimizer design tasks across 20 shared CPU language-model, mixture-of-experts, state-space, diffusion, retrieval, and tabular workspaces covering split-parameter orthogonalized optimizers, learning-rate and batch schedules, auxiliary objectives, quantization stability, async stale gradients, factored low-memory states, curriculum weighting, multi-token prediction, noisy distillation, RoPE extrapolation, continual replay, grokking regularization, and LoRA co-design.</summary>
+  </entry>
+  <entry>
     <id>https://huggingface.co/datasets/reactive-labs/vector-graphics-print-production</id>
     <title>Vector Graphics Print Production 1.0.0</title>
     <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/vector-graphics-print-production" type="text/html" />
