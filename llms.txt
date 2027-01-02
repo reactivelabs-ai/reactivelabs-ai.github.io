@@ -2,7 +2,7 @@
 
 > Open RL environments for professional work, grounded in real open-source software and released under Apache 2.0.
 
-Reactive Labs publishes 120 open datasets (8,945 tasks) in Harbor and OpenEnv formats across 11 professional domains (updated 2027-01-01). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
+Reactive Labs publishes 121 open datasets (8,965 tasks) in Harbor and OpenEnv formats across 12 professional domains (updated 2027-01-01). Every environment runs inside a reproducible container backed by real open-source software and deterministic grading.
 
 ## Links
 
@@ -202,3 +202,9 @@ Game engines, 3D graphics and media.
 - [Blender Studio Production](https://huggingface.co/datasets/reactive-labs/blender-studio-production) (`reactive-labs/blender-studio-production`, 100 tasks): 100 Blender 4.0.2 studio production tasks across 20 shared 3D worlds covering mesh repair, photometric Cycles lighting, PBR shaders, camera animation, and glTF LOD pipelines. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/blender-studio-production)
 - [Game Engine Engineering](https://huggingface.co/datasets/reactive-labs/game-engine-engineering) (`reactive-labs/game-engine-engineering`, 100 tasks): 100 game-engine engineering tasks across 20 shared Python 3.12 studio repositories covering pathfinding, physics, rollback netcode, ECS, RTS flow-fields, voxels, vehicle dynamics, BVH, procedural dungeons, stealth, render graphs, skeletal IK, spatial audio, MMO AOI, card rules, cloth/fracture, factory belts, orbital mechanics, SDF GI, and quest DAGs. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/game-engine-engineering)
 - [Programmatic Video & Motion Studio](https://huggingface.co/datasets/reactive-labs/programmatic-video-motion-studio) (`reactive-labs/programmatic-video-motion-studio`, 100 tasks): 100 offline programmatic video, motion-graphics, color-grading, and audio-DSP engineering tasks across 20 shared Python 3.12 post-production studios. Deterministic offline verifiers grade rendered frames, PCM waveforms, trajectories, LUTs, and broadcast QC checks. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/programmatic-video-motion-studio)
+
+### Recursive Self Improvement (1 datasets, 20 tasks)
+Recursive self-improvement and AI R&D.
+- Hugging Face Collection: https://huggingface.co/collections/reactive-labs/recursive-self-improvement-6b38beb4127ebc96c630e0af
+
+- [GPU Kernel Engineering (H100)](https://huggingface.co/datasets/reactive-labs/rsi-gpu-kernel-engineering-h100) (`reactive-labs/rsi-gpu-kernel-engineering-h100`, 20 tasks): 20 offline Triton 3.2.0 and CUDA 12.6 GPU kernel engineering tasks on 1x NVIDIA H100 80GB HBM3 covering ragged paged attention, FP8 MLA decode, block-sparse backward, FP8 grouped GEMM, fused MoE routing, chunked cross-entropy, quantized LoRA and AWQ GEMV, Muon and 8-bit AdamW optimizers, packed Mamba-2 SSD, fused sampling, and DAPO/GRPO loss. | [Harbor Hub](https://hub.harborframework.com/orgs/reactive-labs/datasets/rsi-gpu-kernel-engineering-h100)
