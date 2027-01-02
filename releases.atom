@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://reactivelabs-ai.github.io/releases.atom</id>
   <title>Reactive Labs dataset releases</title>
-  <updated>2027-01-02T09:46:00Z</updated>
+  <updated>2027-01-02T11:10:00Z</updated>
   <author>
     <name>Reactive Labs</name>
   </author>
   <link rel="self" href="https://reactivelabs-ai.github.io/releases.atom" type="application/atom+xml" />
   <link rel="alternate" href="https://reactivelabs-ai.github.io/" type="text/html" />
+  <entry>
+    <id>https://huggingface.co/datasets/reactive-labs/rsi-llm-posttraining-serving-h100</id>
+    <title>LLM Post-Training and Serving (H100) 1.0.0</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/reactive-labs/rsi-llm-posttraining-serving-h100" type="text/html" />
+    <published>2027-01-02T11:10:00Z</published>
+    <updated>2027-01-02T11:10:00Z</updated>
+    <category term="Recursive Self Improvement" />
+    <summary>18 offline vLLM 0.8.5, SGLang 0.4.6, verl 0.3.0, and TRL 0.17.0 post-training and serving tasks on 1x NVIDIA H100 80GB HBM3 covering chunked prefill, RadixAttention routing, speculative decoding, FP8 KV throughput, xgrammar decoding, multi-LoRA serving, deadline admission, VRAM-capped long context, hybrid Conv-Attention, multi-file GRPO repair, SQL and CLI RL, DAPO filtering, SFT-to-RL budgets, anti-hack rewards, actor-rollout sync, LoRA regularization, and self-play data generation.</summary>
+  </entry>
   <entry>
     <id>https://huggingface.co/datasets/reactive-labs/circuit-analog-simulation</id>
     <title>Circuit Analog Simulation 1.0.0</title>
